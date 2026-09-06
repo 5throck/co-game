@@ -4,6 +4,7 @@
 
 | Date | Summary |
 |------|---------|
+| [2026-09-06](2026-09-06.md) | chore: upgrade template content to current v0.6.0 wave (resync step 5) |
 | [2026-09-05](2026-09-05.md) | feat(games): arcade-fidelity improvements to pacman, bubble-bobble, donkey-kong; add arcade portal with high scores |
 
 ## Meetings

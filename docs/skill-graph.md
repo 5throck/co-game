@@ -8,6 +8,7 @@
 
 | Skill | Layer | Required-by Agents | Phases | Relates-to | Inputs | Outputs |
 |-------|-------|-------------------|--------|------------|--------|---------|
+| `accessibility-audit` | L3 | — | — | — | — | — |
 | `agent-lifecycle-manager` | L3 | — | — | skill-lifecycle-manager (composes_with) | — | — |
 | `api-documentation` | L3 | — | — | — | — | — |
 | `arcade-physics` | L3 | game-developer | — | code-review (composes_with), documentation-writing (composes_with), research-analysis (composes_with), sound-synth (follows), test-driven-development (composes_with) | — | — |
@@ -40,7 +41,9 @@
 | `sync` | L3 | — | — | — | — | — |
 | `team-builder` | L3 | — | — | — | — | — |
 | `test-driven-development` | L3 | game-debugger, test-runner | — | code-review (follows) | — | — |
+| `token-usage-lint` | L3 | — | — | ui-ux-design-intelligence (follows) | — | — |
 | `translate` | L3 | — | — | documentation-writing (composes_with) | — | — |
+| `ui-ux-design-intelligence` | L3 | — | — | documentation-writing (follows) | — | — |
 | `update-bun-packages` | L3 | — | — | — | — | — |
 | `validate-docs-links` | L3 | — | — | — | — | — |
 | `zod-contract-gate` | L3 | — | — | — | — | — |
