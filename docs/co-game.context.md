@@ -125,7 +125,6 @@ PM → Game Designer (universal: core loop + difficulty + reward)
 
 <!-- VARIANT-INJECT: guidelines [REQUIRED] -->
 ## Coding Guidelines
-<!-- intentional-duplicate: workspace standards §8 — maintained locally for AI context proximity; source: docs/constitution/08-coding-guidelines.md; hash: 3a0b3968 -->
 
 ### Core Rules
 
@@ -167,12 +166,6 @@ Prefer OSI-approved licenses: MIT, Apache-2.0, BSD-2-Clause, BSD-3-Clause, ISC.
 Avoid: GPL-3.0, AGPL-3.0, SSPL, BSL unless explicitly justified.
 
 <!-- END VARIANT-INJECT -->
-
----
-
-## Computational Integrity
-
-All numeric outputs in deliverables (aggregations, statistics, percentages, metrics) must be computed by executed code (bun/TypeScript scripts) — never by the AI performing arithmetic directly. High-precision or safety-critical domains (Class A: aerospace, precision control, regulated finance) require validated external tools. See `docs/context.md` § Computational Integrity Standards for the full policy; label AI estimates **approximate**.
 
 ---
 
@@ -220,11 +213,8 @@ Key rules:
 
 ## Template Provenance
 
-- **Template-Version**: 0.5.3
-- **Template-Variant**: co-develop → co-game (forked and specialized for game development)
-
-## Template Provenance
-
-- **Template-Version**: 0.6.0
-- **Template-Variant**: co-game
-- **Target-Jurisdiction**: region-neutral
+- **0.5.3**
+  - **Template-Variant**: co-develop → co-game (forked and specialized for game development)
+- **0.6.0**
+  - **Template-Variant**: co-game
+  - **Target-Jurisdiction**: region-neutral

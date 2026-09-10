@@ -12,6 +12,7 @@
 | `agent-lifecycle-manager` | L3 | — | — | skill-lifecycle-manager (composes_with) | — | — |
 | `api-documentation` | L3 | — | — | — | — | — |
 | `arcade-physics` | L3 | game-developer | — | code-review (composes_with), documentation-writing (composes_with), research-analysis (composes_with), sound-synth (follows), test-driven-development (composes_with) | — | — |
+| `ci-triage` | L3 | — | — | — | — | — |
 | `code-review` | L3 | — | — | arcade-physics (follows), test-driven-development (follows) | — | — |
 | `decision-record` | L3 | — | — | — | — | — |
 | `documentation-writing` | L3 | — | — | team-builder (composes_with) | — | — |
