@@ -1,0 +1,42 @@
+{
+  "_comment": "Universal Design Gate seed (ADR-0074) — delivered to projects add-if-missing (upgrade claim: DESIGN GATE SEED). Register design docs: bun scripts/spec-register.ts --file docs/designs/<spec-id>-design.md --source manual. The sync-time spec-check (audit.ts --spec-check, dev-sync step 3.9) blocks code changes without spec activity. Project entries are never overwritten or pruned by upgrades.",
+  "version": "1.0.0",
+  "specs": [
+    {
+      "id": "2026-07-03-project-improvement-plan",
+      "title": "project improvement plan",
+      "file": "docs/designs/plans/2026-07-03-project-improvement-plan.md",
+      "status": "implemented",
+      "source": "manual",
+      "created": "2026-09-12",
+      "last_updated": "2026-09-12"
+    },
+    {
+      "id": "2026-06-27-game-team-expansion-design",
+      "title": "game team expansion design",
+      "file": "docs/designs/plans/2026-06-27-game-team-expansion-design.md",
+      "status": "implemented",
+      "source": "manual",
+      "created": "2026-09-12",
+      "last_updated": "2026-09-12"
+    },
+    {
+      "id": "2026-06-27-game-team-expansion",
+      "title": "game team expansion",
+      "file": "docs/designs/plans/2026-06-27-game-team-expansion.md",
+      "status": "implemented",
+      "source": "manual",
+      "created": "2026-09-12",
+      "last_updated": "2026-09-12"
+    },
+    {
+      "id": "2026-06-26-pacman-agent-team-design",
+      "title": "pacman agent team design",
+      "file": "docs/designs/specs/2026-06-26-pacman-agent-team-design.md",
+      "status": "implemented",
+      "source": "manual",
+      "created": "2026-09-12",
+      "last_updated": "2026-09-12"
+    }
+  ]
+}
