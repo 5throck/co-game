@@ -12,7 +12,7 @@ This directory contains variant-specific skills for the `co-game` template.
 | `test-driven-development` | 1.0.0 | active | pm | 2026-07-19 | — | Migrated to SSOT from `.claude/skills/`-only (no prior `skills/` entry) during a full skill-lifecycle audit |
 | `sound-synth` | 1.0.0 | active | sound-designer | 2026-08-06 | — | Web Audio API / jsfxr procedural 8-bit retro sound effect generation rules |
 | `accessibility-audit` | 1.1.0 | active | pm | 2026-09-06 | — | Promoted from co-design (L2-as-basis per ADR-0068 plan): automated WCAG 2.1 AA audits via axe-core |
-| `agent-lifecycle-manager` | 1.0.0 | active | pm | 2026-05-30 | — | — |
+| `agent-lifecycle-manager` | 1.1.0 | active | pm | 2026-09-15 | — | — |
 | `api-documentation` | 1.0.0 | active | pm | 2026-07-19 | — | Promoted from co-work/co-safety duplicate copies — generic REST/GraphQL/SDK documentation generation, not domain-specific |
 | `ci-triage` | 0.1.0 | active | pm | 2026-09-08 | — | CI failure triage and owner routing for scheduled health-check issues |
 | `decision-record` | 1.1.0 | active | pm | 2026-08-25 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
@@ -30,7 +30,7 @@ This directory contains variant-specific skills for the `co-game` template.
 | `meeting-facilitation` | 1.4.1 | active | pm | 2026-09-05 | — | Canonical meeting skill; `meeting` is a trigger alias, not a separate skill directory |
 | `platform-command-lifecycle-manager` | 1.0.0 | active | pm | 2026-05-31 | — | Mirrored 2026-09-04 from .claude/skills |
 | `platform-skill-lifecycle-manager` | 1.0.0 | active | pm | 2026-05-31 | — | Mirrored 2026-09-04 from .claude/skills |
-| `project-review` | 1.2.0 | active | pm | 2026-09-08 | — | — |
+| `project-review` | 1.3.0 | active | pm | 2026-09-14 | — | — |
 | `research-analysis` | 1.0.0 | active | pm | 2026-07-19 | — | Promoted from co-work/co-safety duplicate copies — generic research synthesis and evidence gathering, not domain-specific |
 | `script-lifecycle-manager` | 1.2.0 | active | pm | 2026-05-30 | — | — |
 | `security-scan` | 1.2.0 | active | pm | 2026-08-30 | — | Reassigned from security-expert — not defined in templates/common/agents/ or any variant, caused orphan on every propagated variant |
