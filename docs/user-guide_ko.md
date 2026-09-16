@@ -1,5 +1,5 @@
 ---
-translated_from_hash: 2a98794143a4a2bad50b4903cdc6e5227d11aebf0e4746e0661769fa736ec5ab
+translated_from_hash: d95f04053627951bb9cdb1dc841b75365f54a7aba3f834936196481554a8af0b
 ---
 # co-game 사용자 가이드
 
