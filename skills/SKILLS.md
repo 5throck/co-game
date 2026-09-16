@@ -43,7 +43,6 @@ This directory contains variant-specific skills for the `co-game` template.
 | `translate` | 1.0.1 | active | pm | 2026-08-24 | — | — |
 | `ui-ux-design-intelligence` | 1.0.1 | active | pm | 2026-09-06 | — | Promoted from co-design: component design, visual hierarchy, WCAG checklist; enabled by design-foundation |
 | `update-bun-packages` | 1.3.1 | active | pm | 2026-09-09 | — | Owns Bun dependency updates and root/common/variant alignment via sync-template-deps.ts --apply |
-| `validate-docs-links` | 1.0.0 | active | pm | 2026-05-30 | 2026-12-09 | Deprecated: project-review baseline owns documentation/link checking |
 | `zod-contract-gate` | 1.0.0 | active | architect | 2026-08-06 | — | Defines Zod runtime schema validation patterns and contract safety rules |
 
 
