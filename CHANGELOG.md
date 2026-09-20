@@ -25,6 +25,7 @@ All notable changes to this project will be documented in this file.
 - **[2026-09-15]**: `docs/co-game.context.md` — folder structure registered for portal and donkey-kong
 
 ## [Unreleased]
+- **[2026-09-21]**: fix(skills): complete the handbook v0.6.0 delivery — the 2026-09-20 fleet upgrade delivered `skills/handbook/SKILL.md` but not the skill's sub-files, so the Korean language support content was absent: added `references/KOREAN_LANGUAGE.md` + `references/MAINTENANCE_PLAYBOOK.md`, refreshed `references/AUTHORING_GUIDELINES.md`, `references/QUALITY_CHECKLIST.md`, and `assets/js/copy-code.js` (localized copy feedback labels incl. ko), all re-delivered to the `.claude`/`.gemini`/`.agents`/`.codex` mirrors. Upstream root cause (upgrade-project syncs only `skills/<name>/SKILL.md`) tracked for a workspace-level fix.
 
 ### Added
 - **[2026-09-15]**: `k-kosis` skill (Korean Statistical Information Service / KOSIS OpenAPI) — promoted from `co-pitch/skills/k-kosis`, registered in `skills/SKILLS.md` (scope: common, l2_propagate).
