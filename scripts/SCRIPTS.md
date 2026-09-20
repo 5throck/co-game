@@ -78,7 +78,7 @@ bun run <alias>                     # via package.json alias (preferred for CI)
 | `gen-pr-body.ts` | L0 | 1.2.0 | active | —| —| L0+L1 | —|
 | `generate-ide-rules.ts` | L0 | 1.0.0 | active | —| —| L0+L1 | —|
 | `generate-skill-graph.ts` | L0 | 1.12.0 | active | —| —| L0+L1 | —|
-| `generate-version-manifest.ts` | L0 | 1.7.0 | active | —| —| L0+L1 | —|
+| `generate-version-manifest.ts` | L0 | 1.7.1 | active | —| —| L0+L1 | —|
 | `gen-pr-body.ts` | L0 | 1.2.0 | active | —| —| L0+L1 | —|
 | `generate-ide-rules.ts` | L0 | 1.0.0 | active | —| —| L0+L1 | —|
 | `handbook/apply-handbook-theme.ts` | L0 | 1.0.0 | active | — | — | common | — |
