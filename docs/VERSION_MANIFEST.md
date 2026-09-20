@@ -1,6 +1,6 @@
 # VERSION_MANIFEST.md
 
-**Generated**: 2026-09-16T11:19:06.604Z
+**Generated**: 2026-09-20T01:26:33.287Z
 **Manifest Version**: 1.0
 **Location**: docs/VERSION_MANIFEST.md
 
@@ -26,7 +26,7 @@
 | game-designer | agents/game-designer.md | high | inherit | 2026-09-05 |
 | game-developer | agents/game-developer.md | low | inherit | 2026-09-12 |
 | i18n-specialist | agents/i18n-specialist.md | medium | inherit | 2026-09-12 |
-| pm | agents/pm.md | N/A | N/A | 2026-09-13 |
+| pm | agents/pm.md | N/A | N/A | 2026-09-16 |
 | puzzle-designer | agents/puzzle-designer.md | high | inherit | 2026-09-05 |
 | README_ko | agents/README_ko.md | N/A | N/A | 2026-09-05 |
 | security-monitor | agents/security-monitor.md | medium | inherit | 2026-09-12 |
