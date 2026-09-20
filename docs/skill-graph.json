@@ -1,5 +1,6 @@
 {
   "version": 1,
+  "graph_profile": "deg/v1",
   "nodes": [
     {
       "id": "accessibility-audit",
@@ -332,6 +333,16 @@
       "layer": "L3"
     },
     {
+      "id": "stage.co-game.S1",
+      "type": "stage",
+      "layer": "L3"
+    },
+    {
+      "id": "stage.co-game.S2",
+      "type": "stage",
+      "layer": "L3"
+    },
+    {
       "id": "standup-synthesizer",
       "type": "skill",
       "layer": "L3"
@@ -399,6 +410,12 @@
         "field": "relates_to",
         "index": 0
       }
+    },
+    {
+      "type": "references",
+      "from": "agent-lifecycle-manager",
+      "to": "skill-lifecycle-manager",
+      "source": "prose"
     },
     {
       "type": "composes_with",
@@ -767,14 +784,27 @@
     {
       "type": "references",
       "from": "pm",
+      "to": "agent-lifecycle-manager",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "pm",
       "to": "decision-record",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "pm",
+      "to": "skill-lifecycle-manager",
       "source": "prose"
     },
     {
       "type": "step_by_agent",
       "from": "procedure.co-game.game-architecture-design",
       "to": "arcade-designer",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "step_uses_skill",
@@ -798,7 +828,8 @@
       "type": "step_by_agent",
       "from": "procedure.co-game.game-architecture-design",
       "to": "architect",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "step_uses_skill",
@@ -810,7 +841,8 @@
       "type": "step_by_agent",
       "from": "procedure.co-game.game-architecture-design",
       "to": "game-designer",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "produces",
@@ -834,13 +866,21 @@
       "type": "step_by_agent",
       "from": "procedure.co-game.game-architecture-design",
       "to": "puzzle-designer",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
+    },
+    {
+      "type": "in_stage",
+      "from": "procedure.co-game.game-architecture-design",
+      "to": "stage.co-game.S1",
+      "source": "process_schema"
     },
     {
       "type": "step_by_agent",
       "from": "procedure.co-game.game-concept-design",
       "to": "arcade-designer",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "step_uses_skill",
@@ -864,13 +904,15 @@
       "type": "step_by_agent",
       "from": "procedure.co-game.game-concept-design",
       "to": "architect",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "step_by_agent",
       "from": "procedure.co-game.game-concept-design",
       "to": "game-designer",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "produces",
@@ -888,7 +930,8 @@
       "type": "step_by_agent",
       "from": "procedure.co-game.game-concept-design",
       "to": "puzzle-designer",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "step_uses_skill",
@@ -900,7 +943,14 @@
       "type": "step_by_agent",
       "from": "procedure.co-game.game-concept-design",
       "to": "stack-setup",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
+    },
+    {
+      "type": "in_stage",
+      "from": "procedure.co-game.game-concept-design",
+      "to": "stage.co-game.S1",
+      "source": "process_schema"
     },
     {
       "type": "step_uses_skill",
@@ -918,7 +968,8 @@
       "type": "step_by_agent",
       "from": "procedure.co-game.game-content-production",
       "to": "designer",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "step_uses_skill",
@@ -942,7 +993,8 @@
       "type": "step_by_agent",
       "from": "procedure.co-game.game-content-production",
       "to": "sound-designer",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "step_uses_skill",
@@ -951,10 +1003,17 @@
       "source": "procedure_schema"
     },
     {
+      "type": "in_stage",
+      "from": "procedure.co-game.game-content-production",
+      "to": "stage.co-game.S1",
+      "source": "process_schema"
+    },
+    {
       "type": "step_by_agent",
       "from": "procedure.co-game.game-content-production",
       "to": "visual-artist",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "step_uses_skill",
@@ -972,13 +1031,15 @@
       "type": "step_by_agent",
       "from": "procedure.co-game.game-release-verification",
       "to": "game-debugger",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "step_by_agent",
       "from": "procedure.co-game.game-release-verification",
       "to": "game-developer",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "produces",
@@ -993,6 +1054,12 @@
       "source": "procedure_schema"
     },
     {
+      "type": "in_stage",
+      "from": "procedure.co-game.game-release-verification",
+      "to": "stage.co-game.S1",
+      "source": "process_schema"
+    },
+    {
       "type": "step_uses_skill",
       "from": "procedure.co-game.game-release-verification",
       "to": "test-driven-development",
@@ -1002,7 +1069,8 @@
       "type": "step_by_agent",
       "from": "procedure.co-game.game-release-verification",
       "to": "test-runner",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "step_uses_skill",
@@ -1032,13 +1100,21 @@
       "type": "step_by_agent",
       "from": "procedure.co-game.game-security-bootstrap",
       "to": "security-monitor",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "step_by_agent",
       "from": "procedure.co-game.game-security-bootstrap",
       "to": "stack-setup",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
+    },
+    {
+      "type": "in_stage",
+      "from": "procedure.co-game.game-security-bootstrap",
+      "to": "stage.co-game.S1",
+      "source": "process_schema"
     },
     {
       "type": "step_uses_skill",
@@ -1068,7 +1144,14 @@
       "type": "step_by_agent",
       "from": "procedure.co-game.game-security-retrospective",
       "to": "security-monitor",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
+    },
+    {
+      "type": "in_stage",
+      "from": "procedure.co-game.game-security-retrospective",
+      "to": "stage.co-game.S1",
+      "source": "process_schema"
     },
     {
       "type": "step_uses_skill",
@@ -1086,25 +1169,34 @@
       "type": "step_by_agent",
       "from": "procedure.co-game.gameplay-feature-loop",
       "to": "game-debugger",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "step_by_agent",
       "from": "procedure.co-game.gameplay-feature-loop",
       "to": "game-designer",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "step_by_agent",
       "from": "procedure.co-game.gameplay-feature-loop",
       "to": "game-developer",
-      "source": "procedure_schema"
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "produces",
       "from": "procedure.co-game.gameplay-feature-loop",
       "to": "output_type.implementation_commit",
       "source": "procedure_schema"
+    },
+    {
+      "type": "in_stage",
+      "from": "procedure.co-game.gameplay-feature-loop",
+      "to": "stage.co-game.S2",
+      "source": "process_schema"
     },
     {
       "type": "step_uses_skill",
@@ -1133,6 +1225,12 @@
       "type": "references",
       "from": "security-scan",
       "to": "update-bun-packages",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "skill-lifecycle-manager",
+      "to": "agent-lifecycle-manager",
       "source": "prose"
     },
     {
