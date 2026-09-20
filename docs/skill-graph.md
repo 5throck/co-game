@@ -22,10 +22,10 @@
 | `gateguard` | L3 | — | — | — | — | — |
 | `handbook` | L3 | — | — | — | — | — |
 | `handbook-sync-audit` | L3 | — | — | — | — | — |
-| `i18n-audit` | L3 | i18n-specialist | — | — | — | — |
-| `i18n-formatting` | L3 | i18n-specialist | — | — | — | — |
-| `i18n-layout` | L3 | i18n-specialist | — | — | — | — |
-| `i18n-locale-config` | L3 | i18n-specialist | — | — | — | — |
+| `i18n-audit` | L3 | — | — | — | — | — |
+| `i18n-formatting` | L3 | — | — | — | — | — |
+| `i18n-layout` | L3 | — | — | — | — | — |
+| `i18n-locale-config` | L3 | — | — | — | — | — |
 | `meeting-facilitation` | L3 | — | — | — | — | — |
 | `platform-command-lifecycle-manager` | L3 | — | — | — | — | — |
 | `platform-skill-lifecycle-manager` | L3 | — | — | — | — | — |
