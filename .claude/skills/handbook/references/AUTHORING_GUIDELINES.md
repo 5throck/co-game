@@ -66,7 +66,7 @@
 - **How to apply**:
   - Cite official documentation (Anthropic, Antigravity, etc.) as primary authority for numbers, classifications, and naming.
   - Verify that core capabilities (e.g., "dynamic team composition is possible", "multiple workflows can be combined") are not missing from concept or hands-on chapters.
-  - When covering inter-document relationships (e.g., `AGENTS.md` ↔ `docs/context.md` ↔ `co-game/docs/context.md`), draw the SSOT/hierarchy accurately.
+  - When covering inter-document relationships (e.g., `AGENTS.md` ↔ `docs/context.md` ↔ `<variant>/docs/context.md`), draw the SSOT/hierarchy accurately.
 
 ---
 
@@ -77,7 +77,7 @@
 - **Why**: A co-consult/co-deck practice handbook told readers to run `git clone https://github.com/5throck/co-consult.git` — but that repository is private, so the exercise failed at step one for any reader without access. The correct source was already public: `templates/co-consult/` inside the public `ai-workspace-standards` repository, reachable via `bun scripts/new-project.ts "<name>" --variant co-consult`.
 - **How to apply**:
   - Before writing any `git clone <url>` instruction, verify the target repository is public (check it loads in a private/incognito browser session, or confirm via `gh repo view <owner>/<repo> --json visibility`).
-  - When the content lives inside a variant of `ai-workspace-standards` (e.g. `templates/co-consult/`, `templates/co-deck/`), point readers at the public workspace repo and the real scaffolding command (`bun scripts/new-project.ts "<name>" --variant co-game`) — never at a private per-variant repo, even if one exists internally for other purposes.
+  - When the content lives inside a variant of `ai-workspace-standards` (e.g. `templates/co-consult/`, `templates/co-deck/`), point readers at the public workspace repo and the real scaffolding command (`bun scripts/new-project.ts "<name>" --variant <variant>`) — never at a private per-variant repo, even if one exists internally for other purposes.
   - This applies to every reference type, not just clone commands: `<a href>` links, "GitHub repository:" lines, screenshots showing a private repo URL, and code comments.
   - If a source is genuinely private and no public equivalent exists, either omit it or describe the concept without a clickable/copyable pointer a reader would fail to follow — do not silently include an inaccessible link.
   - Applies to both standalone and companion modes, and to every language edition (a link private in one language is private in all).
@@ -92,6 +92,18 @@
 - **How to apply**:
   - Instead of "one team for the whole company," write **"team operations can be organized per organizational unit (division/team)."**
   - In comparisons (service-ticket type vs. variant development-tool type), do not present one side as the correct answer — list pros and cons of both side by side.
+
+---
+
+## 5a. No Date-Stamped "New" Framing
+
+**Principle**: Do not label content as new relative to a specific calendar date (e.g. "New as of September 2026," a dated badge like "(2026-09 New)", a dedicated "What's New" section keyed to a date). Write every section as if it has always been part of the material.
+
+- **Why**: A handbook is read long after it's written. Date-stamped "new" framing goes stale the moment the next update lands — readers a year later see "new" labels on content that's no longer new, and a "what's new" section becomes a second, decaying source of truth that has to be manually retired later. Content generalized once (§5) but timestamped for novelty (§5a) still locks the reader to a single point in time.
+- **How to apply**:
+  - Fold newly-added coverage directly into the normal chapter/section flow, in the same voice as everything else — no separate "what's new" heading, no `(YYYY-MM New)` badge or span next to a table row.
+  - If ordering by rollout is genuinely useful (e.g. a changelog page), that belongs in `CHANGELOG.md`, not in reader-facing handbook chapters.
+  - When revising a page to add a feature that happens to be new, remove any residual date-specific phrasing from the surrounding prose in the same edit (e.g. phrases meaning "as of this update" or "newly added") rather than leaving it for a later pass.
 
 ---
 
@@ -1017,6 +1029,7 @@ After completing the draft, verify each item below one by one.
 - [ ] §3: Are role definitions written first as tool-neutral `AGENTS.md` specs?
 - [ ] §4: Do numbers/classifications/names match official sources? (research if necessary)
 - [ ] §5: Are there any expressions that lock descriptions to a single organizational scale?
+- [ ] §5a: Any date-stamped "new" labels, `(YYYY-MM New)` badges, or a "what's new" section to fold into normal flow?
 - [ ] §6: Are there any artificial time/scope constraints? Has the time allocation table been recalculated?
 - [ ] §7: Are all prerequisites (account creation, admin privileges, subscriptions) included without exception?
 - [ ] §8: Are learner materials in `.html` with navigation and search?
