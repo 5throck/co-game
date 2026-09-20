@@ -21,7 +21,7 @@ This directory contains variant-specific skills for the `co-game` template.
 | `explain-me` | 1.0.0 | experimental | pm | 2026-08-03 | — | Single-file interactive HTML report generation. Inspired by beret21/reportme (MIT). Korean loanword data in references/loanword-refinements.json |
 | `finishing-a-development-branch` | 1.0.0 | active | pm | 2026-06-13 | — | Workspace override — redirects branch completion to /sync (mirrored 2026-09-04 from .claude/skills) |
 | `gateguard` | 1.0.0 | active | pm | 2026-08-01 | — | Pre-edit fact-forcing quality gate — investigate importers, schemas, scope constraints before editing (Hook-Prompt-Skill 3-layer enforcement) |
-| `handbook` | 0.4.0 | active | pm | 2026-08-17 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
+| `handbook` | 0.6.0 | active | pm | 2026-09-20 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
 | `handbook-sync-audit` | 1.0.0 | active | handbook-reviewer | 2026-08-29 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
 | `i18n-audit` | 1.0.0 | active | pm | 2026-08-29 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
 | `i18n-formatting` | 1.0.0 | active | pm | 2026-08-24 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
