@@ -6,9 +6,6 @@ status: active
 scope: workspace
 owner: scaffolding-expert
 last_reviewed: 2026-08-23
-relates_to:
-  - skill: promote-variant
-    type: composes_with
 metadata:
   type: scaffolding
   triggers:
@@ -32,7 +29,7 @@ Converts an existing standalone project into an official `co-*` variant template
 ## Script
 
 **Script**: `scripts/project-to-variant.ts`
-**Usage**: `bun scripts/project-to-variant.ts --source <project-path> --target <variant-name> [--dry-run] [--force] [--design-doc <path>] [--threshold-files <n>] [--threshold-dirs <n>]`
+**Usage**: `bun scripts/project-to-variant.ts --source <project-path> --target co-game [--dry-run] [--force] [--design-doc <path>] [--threshold-files <n>] [--threshold-dirs <n>]`
 
 ### Arguments
 
@@ -73,7 +70,7 @@ When reviewing the output, confirm `country_config.supported` matches exactly th
 
 1. **Evaluate suitability**: ≥3 domain agents, ≥2 skills, ≥3 expected future projects
 2. **Prepare**: Remove `node_modules/`, `.env`, `memory/`, `CHANGELOG.md`
-3. **Run conversion**: `bun scripts/project-to-variant.ts --source <project-path> --target <variant-name> --design-doc <path-to-design-doc>`
+3. **Run conversion**: `bun scripts/project-to-variant.ts --source <project-path> --target co-game --design-doc <path-to-design-doc>`
 4. **Verify**: `bun scripts/validate-templates.ts`
 5. **Review variant.json**: Check agents, skills, script_manifest, and `country_config` (if country profiles were carried)
 6. **Complete the printed manual checklist**: `pm.md` overrides and `CLAUDE.md`/`GEMINI.md` narrative context — everything else is now automated
@@ -83,17 +80,17 @@ When reviewing the output, confirm `country_config.supported` matches exactly th
 The script itself recommends this automatically when the complexity routing check trips (see step 4 above). For a more thorough conversion with ADR-referenced review, anti-swelling checks, and platform-parity enforcement:
 
 ```bash
-cp -r <project-path> Projects/<variant-name>/
-cd Projects/<variant-name>/ && git init && git add -A && git commit -m "initial"
+cp -r <project-path> Projects/co-game/
+cd Projects/co-game/ && git init && git add -A && git commit -m "initial"
 cd <workspace-root>
-bun scripts/l3-to-variant-pipeline.ts --l3-path Projects/<variant-name>/ --name <variant-name> --type <collaboration|consulting|lecture> --description "<one-line description>" --auto-fix-agents-md --auto-fix-pm-md
+bun scripts/l3-to-variant-pipeline.ts --auto-fix-agents-md --auto-fix-pm-md
 ```
 
 Since `l3-to-variant-pipeline.ts` 1.11.0, `--auto-fix-agents-md` / `--auto-fix-pm-md` let the pipeline regenerate the variant `AGENTS.md` from the L3 roster, and `generate-variant.ts` ≥ 1.12.0 materializes domain skills into all three skill roots, preserves agent `lifecycle` frontmatter, and re-applies VARIANT-INJECT markers — the manual post-run fixes this path used to require are automated.
 
 ## See Also
 
-- [Variant Creation Skill](../create-variant/SKILL.md)
-- [Variant Promotion Skill](../promote-variant/SKILL.md)
-- [Variant Conversion Guide](../../docs/variant-conversion-guide.md)
-- [Variant Review Report (2026-07-14)](../../docs/variant-review-report-2026-07-14.md)
+- [Variant Creation Skill](skills/create-variant/SKILL.md)
+- [Variant Promotion Skill](skills/promote-variant/SKILL.md)
+- [Variant Conversion Guide](docs/variant-conversion-guide.md)
+- [Variant Review Report (2026-07-14)](docs/variant-review-report-2026-07-14.md)
