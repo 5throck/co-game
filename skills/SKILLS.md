@@ -22,7 +22,7 @@ This directory contains variant-specific skills for the `co-game` template.
 | `finishing-a-development-branch` | 1.0.1 | active | pm | 2026-06-13 | — | Workspace override — redirects branch completion to /sync (mirrored 2026-09-04 from .claude/skills) |
 | `gateguard` | 1.0.2 | active | pm | 2026-08-01 | — | Pre-edit fact-forcing quality gate — investigate importers, schemas, scope constraints before editing (Hook-Prompt-Skill 3-layer enforcement) |
 | `handbook` | 0.6.0 | active | pm | 2026-09-20 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
-| `handbook-sync-audit` | 1.0.4 | active | handbook-reviewer | 2026-08-29 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
+| `handbook-sync-audit` | 1.0.5 | active | pm | 2026-08-29 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
 | `i18n-audit` | 1.0.0 | active | pm | 2026-08-29 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
 | `i18n-formatting` | 1.0.0 | active | pm | 2026-08-24 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
 | `i18n-layout` | 1.0.0 | active | pm | 2026-08-24 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
