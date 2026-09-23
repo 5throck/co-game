@@ -62,7 +62,7 @@ Skills used in specific lifecycle phases (from `variant.json` `skill_manifest`):
 | `phase` | Skill used in a lifecycle phase (from `variant.json` `skill_manifest.phases`) |
 | `supersedes` | Supersession — overrides (manual) or decision-record prose labels |
 | `references` | Backtick reference in SKILL.md/agent/ADR body prose, DEC `knowledge_refs[]` naming an ADR, or skill → `term:` node from references/terms-ko.json (ADR-0072) |
-| `cites_skill` | Decision record `skills_used[]` validated against the skill set (ADR-0061 amendment 2026-08-25) |
+| `cites_skill` | Decision record `skills_used[]` and workflow-doc citations (`doc:` nodes, Source 4.8, ticket T-20260923-001) validated against the skill set |
 | `composes_with` | Typed `relates_to` entry — symmetric, used together in the same phase/workflow (ADR-0060 Amendment 3) |
 | `follows` | Typed `relates_to` entry — sequential/ordering relation, no dependency implication (ADR-0060 Amendment 3) |
 | `enables` | Typed `relates_to` entry — this skill's output unlocks another skill/workflow (ADR-0060 Amendment 3) |
@@ -76,3 +76,9 @@ Every edge additionally carries a JSON-only `provenance: {file, field, index?}`
 object recording exactly which frontmatter field/entry produced it (not rendered
 in this table). `inputs`/`outputs` are opaque per-skill labels, shown in the Skill
 Catalog table above — not skill references and not yet resolved as graph edges.
+
+## Decisions & ADRs
+
+| Document | Type | Cites skills | References | Supersedes |
+|----------|------|--------------|------------|------------|
+| `doc:AGENTS.md` | doc | `agent-lifecycle-manager`, `meeting-facilitation`, `skill-lifecycle-manager` | — | — |
