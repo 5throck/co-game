@@ -15,6 +15,7 @@
 | `ci-triage` | L3 | — | — | — | — | — |
 | `code-review` | L3 | — | — | arcade-physics (follows), test-driven-development (follows) | — | — |
 | `decision-record` | L3 | — | — | — | — | — |
+| `design-foundation` | L3 | — | — | accessibility-audit (composes_with), token-usage-lint (composes_with), ui-ux-design-intelligence (enables) | — | — |
 | `documentation-writing` | L3 | — | — | team-builder (composes_with) | — | — |
 | `evidence-ledger` | L3 | — | — | — | — | — |
 | `explain-me` | L3 | — | — | — | — | — |
