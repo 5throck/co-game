@@ -27,10 +27,10 @@ This directory contains variant-specific skills for the `co-game` template.
 | `i18n-formatting` | 1.0.0 | active | pm | 2026-08-24 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
 | `i18n-layout` | 1.0.0 | active | pm | 2026-08-24 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
 | `i18n-locale-config` | 1.0.0 | active | pm | 2026-08-24 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
-| `meeting-facilitation` | 1.4.3 | active | pm | 2026-09-05 | — | Canonical meeting skill; `meeting` is a trigger alias, not a separate skill directory |
+| `meeting-facilitation` | 1.4.4 | active | pm | 2026-09-26 | — | Canonical meeting skill; `meeting` is a trigger alias, not a separate skill directory |
 | `platform-command-lifecycle-manager` | 1.0.3 | active | pm | 2026-09-25 | — | Mirrored 2026-09-04 from .claude/skills |
 | `platform-skill-lifecycle-manager` | 1.0.2 | active | pm | 2026-05-31 | — | Mirrored 2026-09-04 from .claude/skills |
-| `project-review` | 1.3.0 | active | pm | 2026-09-14 | — | — |
+| `project-review` | 1.3.1 | active | pm | 2026-09-26 | — | — |
 | `research-analysis` | 1.0.2 | active | pm | 2026-07-19 | — | Promoted from co-work/co-safety duplicate copies — generic research synthesis and evidence gathering, not domain-specific |
 | `script-lifecycle-manager` | 1.2.2 | active | pm | 2026-05-30 | — | — |
 | `security-scan` | 1.2.0 | active | pm | 2026-08-30 | — | Reassigned from security-expert — not defined in templates/common/agents/ or any variant, caused orphan on every propagated variant |
@@ -44,7 +44,7 @@ This directory contains variant-specific skills for the `co-game` template.
 | `ui-ux-design-intelligence` | 1.0.1 | active | pm | 2026-09-06 | — | Promoted from co-design: component design, visual hierarchy, WCAG checklist; enabled by design-foundation |
 | `update-bun-packages` | 1.3.1 | active | pm | 2026-09-09 | — | Owns Bun dependency updates and root/common/variant alignment via sync-template-deps.ts --apply |
 | `zod-contract-gate` | 1.0.2 | active | architect | 2026-08-06 | — | Defines Zod runtime schema validation patterns and contract safety rules |
-| `design-foundation` | 1.0.0 | active | architect | 2026-08-30 | — | — |
+| `design-foundation` | 1.1.0 | active | architect | 2026-09-26 | — | — |
 
 
 All other skills are inherited from `templates/common/skills/`. See the shared skills index for available platform-neutral skills.
