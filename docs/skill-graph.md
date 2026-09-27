@@ -83,3 +83,4 @@ Catalog table above — not skill references and not yet resolved as graph edges
 | Document | Type | Cites skills | References | Supersedes |
 |----------|------|--------------|------------|------------|
 | `doc:AGENTS.md` | doc | `agent-lifecycle-manager`, `meeting-facilitation`, `skill-lifecycle-manager` | — | — |
+| `doc:CODEX.md` | doc | `meeting-facilitation` | — | — |
