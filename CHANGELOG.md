@@ -3,6 +3,8 @@
 All notable changes to this project will be documented in this file.
 
 ## [Unreleased] 2026-09-01
+- **[2026-09-28]**: chore: project-state sync, cleanup, and drift resolution — filled the `docs/project.md` TODO stub with real project identity (4 game projects + shared ECS, template v0.7.0); repaired graft 0.19.0's re-bake of a machine-local path into tracked helpers (issue-#1048 revert + untracked `graft.local.json` override); resolved all three VERSION_MANIFEST drift WARNINGs (README-aware agent skip aligned with validate-agents.ts at L0/L1/L2, `agents/pm.md` tier/model metadata v1.1.2, `source-command-security-check` alias skill ×4 platforms); added `scripts/audit-variant.ts` (§27 pluggable hook) that blocks commits carrying machine-local paths; registered it in SCRIPTS.md and repaired the malformed `regenerate-agents-md.ts` row. Manifest now reports "No drift detected"; full audit green. Design: `docs/designs/2026-09-28-project-state-sync-and-cleanup-design.md`.
+
 - **[2026-09-16]**: chore(upgrade): synced template infrastructure via `upgrade-project.ts` (workspace common v0.6.0 content sync, 2026-09-16 fleet resync) — delivered the managed-block merge fix (AGENTS.md graft block and .gitignore secret patterns verified intact), platform skill mirror catch-up (`upgrade-project` 1.5.0 + 4 uniform skills), validator fleet refresh (`audit.ts` 2.39.0 with the VERSION_MANIFEST gate, `validate-templates.ts` 1.33.0, `lifecycle-sync-audit.ts` 1.14.0), full manifest regeneration, and retirement of the inert `sync-agent-status.ts` copy + its ghost SCRIPTS.md rows.
 
 

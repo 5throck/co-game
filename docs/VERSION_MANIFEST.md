@@ -1,6 +1,6 @@
 # VERSION_MANIFEST.md
 
-**Generated**: 2026-09-27T08:23:33.799Z
+**Generated**: 2026-09-28T04:19:17.899Z
 **Manifest Version**: 1.0
 **Location**: docs/VERSION_MANIFEST.md
 
@@ -8,9 +8,9 @@
 
 ## Summary
 
-- **Agents**: 15
+- **Agents**: 14
 - **Skills**: 39
-- **Scripts**: 93 *(top-level CLI scripts; library/helper modules under `scripts/lib/`, `scripts/helpers/`, `scripts/hooks/`, and `scripts/validators/` plus experiment files under `scripts/experiments/` are excluded here — `scripts/SCRIPTS.md` is the full registry)*
+- **Scripts**: 94 *(top-level CLI scripts; library/helper modules under `scripts/lib/`, `scripts/helpers/`, `scripts/hooks/`, and `scripts/validators/` plus experiment files under `scripts/experiments/` are excluded here — `scripts/SCRIPTS.md` is the full registry)*
 - **Commands**: 9
 
 ---
@@ -26,9 +26,8 @@
 | game-designer | agents/game-designer.md | high | inherit | 2026-09-05 |
 | game-developer | agents/game-developer.md | low | inherit | 2026-09-12 |
 | i18n-specialist | agents/i18n-specialist.md | medium | inherit | 2026-09-20 |
-| pm | agents/pm.md | N/A | N/A | 2026-09-25 |
+| pm | agents/pm.md | medium | inherit | 2026-09-25 |
 | puzzle-designer | agents/puzzle-designer.md | high | inherit | 2026-09-05 |
-| README_ko | agents/README_ko.md | N/A | N/A | 2026-09-05 |
 | security-monitor | agents/security-monitor.md | medium | inherit | 2026-09-12 |
 | sound-designer | agents/sound-designer.md | medium | inherit | 2026-09-12 |
 | stack-setup | agents/stack-setup.md | low | inherit | 2026-09-12 |
@@ -99,6 +98,7 @@
 | apply-handbook-theme.test.ts | 1.0.1 | scripts/tests/apply-handbook-theme.test.ts | bun:test |
 | apply-handbook-theme.ts | 1.0.0 | scripts/handbook/apply-handbook-theme.ts | N/A |
 | archive-memory.ts | 1.1.0 | scripts/archive-memory.ts | N/A |
+| audit-variant.ts | 1.0.0 | scripts/audit-variant.ts | N/A |
 | audit.ts | 2.46.0 | scripts/audit.ts | bun |
 | bootstrap-stages.ts | 1.0.0 | scripts/bootstrap-stages.ts | fs, js-yaml, path |
 | build-search-index.ts | 1.0.0 | scripts/handbook/build-search-index.ts | N/A |
@@ -217,6 +217,4 @@
 
 ⚠️ **Drift detected**:
 
-- [WARNING] Agent pm missing tier or model metadata
-- [WARNING] Agent README_ko missing tier or model metadata
 - [WARNING] Command security-check has no matching skill of the same name
