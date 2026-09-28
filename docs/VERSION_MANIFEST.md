@@ -1,6 +1,6 @@
 # VERSION_MANIFEST.md
 
-**Generated**: 2026-09-28T04:19:17.899Z
+**Generated**: 2026-09-28T12:22:14.594Z
 **Manifest Version**: 1.0
 **Location**: docs/VERSION_MANIFEST.md
 
@@ -8,8 +8,8 @@
 
 ## Summary
 
-- **Agents**: 14
-- **Skills**: 39
+- **Agents**: 15
+- **Skills**: 40
 - **Scripts**: 94 *(top-level CLI scripts; library/helper modules under `scripts/lib/`, `scripts/helpers/`, `scripts/hooks/`, and `scripts/validators/` plus experiment files under `scripts/experiments/` are excluded here — `scripts/SCRIPTS.md` is the full registry)*
 - **Commands**: 9
 
@@ -26,8 +26,9 @@
 | game-designer | agents/game-designer.md | high | inherit | 2026-09-05 |
 | game-developer | agents/game-developer.md | low | inherit | 2026-09-12 |
 | i18n-specialist | agents/i18n-specialist.md | medium | inherit | 2026-09-20 |
-| pm | agents/pm.md | medium | inherit | 2026-09-25 |
+| pm | agents/pm.md | medium | inherit | 2026-09-28 |
 | puzzle-designer | agents/puzzle-designer.md | high | inherit | 2026-09-05 |
+| README_ko | agents/README_ko.md | N/A | N/A | 2026-09-05 |
 | security-monitor | agents/security-monitor.md | medium | inherit | 2026-09-12 |
 | sound-designer | agents/sound-designer.md | medium | inherit | 2026-09-12 |
 | stack-setup | agents/stack-setup.md | low | inherit | 2026-09-12 |
@@ -68,6 +69,7 @@
 | research-analysis | 1.0.2 | active | skills/research-analysis/SKILL.md | workspace | research, analyze, investigate, synthesize, evidence gathering, data analysis, literature review | pm |
 | script-lifecycle-manager | 1.2.2 | active | skills/script-lifecycle-manager/SKILL.md | workspace | create script, update script, deprecate script, script lifecycle, manage scripts | pm |
 | security-scan | 1.2.0 | active | skills/security-scan/SKILL.md | workspace | security scan, scan for vulnerabilities, security check, run security | pm |
+| service-design | 1.1.0 | active | skills/service-design/SKILL.md | workspace | service design, customer journey, service blueprint, touchpoint design, customer experience, service innovation, operational alignment | pm |
 | skill-lifecycle-manager | 1.5.0 | active | skills/skill-lifecycle-manager/SKILL.md | workspace | create skill, new skill, validate skills, skill lifecycle, manage skills, skill request, deprecate skill, remove skill | pm |
 | sound-synth | 1.0.0 | active | skills/sound-synth/SKILL.md | workspace | sound-synth, /sound-synth, procedural sound generation, 8-bit retro sound effects, jsfxr sound synth | sound-designer |
 | source-command-commit-push-pr | 1.0.3 | active | skills/source-command-commit-push-pr/SKILL.md | workspace | commit-push-pr, commit and push, create PR | pm |
@@ -164,7 +166,7 @@
 | validate-asset-manifest.ts | 1.0.0 | scripts/co-game/validate-asset-manifest.ts | crypto, fs, path |
 | validate-decisions.ts | 1.0.0 | scripts/validate-decisions.ts | js-yaml |
 | validate-doc-folder.ts | 1.1.0 | scripts/validate-doc-folder.ts | fs, path |
-| validate-docs-links.ts | 1.2.0 | scripts/validate-docs-links.ts | fs, path |
+| validate-docs-links.ts | 1.3.0 | scripts/validate-docs-links.ts | fs, path |
 | validate-handbook.ts | 1.1.0 | scripts/handbook/validate-handbook.ts | N/A |
 | validate-md-language.ts | 1.12.0 | scripts/validate-md-language.ts | fs |
 | validate-model-registry.ts | 1.4.0 | scripts/validate-model-registry.ts | N/A |
@@ -174,7 +176,7 @@
 | validate-process.ts | 1.0.0 | scripts/validate-process.ts | js-yaml |
 | validate-raci.ts | 1.2.0 | scripts/validate-raci.ts | js-yaml |
 | validate-skills.ts | 1.5.1 | scripts/validate-skills.ts | N/A |
-| validate-templates.ts | 1.48.0 | scripts/validate-templates.ts | js-yaml |
+| validate-templates.ts | 1.50.0 | scripts/validate-templates.ts | js-yaml |
 | validate-variant-readiness.ts | 1.1.0 | scripts/validate-variant-readiness.ts | N/A |
 | verify-agent-deliverables.ts | 1.0.1 | scripts/verify-agent-deliverables.ts | fs |
 | verify-memory.ts | 1.2.0 | scripts/verify-memory.ts | fs, path |
@@ -208,8 +210,8 @@
 
 - **Commands with parity (gemini mirror)**: 9 / 9
 - **Commands with codex prompts mapping**: 9 / 9
-- **Skills in all four mirrors**: 0 / 39
-- **Skills in claude+gemini only (both)**: 0 / 39 (common-template skills are parity-exempt)
+- **Skills in all four mirrors**: 0 / 40
+- **Skills in claude+gemini only (both)**: 0 / 40 (common-template skills are parity-exempt)
 
 ---
 
@@ -217,4 +219,5 @@
 
 ⚠️ **Drift detected**:
 
+- [WARNING] Agent README_ko missing tier or model metadata
 - [WARNING] Command security-check has no matching skill of the same name
