@@ -35,6 +35,7 @@
 | `research-analysis` | L3 | — | — | documentation-writing (enables) | — | — |
 | `script-lifecycle-manager` | L3 | — | — | — | — | — |
 | `security-scan` | L3 | — | — | — | — | — |
+| `service-design` | L3 | — | — | accessibility-audit (follows), token-usage-lint (follows), ui-ux-design-intelligence (follows) | — | — |
 | `skill-lifecycle-manager` | L3 | — | — | script-lifecycle-manager (composes_with) | — | — |
 | `sound-synth` | L3 | — | — | documentation-writing (follows) | — | — |
 | `source-command-commit-push-pr` | L3 | — | — | — | — | — |

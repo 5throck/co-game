@@ -249,9 +249,7 @@ async function collectAgents(): Promise<AgentInfo[]> {
     if (!fs.existsSync(agentsDir)) return agents;
 
     for (const file of fs.readdirSync(agentsDir)) {
-        // README in any language is directory documentation, not an agent —
-        // same exclusion set as validate-agents.ts (/^README(_\w+)?\.md$/).
-        if (!file.endsWith('.md') || file === '_COMMON.md' || /^README(_\w+)?\.md$/.test(file)) continue;
+        if (!file.endsWith('.md') || file === '_COMMON.md' || file === 'README.md') continue;
         const filePath = path.join(agentsDir, file);
         const content = fs.readFileSync(filePath, 'utf-8');
         const { tier, model } = parseAgentFrontmatter(content);
