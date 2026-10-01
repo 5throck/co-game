@@ -12,8 +12,8 @@ If you discover a security vulnerability in this project, **do not open a public
 
 Instead, please report it privately via one of the following channels:
 
-- **GitHub Security Advisory**: [Report a vulnerability](../../security/advisories/new) *(update this link to match your repo URL)*
-- **Email**: Contact [project owner] directly via GitHub
+- **GitHub Security Advisory**: [Report a vulnerability](https://github.com/5throck/co-game/security/advisories/new)
+- **Email**: None — contact the repo owner [@5throck](https://github.com/5throck) directly via GitHub
 
 ### What to include
 
