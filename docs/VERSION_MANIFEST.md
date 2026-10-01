@@ -1,6 +1,6 @@
 # VERSION_MANIFEST.md
 
-**Generated**: 2026-09-29T04:10:03.591Z
+**Generated**: 2026-10-01T00:19:32.556Z
 **Manifest Version**: 1.0
 **Location**: docs/VERSION_MANIFEST.md
 
@@ -19,21 +19,21 @@
 
 | Name | File | Tier | Model | Last Modified |
 |------|------|------|-------|---------------|
-| arcade-designer | agents/arcade-designer.md | high | inherit | 2026-09-05 |
-| architect | agents/architect.md | high | inherit | 2026-09-05 |
-| designer | agents/designer.md | medium | inherit | 2026-09-12 |
-| game-debugger | agents/game-debugger.md | medium | inherit | 2026-09-12 |
-| game-designer | agents/game-designer.md | high | inherit | 2026-09-05 |
-| game-developer | agents/game-developer.md | low | inherit | 2026-09-12 |
-| i18n-specialist | agents/i18n-specialist.md | medium | inherit | 2026-09-20 |
-| pm | agents/pm.md | medium | inherit | 2026-09-28 |
-| puzzle-designer | agents/puzzle-designer.md | high | inherit | 2026-09-05 |
+| arcade-designer | agents/arcade-designer.md | high | inherit | 2026-09-29 |
+| architect | agents/architect.md | high | inherit | 2026-09-29 |
+| designer | agents/designer.md | medium | inherit | 2026-09-29 |
+| game-debugger | agents/game-debugger.md | medium | inherit | 2026-09-29 |
+| game-designer | agents/game-designer.md | high | inherit | 2026-09-29 |
+| game-developer | agents/game-developer.md | low | inherit | 2026-09-29 |
+| i18n-specialist | agents/i18n-specialist.md | medium | inherit | 2026-09-29 |
+| pm | agents/pm.md | medium | inherit | 2026-09-29 |
+| puzzle-designer | agents/puzzle-designer.md | high | inherit | 2026-09-29 |
 | README_ko | agents/README_ko.md | N/A | N/A | 2026-09-05 |
-| security-monitor | agents/security-monitor.md | medium | inherit | 2026-09-12 |
-| sound-designer | agents/sound-designer.md | medium | inherit | 2026-09-12 |
-| stack-setup | agents/stack-setup.md | low | inherit | 2026-09-12 |
-| test-runner | agents/test-runner.md | medium | inherit | 2026-09-12 |
-| visual-artist | agents/visual-artist.md | medium | inherit | 2026-09-12 |
+| security-monitor | agents/security-monitor.md | medium | inherit | 2026-09-29 |
+| sound-designer | agents/sound-designer.md | medium | inherit | 2026-09-29 |
+| stack-setup | agents/stack-setup.md | low | inherit | 2026-09-29 |
+| test-runner | agents/test-runner.md | medium | inherit | 2026-09-29 |
+| visual-artist | agents/visual-artist.md | medium | inherit | 2026-09-29 |
 
 ---
 
