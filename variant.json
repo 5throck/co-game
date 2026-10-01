@@ -1,0 +1,21 @@
+{
+  "name": "co-game",
+  "description": "Game development variant for HTML5 Canvas games using Vanilla TypeScript. Specialized agents for game design, arcade/puzzle genres, visual art, sound, engine implementation, debugging, and testing, plus architecture planning, security monitoring, and tech-stack setup.",
+  "variant_type": "game",
+  "status": "stable",
+  "version": "1.0.0",
+  "inherits_common": "templates/common",
+  "created_at": "2026-09-05T00:00:00.000Z",
+  "lifecycle": {
+    "statusSince": "2026-08-12",
+    "lastTransition": "initial → beta on 2026-07-08 → stable on 2026-08-12",
+    "stablePromotedOn": "2026-08-12"
+  },
+  "agents": [],
+  "skills": [],
+  "country_config": {
+    "profiles_dir": "docs/countries",
+    "supported": [],
+    "default": null
+  }
+}
