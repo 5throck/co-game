@@ -25,7 +25,14 @@ jobs:
 
       - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
         with:
-          bun-version: latest
+          # LOCAL-PATCH(upstream-request: pending): template default `latest`
+          # resolved to bun 1.3.14 on CI, which cannot parse lockfileVersion 2
+          # bun.lock. Repro: CI run 36924701121.
+          #
+          # Pinned: `latest` resolved to bun 1.3.14 on CI, which cannot parse
+          # lockfileVersion 2 (local-verified 1.4.2). Same rationale as the L0
+          # root test.yml pin.
+          bun-version: 1.4.2
 
       # package.json lives at the repository root, not under scripts/.
       - name: Install dependencies
@@ -45,7 +52,14 @@ jobs:
           persist-credentials: false
       - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
         with:
-          bun-version: latest
+          # LOCAL-PATCH(upstream-request: pending): template default `latest`
+          # resolved to bun 1.3.14 on CI, which cannot parse lockfileVersion 2
+          # bun.lock. Repro: CI run 36924701121.
+          #
+          # Pinned: `latest` resolved to bun 1.3.14 on CI, which cannot parse
+          # lockfileVersion 2 (local-verified 1.4.2). Same rationale as the L0
+          # root test.yml pin.
+          bun-version: 1.4.2
 
       - name: Install dependencies
         if: ${{ hashFiles('bun.lock') != '' }}
@@ -114,9 +128,14 @@ jobs:
 
       - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
         with:
+          # LOCAL-PATCH(upstream-request: pending): template default "1.3.x"
+          # cannot parse this repo's lockfileVersion 2 bun.lock.
+          # Repro: CI run 36924701121.
+          #
           # Pinned minor line — `latest` is intentionally avoided here; bump this
-          # deliberately so unit tests track a known Bun release.
-          bun-version: "1.3.x"
+          # deliberately so unit tests track a known Bun release. 1.4.x required:
+          # this repo's bun.lock is lockfileVersion 2, which 1.3.x cannot parse.
+          bun-version: "1.4.x"
 
       # The detect step (not the job-level if) is the real gate: it is the only
       # way to check package.json for a test:unit script, since hashFiles() is
