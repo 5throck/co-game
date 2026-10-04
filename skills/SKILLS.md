@@ -14,7 +14,7 @@ This directory contains variant-specific skills for the `co-game` template.
 | `accessibility-audit` | 1.1.0 | active | pm | 2026-09-06 | — | Promoted from co-design (L2-as-basis per ADR-0068 plan): automated WCAG 2.1 AA audits via axe-core |
 | `agent-lifecycle-manager` | 1.3.0 | active | pm | 2026-09-21 | — | — |
 | `api-documentation` | 1.0.2 | active | pm | 2026-07-19 | — | Promoted from co-work/co-safety duplicate copies — generic REST/GraphQL/SDK documentation generation, not domain-specific |
-| `ci-triage` | 0.1.1 | active | pm | 2026-09-08 | — | CI failure triage and owner routing for scheduled health-check issues |
+| `ci-triage` | 0.2.0 | active | pm | 2026-10-04 | — | CI failure triage and owner routing for scheduled health-check issues |
 | `decision-record` | 1.1.0 | active | pm | 2026-08-25 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
 | `documentation-writing` | 1.0.3 | active | pm | 2026-07-19 | — | Promoted from co-work/co-safety duplicate copies — generic guide/manual/tutorial writing, not domain-specific |
 | `evidence-ledger` | 1.1.0 | active | pm | 2026-08-25 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
