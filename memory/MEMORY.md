@@ -4,13 +4,14 @@
 
 | Date | Summary |
 |------|---------|
+| [2026-10-07](2026-10-07.md) | chore: upgrade template to 0.13.1 |
 | [2026-10-05](2026-10-05.md) | chore: upgrade template to 0.12.0 |
 | [2026-10-03](2026-10-03.md) | chore(upgrade): template sync v0.10.0 delivery (2026-10-03) |
 | [2026-10-02](2026-10-02.md) | chore(upgrade): template sync v0.9.0 fleet rollout (T-20261001-021) |
 | [2026-09-30](2026-09-30.md) | chore: update |
 | [2026-10-01](2026-10-01.md) | chore: update |
-| [2026-09-29](2026-09-29.md) | chore(upgrade): template sync v0.8.0 (auto-release 2026-09-29) |
-| [2026-09-28](2026-09-28.md) | chore: project-state sync and drift resolution (graft #1048 guard, manifest drift closed) |
+| 2026-09-29 | chore(upgrade): template sync v0.8.0 (auto-release 2026-09-29) |
+| 2026-09-28 | chore: project-state sync and drift resolution (graft #1048 guard, manifest drift closed) |
 | 2026-09-27 | chore(upgrade): template sync v0.7.0 (auto-release 2026-09-27) |
 | 2026-09-26 | feat(agents): W4 thin-dispatcher conversion — §3/§4/§5 bodies to governance references, docs/governance/agents/ delivered (ADR-0090) |
 | 2026-09-25 | chore(upgrade): template sync 2026-09-25 — deliver audit helper chain (Design Gate repair) |
