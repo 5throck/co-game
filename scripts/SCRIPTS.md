@@ -59,15 +59,15 @@ bun run <alias>                     # via package.json alias (preferred for CI)
 | `agent-create.ts` | L0 | 1.0.1 | active | —| —| L0+L1 | —|
 | `skill-session-review.ts` | L0 | 1.1.0 | active | `--date`, `--json`, `--dry-run` | —| L0+L1 | —|
 | `design-lint.ts` | L0 | 2.1.0 | active | —| —| L0+L1 | —|
-| `co-game/validate-asset-manifest.ts` | L0 | 1.0.0 | active | — | — | common | — |
-| `co-game/bundle-html.ts` | L0 | 1.0.0 | active | — | — | common | — |
+| `co-game/validate-asset-manifest.ts` | L2 | 1.0.0 | active | — | — | L2-only | — |
+| `co-game/bundle-html.ts` | L2 | 1.0.0 | active | — | — | L2-only | — |
 | `agent-delete.ts` | L0 | 1.0.1 | active | —| —| L0+L1 | —|
 | `agent-lifecycle-audit.ts` | L0 | 1.7.0 | active | —| —| L0+L1 | —|
 | `agent-list.ts` | L0 | 1.1.0 | active | —| —| L0+L1 | —|
 | `agent-verify.ts` | L0 | 1.0.2 | active | —| —| L0+L1 | —|
 | `analyze-git-history.ts` | L0 | 1.0.2 | active | —| —| L0+L1 | —|
 | `archive-memory.ts` | L0 | 1.1.0 | active | —| —| L0+L1 | —|
-| `audit-variant.ts` | L0 | 1.0.0 | active | Variant audit hook (co-game, ADR-0044 / audit.ts §27): FAILs when tracked files carry machine-local absolute paths (graft issue #1048 re-bake guard); WARNs when the untracked `.claude/helpers/graft.local.json` override is absent. | —| common | — |
+| `audit-variant.ts` | L3 | 1.0.0 | active | Variant audit hook (co-game, ADR-0044 / audit.ts §27): FAILs when tracked files carry machine-local absolute paths (graft issue #1048 re-bake guard); WARNs when the untracked `.claude/helpers/graft.local.json` override is absent. | —| L3 | — |
 | `audit.ts` | L0 | 2.51.0 | active | —| —| L0+L1 | —|
 | `cleanup-completed-md.ts` | L0 | 1.1.0 | active | —| —| L0+L1 | —|
 | `clear-pm-approval.ts` | L0 | 1.0.0 | active | —| —| L0+L1 | —|
