@@ -1,61 +1,188 @@
 {
-  "version": 1,
-  "graph_profile": "deg/v1",
+  "version": 2,
+  "graph_profile": "deg/v2",
   "nodes": [
     {
-      "id": "accessibility-audit",
-      "type": "skill",
-      "layer": "L3"
-    },
-    {
-      "id": "agent-lifecycle-manager",
-      "type": "skill",
-      "layer": "L3"
-    },
-    {
-      "id": "api-documentation",
-      "type": "skill",
-      "layer": "L3"
-    },
-    {
-      "id": "arcade-designer",
+      "id": "agent:root/arcade-designer",
       "type": "agent",
-      "layer": "L3"
+      "layer": "L3",
+      "name": "arcade-designer",
+      "scope": "root",
+      "capability": "arcade-designer",
+      "content_hash": "984faf29bd0ff597",
+      "version": "1.0.1",
+      "mirrors": [
+        "agents/arcade-designer.md"
+      ]
     },
     {
-      "id": "arcade-physics",
-      "type": "skill",
-      "layer": "L3"
-    },
-    {
-      "id": "architect",
+      "id": "agent:root/architect",
       "type": "agent",
-      "layer": "L3"
+      "layer": "L3",
+      "name": "architect",
+      "scope": "root",
+      "capability": "architect",
+      "content_hash": "4edbb7e43ba2bac5",
+      "version": "1.0.1",
+      "mirrors": [
+        "agents/architect.md"
+      ]
     },
     {
-      "id": "ci-triage",
-      "type": "skill",
-      "layer": "L3"
-    },
-    {
-      "id": "code-review",
-      "type": "skill",
-      "layer": "L3"
-    },
-    {
-      "id": "decision-record",
-      "type": "skill",
-      "layer": "L3"
-    },
-    {
-      "id": "design-foundation",
-      "type": "skill",
-      "layer": "L3"
-    },
-    {
-      "id": "designer",
+      "id": "agent:root/designer",
       "type": "agent",
-      "layer": "L3"
+      "layer": "L3",
+      "name": "designer",
+      "scope": "root",
+      "capability": "designer",
+      "content_hash": "0fce3595e7e8f8c9",
+      "version": "1.0.1",
+      "mirrors": [
+        "agents/designer.md"
+      ]
+    },
+    {
+      "id": "agent:root/game-debugger",
+      "type": "agent",
+      "layer": "L3",
+      "name": "game-debugger",
+      "scope": "root",
+      "capability": "game-debugger",
+      "content_hash": "268f2272183c4717",
+      "version": "1.0.1",
+      "mirrors": [
+        "agents/game-debugger.md"
+      ]
+    },
+    {
+      "id": "agent:root/game-designer",
+      "type": "agent",
+      "layer": "L3",
+      "name": "game-designer",
+      "scope": "root",
+      "capability": "game-designer",
+      "content_hash": "f7d6e5ea1f03aab6",
+      "version": "1.0.1",
+      "mirrors": [
+        "agents/game-designer.md"
+      ]
+    },
+    {
+      "id": "agent:root/game-developer",
+      "type": "agent",
+      "layer": "L3",
+      "name": "game-developer",
+      "scope": "root",
+      "capability": "game-developer",
+      "content_hash": "1bb52fe37bfcb7aa",
+      "version": "1.0.1",
+      "mirrors": [
+        "agents/game-developer.md"
+      ]
+    },
+    {
+      "id": "agent:root/i18n-specialist",
+      "type": "agent",
+      "layer": "L3",
+      "name": "i18n-specialist",
+      "scope": "root",
+      "capability": "i18n-specialist",
+      "content_hash": "f9559e9bbb387f61",
+      "version": "1.0.0",
+      "mirrors": [
+        "agents/i18n-specialist.md"
+      ]
+    },
+    {
+      "id": "agent:root/pm",
+      "type": "agent",
+      "layer": "L3",
+      "name": "pm",
+      "scope": "root",
+      "capability": "pm",
+      "content_hash": "188c70c84d910e0c",
+      "version": "1.1.2",
+      "mirrors": [
+        "agents/pm.md"
+      ]
+    },
+    {
+      "id": "agent:root/puzzle-designer",
+      "type": "agent",
+      "layer": "L3",
+      "name": "puzzle-designer",
+      "scope": "root",
+      "capability": "puzzle-designer",
+      "content_hash": "8ec38fcfcd6dcd5c",
+      "version": "1.0.1",
+      "mirrors": [
+        "agents/puzzle-designer.md"
+      ]
+    },
+    {
+      "id": "agent:root/security-monitor",
+      "type": "agent",
+      "layer": "L3",
+      "name": "security-monitor",
+      "scope": "root",
+      "capability": "security-monitor",
+      "content_hash": "75c34bcc4eb083ad",
+      "version": "1.0.1",
+      "mirrors": [
+        "agents/security-monitor.md"
+      ]
+    },
+    {
+      "id": "agent:root/sound-designer",
+      "type": "agent",
+      "layer": "L3",
+      "name": "sound-designer",
+      "scope": "root",
+      "capability": "sound-designer",
+      "content_hash": "fbee6a2c3974bb93",
+      "version": "1.0.1",
+      "mirrors": [
+        "agents/sound-designer.md"
+      ]
+    },
+    {
+      "id": "agent:root/stack-setup",
+      "type": "agent",
+      "layer": "L3",
+      "name": "stack-setup",
+      "scope": "root",
+      "capability": "stack-setup",
+      "content_hash": "d4e609a9b85c49fa",
+      "version": "1.0.1",
+      "mirrors": [
+        "agents/stack-setup.md"
+      ]
+    },
+    {
+      "id": "agent:root/test-runner",
+      "type": "agent",
+      "layer": "L3",
+      "name": "test-runner",
+      "scope": "root",
+      "capability": "test-runner",
+      "content_hash": "1d6cc80bfc00ce2d",
+      "version": "1.0.1",
+      "mirrors": [
+        "agents/test-runner.md"
+      ]
+    },
+    {
+      "id": "agent:root/visual-artist",
+      "type": "agent",
+      "layer": "L3",
+      "name": "visual-artist",
+      "scope": "root",
+      "capability": "visual-artist",
+      "content_hash": "0bc63e5f64af5e3a",
+      "version": "1.0.1",
+      "mirrors": [
+        "agents/visual-artist.md"
+      ]
     },
     {
       "id": "doc:AGENTS.md",
@@ -65,91 +192,6 @@
     {
       "id": "doc:CODEX.md",
       "type": "doc",
-      "layer": "L3"
-    },
-    {
-      "id": "documentation-writing",
-      "type": "skill",
-      "layer": "L3"
-    },
-    {
-      "id": "evidence-ledger",
-      "type": "skill",
-      "layer": "L3"
-    },
-    {
-      "id": "explain-me",
-      "type": "skill",
-      "layer": "L3"
-    },
-    {
-      "id": "finishing-a-development-branch",
-      "type": "skill",
-      "layer": "L3"
-    },
-    {
-      "id": "game-debugger",
-      "type": "agent",
-      "layer": "L3"
-    },
-    {
-      "id": "game-designer",
-      "type": "agent",
-      "layer": "L3"
-    },
-    {
-      "id": "game-developer",
-      "type": "agent",
-      "layer": "L3"
-    },
-    {
-      "id": "gateguard",
-      "type": "skill",
-      "layer": "L3"
-    },
-    {
-      "id": "graft",
-      "type": "skill",
-      "layer": "L3"
-    },
-    {
-      "id": "handbook",
-      "type": "skill",
-      "layer": "L3"
-    },
-    {
-      "id": "handbook-sync-audit",
-      "type": "skill",
-      "layer": "L3"
-    },
-    {
-      "id": "i18n-audit",
-      "type": "skill",
-      "layer": "L3"
-    },
-    {
-      "id": "i18n-formatting",
-      "type": "skill",
-      "layer": "L3"
-    },
-    {
-      "id": "i18n-layout",
-      "type": "skill",
-      "layer": "L3"
-    },
-    {
-      "id": "i18n-locale-config",
-      "type": "skill",
-      "layer": "L3"
-    },
-    {
-      "id": "i18n-specialist",
-      "type": "agent",
-      "layer": "L3"
-    },
-    {
-      "id": "meeting-facilitation",
-      "type": "skill",
       "layer": "L3"
     },
     {
@@ -243,21 +285,6 @@
       "layer": "L3"
     },
     {
-      "id": "platform-command-lifecycle-manager",
-      "type": "skill",
-      "layer": "L3"
-    },
-    {
-      "id": "platform-skill-lifecycle-manager",
-      "type": "skill",
-      "layer": "L3"
-    },
-    {
-      "id": "pm",
-      "type": "agent",
-      "layer": "L3"
-    },
-    {
       "id": "procedure.co-game.game-architecture-design",
       "type": "procedure",
       "layer": "L3"
@@ -293,69 +320,742 @@
       "layer": "L3"
     },
     {
-      "id": "project-review",
+      "id": "skill:root/accessibility-audit",
       "type": "skill",
-      "layer": "L3"
+      "layer": "L3",
+      "name": "accessibility-audit",
+      "scope": "root",
+      "capability": "accessibility-audit",
+      "content_hash": "aa244933ce706aa7",
+      "version": "1.1.0",
+      "mirrors": [
+        "skills/accessibility-audit/SKILL.md",
+        ".claude/skills/accessibility-audit/SKILL.md",
+        ".gemini/skills/accessibility-audit/SKILL.md",
+        ".agents/skills/accessibility-audit/SKILL.md",
+        ".codex/skills/accessibility-audit/SKILL.md",
+        ".hermes/skills/accessibility-audit/SKILL.md"
+      ]
     },
     {
-      "id": "puzzle-designer",
-      "type": "agent",
-      "layer": "L3"
-    },
-    {
-      "id": "refactoring",
+      "id": "skill:root/agent-lifecycle-manager",
       "type": "skill",
-      "layer": "L3"
+      "layer": "L3",
+      "name": "agent-lifecycle-manager",
+      "scope": "root",
+      "capability": "agent-lifecycle-manager",
+      "content_hash": "5f3763d3efa41c1b",
+      "version": "1.3.0",
+      "mirrors": [
+        "skills/agent-lifecycle-manager/SKILL.md",
+        ".claude/skills/agent-lifecycle-manager/SKILL.md",
+        ".gemini/skills/agent-lifecycle-manager/SKILL.md",
+        ".agents/skills/agent-lifecycle-manager/SKILL.md",
+        ".codex/skills/agent-lifecycle-manager/SKILL.md",
+        ".hermes/skills/agent-lifecycle-manager/SKILL.md"
+      ]
     },
     {
-      "id": "research-analysis",
+      "id": "skill:root/api-documentation",
       "type": "skill",
-      "layer": "L3"
+      "layer": "L3",
+      "name": "api-documentation",
+      "scope": "root",
+      "capability": "api-documentation",
+      "content_hash": "e080e5852535bf67",
+      "version": "1.0.2",
+      "mirrors": [
+        "skills/api-documentation/SKILL.md",
+        ".claude/skills/api-documentation/SKILL.md",
+        ".gemini/skills/api-documentation/SKILL.md",
+        ".agents/skills/api-documentation/SKILL.md",
+        ".codex/skills/api-documentation/SKILL.md",
+        ".hermes/skills/api-documentation/SKILL.md"
+      ]
     },
     {
-      "id": "script-lifecycle-manager",
+      "id": "skill:root/arcade-physics",
       "type": "skill",
-      "layer": "L3"
+      "layer": "L3",
+      "name": "arcade-physics",
+      "scope": "root",
+      "capability": "arcade-physics",
+      "content_hash": "7d2545f67a04e71a",
+      "version": "1.0.0",
+      "mirrors": [
+        "skills/arcade-physics/SKILL.md",
+        ".claude/skills/arcade-physics/SKILL.md",
+        ".gemini/skills/arcade-physics/SKILL.md",
+        ".agents/skills/arcade-physics/SKILL.md",
+        ".codex/skills/arcade-physics/SKILL.md",
+        ".hermes/skills/arcade-physics/SKILL.md"
+      ]
     },
     {
-      "id": "security-monitor",
-      "type": "agent",
-      "layer": "L3"
-    },
-    {
-      "id": "security-scan",
+      "id": "skill:root/ci-triage",
       "type": "skill",
-      "layer": "L3"
+      "layer": "L3",
+      "name": "ci-triage",
+      "scope": "root",
+      "capability": "ci-triage",
+      "content_hash": "c10cba25e7560168",
+      "version": "0.2.0",
+      "mirrors": [
+        "skills/ci-triage/SKILL.md",
+        ".claude/skills/ci-triage/SKILL.md",
+        ".gemini/skills/ci-triage/SKILL.md",
+        ".agents/skills/ci-triage/SKILL.md",
+        ".codex/skills/ci-triage/SKILL.md",
+        ".hermes/skills/ci-triage/SKILL.md"
+      ]
     },
     {
-      "id": "service-design",
+      "id": "skill:root/code-review",
       "type": "skill",
-      "layer": "L3"
+      "layer": "L3",
+      "name": "code-review",
+      "scope": "root",
+      "capability": "game-code-review",
+      "content_hash": "84a8c5b0308263c0",
+      "version": "1.0.1",
+      "mirrors": [
+        "skills/code-review/SKILL.md",
+        ".claude/skills/code-review/SKILL.md",
+        ".gemini/skills/code-review/SKILL.md",
+        ".agents/skills/code-review/SKILL.md",
+        ".codex/skills/code-review/SKILL.md",
+        ".hermes/skills/code-review/SKILL.md"
+      ]
     },
     {
-      "id": "skill-lifecycle-manager",
+      "id": "skill:root/decision-record",
       "type": "skill",
-      "layer": "L3"
+      "layer": "L3",
+      "name": "decision-record",
+      "scope": "root",
+      "capability": "decision-record",
+      "content_hash": "af9dd89ccdeec7b2",
+      "version": "1.1.0",
+      "mirrors": [
+        "skills/decision-record/SKILL.md",
+        ".claude/skills/decision-record/SKILL.md",
+        ".gemini/skills/decision-record/SKILL.md",
+        ".agents/skills/decision-record/SKILL.md",
+        ".codex/skills/decision-record/SKILL.md",
+        ".hermes/skills/decision-record/SKILL.md"
+      ]
     },
     {
-      "id": "sound-designer",
-      "type": "agent",
-      "layer": "L3"
-    },
-    {
-      "id": "sound-synth",
+      "id": "skill:root/design-foundation",
       "type": "skill",
-      "layer": "L3"
+      "layer": "L3",
+      "name": "design-foundation",
+      "scope": "root",
+      "capability": "design-foundation",
+      "content_hash": "0f50cf02ea552572",
+      "version": "1.1.0",
+      "mirrors": [
+        "skills/design-foundation/SKILL.md",
+        ".claude/skills/design-foundation/SKILL.md",
+        ".gemini/skills/design-foundation/SKILL.md",
+        ".agents/skills/design-foundation/SKILL.md",
+        ".codex/skills/design-foundation/SKILL.md",
+        ".hermes/skills/design-foundation/SKILL.md"
+      ]
     },
     {
-      "id": "source-command-commit-push-pr",
+      "id": "skill:root/documentation-writing",
       "type": "skill",
-      "layer": "L3"
+      "layer": "L3",
+      "name": "documentation-writing",
+      "scope": "root",
+      "capability": "documentation-writing",
+      "content_hash": "d0f7731ae22fc0ad",
+      "version": "1.0.3",
+      "mirrors": [
+        "skills/documentation-writing/SKILL.md",
+        ".claude/skills/documentation-writing/SKILL.md",
+        ".gemini/skills/documentation-writing/SKILL.md",
+        ".agents/skills/documentation-writing/SKILL.md",
+        ".codex/skills/documentation-writing/SKILL.md",
+        ".hermes/skills/documentation-writing/SKILL.md"
+      ]
     },
     {
-      "id": "stack-setup",
-      "type": "agent",
-      "layer": "L3"
+      "id": "skill:root/evidence-ledger",
+      "type": "skill",
+      "layer": "L3",
+      "name": "evidence-ledger",
+      "scope": "root",
+      "capability": "evidence-ledger",
+      "content_hash": "7c15e880b454b203",
+      "version": "1.1.0",
+      "mirrors": [
+        "skills/evidence-ledger/SKILL.md",
+        ".claude/skills/evidence-ledger/SKILL.md",
+        ".gemini/skills/evidence-ledger/SKILL.md",
+        ".agents/skills/evidence-ledger/SKILL.md",
+        ".codex/skills/evidence-ledger/SKILL.md",
+        ".hermes/skills/evidence-ledger/SKILL.md"
+      ]
+    },
+    {
+      "id": "skill:root/explain-me",
+      "type": "skill",
+      "layer": "L3",
+      "name": "explain-me",
+      "scope": "root",
+      "capability": "explain-me",
+      "content_hash": "7bff142975a1c6c7",
+      "version": "1.0.0",
+      "mirrors": [
+        "skills/explain-me/SKILL.md",
+        ".claude/skills/explain-me/SKILL.md",
+        ".gemini/skills/explain-me/SKILL.md",
+        ".agents/skills/explain-me/SKILL.md",
+        ".codex/skills/explain-me/SKILL.md",
+        ".hermes/skills/explain-me/SKILL.md"
+      ]
+    },
+    {
+      "id": "skill:root/finishing-a-development-branch",
+      "type": "skill",
+      "layer": "L3",
+      "name": "finishing-a-development-branch",
+      "scope": "root",
+      "capability": "finishing-a-development-branch",
+      "content_hash": "7aa95cd39dce01f1",
+      "version": "1.0.1",
+      "mirrors": [
+        "skills/finishing-a-development-branch/SKILL.md",
+        ".claude/skills/finishing-a-development-branch/SKILL.md",
+        ".gemini/skills/finishing-a-development-branch/SKILL.md",
+        ".agents/skills/finishing-a-development-branch/SKILL.md",
+        ".codex/skills/finishing-a-development-branch/SKILL.md",
+        ".hermes/skills/finishing-a-development-branch/SKILL.md"
+      ]
+    },
+    {
+      "id": "skill:root/gateguard",
+      "type": "skill",
+      "layer": "L3",
+      "name": "gateguard",
+      "scope": "root",
+      "capability": "gateguard",
+      "content_hash": "bde1c264aec7b18c",
+      "version": "1.0.2",
+      "mirrors": [
+        "skills/gateguard/SKILL.md",
+        ".claude/skills/gateguard/SKILL.md",
+        ".gemini/skills/gateguard/SKILL.md",
+        ".agents/skills/gateguard/SKILL.md",
+        ".codex/skills/gateguard/SKILL.md",
+        ".hermes/skills/gateguard/SKILL.md"
+      ]
+    },
+    {
+      "id": "skill:root/graft",
+      "type": "skill",
+      "layer": "L3",
+      "name": "graft",
+      "scope": "root",
+      "capability": "graft",
+      "content_hash": "7b0e3c17d08aedae",
+      "version": "1.0.0",
+      "mirrors": [
+        "skills/graft/SKILL.md",
+        ".claude/skills/graft/SKILL.md",
+        ".gemini/skills/graft/SKILL.md",
+        ".agents/skills/graft/SKILL.md",
+        ".codex/skills/graft/SKILL.md",
+        ".hermes/skills/graft/SKILL.md"
+      ]
+    },
+    {
+      "id": "skill:root/handbook",
+      "type": "skill",
+      "layer": "L3",
+      "name": "handbook",
+      "scope": "root",
+      "capability": "handbook",
+      "content_hash": "a9bd82eded8b1661",
+      "version": "0.6.0",
+      "mirrors": [
+        "skills/handbook/SKILL.md",
+        ".claude/skills/handbook/SKILL.md",
+        ".gemini/skills/handbook/SKILL.md",
+        ".agents/skills/handbook/SKILL.md",
+        ".codex/skills/handbook/SKILL.md",
+        ".hermes/skills/handbook/SKILL.md"
+      ]
+    },
+    {
+      "id": "skill:root/handbook-sync-audit",
+      "type": "skill",
+      "layer": "L3",
+      "name": "handbook-sync-audit",
+      "scope": "root",
+      "capability": "handbook-sync-audit",
+      "content_hash": "fc3909fb71e5d0a2",
+      "version": "1.0.5",
+      "mirrors": [
+        "skills/handbook-sync-audit/SKILL.md",
+        ".claude/skills/handbook-sync-audit/SKILL.md",
+        ".gemini/skills/handbook-sync-audit/SKILL.md",
+        ".agents/skills/handbook-sync-audit/SKILL.md",
+        ".codex/skills/handbook-sync-audit/SKILL.md",
+        ".hermes/skills/handbook-sync-audit/SKILL.md"
+      ]
+    },
+    {
+      "id": "skill:root/i18n-audit",
+      "type": "skill",
+      "layer": "L3",
+      "name": "i18n-audit",
+      "scope": "root",
+      "capability": "i18n-audit",
+      "content_hash": "5029572bc159b21d",
+      "version": "1.0.0",
+      "mirrors": [
+        "skills/i18n-audit/SKILL.md",
+        ".claude/skills/i18n-audit/SKILL.md",
+        ".gemini/skills/i18n-audit/SKILL.md",
+        ".agents/skills/i18n-audit/SKILL.md",
+        ".codex/skills/i18n-audit/SKILL.md",
+        ".hermes/skills/i18n-audit/SKILL.md"
+      ]
+    },
+    {
+      "id": "skill:root/i18n-formatting",
+      "type": "skill",
+      "layer": "L3",
+      "name": "i18n-formatting",
+      "scope": "root",
+      "capability": "i18n-formatting",
+      "content_hash": "db8381f1fbb2ed31",
+      "version": "1.0.0",
+      "mirrors": [
+        "skills/i18n-formatting/SKILL.md",
+        ".claude/skills/i18n-formatting/SKILL.md",
+        ".gemini/skills/i18n-formatting/SKILL.md",
+        ".agents/skills/i18n-formatting/SKILL.md",
+        ".codex/skills/i18n-formatting/SKILL.md",
+        ".hermes/skills/i18n-formatting/SKILL.md"
+      ]
+    },
+    {
+      "id": "skill:root/i18n-layout",
+      "type": "skill",
+      "layer": "L3",
+      "name": "i18n-layout",
+      "scope": "root",
+      "capability": "i18n-layout",
+      "content_hash": "7a078ebadc5c908f",
+      "version": "1.0.0",
+      "mirrors": [
+        "skills/i18n-layout/SKILL.md",
+        ".claude/skills/i18n-layout/SKILL.md",
+        ".gemini/skills/i18n-layout/SKILL.md",
+        ".agents/skills/i18n-layout/SKILL.md",
+        ".codex/skills/i18n-layout/SKILL.md",
+        ".hermes/skills/i18n-layout/SKILL.md"
+      ]
+    },
+    {
+      "id": "skill:root/i18n-locale-config",
+      "type": "skill",
+      "layer": "L3",
+      "name": "i18n-locale-config",
+      "scope": "root",
+      "capability": "i18n-locale-config",
+      "content_hash": "3878ed90d1fad170",
+      "version": "1.0.0",
+      "mirrors": [
+        "skills/i18n-locale-config/SKILL.md",
+        ".claude/skills/i18n-locale-config/SKILL.md",
+        ".gemini/skills/i18n-locale-config/SKILL.md",
+        ".agents/skills/i18n-locale-config/SKILL.md",
+        ".codex/skills/i18n-locale-config/SKILL.md",
+        ".hermes/skills/i18n-locale-config/SKILL.md"
+      ]
+    },
+    {
+      "id": "skill:root/meeting-facilitation",
+      "type": "skill",
+      "layer": "L3",
+      "name": "meeting-facilitation",
+      "scope": "root",
+      "capability": "meeting-facilitation",
+      "content_hash": "4514fc0c89279ad1",
+      "version": "1.4.4",
+      "mirrors": [
+        "skills/meeting-facilitation/SKILL.md",
+        ".claude/skills/meeting-facilitation/SKILL.md",
+        ".gemini/skills/meeting-facilitation/SKILL.md",
+        ".agents/skills/meeting-facilitation/SKILL.md",
+        ".codex/skills/meeting-facilitation/SKILL.md",
+        ".hermes/skills/meeting-facilitation/SKILL.md"
+      ]
+    },
+    {
+      "id": "skill:root/platform-command-lifecycle-manager",
+      "type": "skill",
+      "layer": "L3",
+      "name": "platform-command-lifecycle-manager",
+      "scope": "root",
+      "capability": "platform-command-lifecycle-manager",
+      "content_hash": "392bf490b9ef6b44",
+      "version": "1.0.3",
+      "mirrors": [
+        "skills/platform-command-lifecycle-manager/SKILL.md",
+        ".claude/skills/platform-command-lifecycle-manager/SKILL.md",
+        ".gemini/skills/platform-command-lifecycle-manager/SKILL.md",
+        ".agents/skills/platform-command-lifecycle-manager/SKILL.md",
+        ".codex/skills/platform-command-lifecycle-manager/SKILL.md",
+        ".hermes/skills/platform-command-lifecycle-manager/SKILL.md"
+      ]
+    },
+    {
+      "id": "skill:root/platform-skill-lifecycle-manager",
+      "type": "skill",
+      "layer": "L3",
+      "name": "platform-skill-lifecycle-manager",
+      "scope": "root",
+      "capability": "platform-skill-lifecycle-manager",
+      "content_hash": "08e425f43401cabc",
+      "version": "1.0.2",
+      "mirrors": [
+        "skills/platform-skill-lifecycle-manager/SKILL.md",
+        ".claude/skills/platform-skill-lifecycle-manager/SKILL.md",
+        ".gemini/skills/platform-skill-lifecycle-manager/SKILL.md",
+        ".agents/skills/platform-skill-lifecycle-manager/SKILL.md",
+        ".codex/skills/platform-skill-lifecycle-manager/SKILL.md",
+        ".hermes/skills/platform-skill-lifecycle-manager/SKILL.md"
+      ]
+    },
+    {
+      "id": "skill:root/project-review",
+      "type": "skill",
+      "layer": "L3",
+      "name": "project-review",
+      "scope": "root",
+      "capability": "project-review",
+      "content_hash": "0193167933931b10",
+      "version": "1.3.2",
+      "mirrors": [
+        "skills/project-review/SKILL.md",
+        ".claude/skills/project-review/SKILL.md",
+        ".gemini/skills/project-review/SKILL.md",
+        ".agents/skills/project-review/SKILL.md",
+        ".codex/skills/project-review/SKILL.md",
+        ".hermes/skills/project-review/SKILL.md"
+      ]
+    },
+    {
+      "id": "skill:root/refactoring",
+      "type": "skill",
+      "layer": "L3",
+      "name": "refactoring",
+      "scope": "root",
+      "capability": "refactoring",
+      "content_hash": "ac456953a305a80b",
+      "version": "1.0.1",
+      "mirrors": [
+        "skills/refactoring/SKILL.md",
+        ".claude/skills/refactoring/SKILL.md",
+        ".gemini/skills/refactoring/SKILL.md",
+        ".agents/skills/refactoring/SKILL.md",
+        ".codex/skills/refactoring/SKILL.md",
+        ".hermes/skills/refactoring/SKILL.md"
+      ]
+    },
+    {
+      "id": "skill:root/research-analysis",
+      "type": "skill",
+      "layer": "L3",
+      "name": "research-analysis",
+      "scope": "root",
+      "capability": "research-analysis",
+      "content_hash": "1e9a79fcdf108919",
+      "version": "1.0.2",
+      "mirrors": [
+        "skills/research-analysis/SKILL.md",
+        ".claude/skills/research-analysis/SKILL.md",
+        ".gemini/skills/research-analysis/SKILL.md",
+        ".agents/skills/research-analysis/SKILL.md",
+        ".codex/skills/research-analysis/SKILL.md",
+        ".hermes/skills/research-analysis/SKILL.md"
+      ]
+    },
+    {
+      "id": "skill:root/script-lifecycle-manager",
+      "type": "skill",
+      "layer": "L3",
+      "name": "script-lifecycle-manager",
+      "scope": "root",
+      "capability": "script-lifecycle-manager",
+      "content_hash": "ff4bf06dcbc99aac",
+      "version": "1.2.2",
+      "mirrors": [
+        "skills/script-lifecycle-manager/SKILL.md",
+        ".claude/skills/script-lifecycle-manager/SKILL.md",
+        ".gemini/skills/script-lifecycle-manager/SKILL.md",
+        ".agents/skills/script-lifecycle-manager/SKILL.md",
+        ".codex/skills/script-lifecycle-manager/SKILL.md",
+        ".hermes/skills/script-lifecycle-manager/SKILL.md"
+      ]
+    },
+    {
+      "id": "skill:root/security-scan",
+      "type": "skill",
+      "layer": "L3",
+      "name": "security-scan",
+      "scope": "root",
+      "capability": "security-scan",
+      "content_hash": "3e12b15970e57e69",
+      "version": "1.2.0",
+      "mirrors": [
+        "skills/security-scan/SKILL.md",
+        ".claude/skills/security-scan/SKILL.md",
+        ".gemini/skills/security-scan/SKILL.md",
+        ".agents/skills/security-scan/SKILL.md",
+        ".codex/skills/security-scan/SKILL.md",
+        ".hermes/skills/security-scan/SKILL.md"
+      ]
+    },
+    {
+      "id": "skill:root/service-design",
+      "type": "skill",
+      "layer": "L3",
+      "name": "service-design",
+      "scope": "root",
+      "capability": "service-design",
+      "content_hash": "771b77446626ad51",
+      "version": "1.1.0",
+      "mirrors": [
+        "skills/service-design/SKILL.md",
+        ".claude/skills/service-design/SKILL.md",
+        ".gemini/skills/service-design/SKILL.md",
+        ".agents/skills/service-design/SKILL.md",
+        ".codex/skills/service-design/SKILL.md",
+        ".hermes/skills/service-design/SKILL.md"
+      ]
+    },
+    {
+      "id": "skill:root/skill-lifecycle-manager",
+      "type": "skill",
+      "layer": "L3",
+      "name": "skill-lifecycle-manager",
+      "scope": "root",
+      "capability": "skill-lifecycle-manager",
+      "content_hash": "883308f6fa2d77b7",
+      "version": "1.5.0",
+      "mirrors": [
+        "skills/skill-lifecycle-manager/SKILL.md",
+        ".claude/skills/skill-lifecycle-manager/SKILL.md",
+        ".gemini/skills/skill-lifecycle-manager/SKILL.md",
+        ".agents/skills/skill-lifecycle-manager/SKILL.md",
+        ".codex/skills/skill-lifecycle-manager/SKILL.md",
+        ".hermes/skills/skill-lifecycle-manager/SKILL.md"
+      ]
+    },
+    {
+      "id": "skill:root/sound-synth",
+      "type": "skill",
+      "layer": "L3",
+      "name": "sound-synth",
+      "scope": "root",
+      "capability": "sound-synth",
+      "content_hash": "b80c89cd935e707f",
+      "version": "1.0.0",
+      "mirrors": [
+        "skills/sound-synth/SKILL.md",
+        ".claude/skills/sound-synth/SKILL.md",
+        ".gemini/skills/sound-synth/SKILL.md",
+        ".agents/skills/sound-synth/SKILL.md",
+        ".codex/skills/sound-synth/SKILL.md",
+        ".hermes/skills/sound-synth/SKILL.md"
+      ]
+    },
+    {
+      "id": "skill:root/source-command-commit-push-pr",
+      "type": "skill",
+      "layer": "L3",
+      "name": "source-command-commit-push-pr",
+      "scope": "root",
+      "capability": "source-command-commit-push-pr",
+      "content_hash": "4fa915cd81a96c7b",
+      "version": "1.0.3",
+      "mirrors": [
+        "skills/source-command-commit-push-pr/SKILL.md",
+        ".claude/skills/source-command-commit-push-pr/SKILL.md",
+        ".gemini/skills/source-command-commit-push-pr/SKILL.md",
+        ".agents/skills/source-command-commit-push-pr/SKILL.md",
+        ".codex/skills/source-command-commit-push-pr/SKILL.md",
+        ".hermes/skills/source-command-commit-push-pr/SKILL.md"
+      ]
+    },
+    {
+      "id": "skill:root/standup-synthesizer",
+      "type": "skill",
+      "layer": "L3",
+      "name": "standup-synthesizer",
+      "scope": "root",
+      "capability": "standup-synthesizer",
+      "content_hash": "c74ddbdf4afc867f",
+      "version": "1.0.0",
+      "mirrors": [
+        "skills/standup-synthesizer/SKILL.md",
+        ".claude/skills/standup-synthesizer/SKILL.md",
+        ".gemini/skills/standup-synthesizer/SKILL.md",
+        ".agents/skills/standup-synthesizer/SKILL.md",
+        ".codex/skills/standup-synthesizer/SKILL.md",
+        ".hermes/skills/standup-synthesizer/SKILL.md"
+      ]
+    },
+    {
+      "id": "skill:root/sync",
+      "type": "skill",
+      "layer": "L3",
+      "name": "sync",
+      "scope": "root",
+      "capability": "sync",
+      "content_hash": "661843888f616b5a",
+      "version": "1.8.0",
+      "mirrors": [
+        "skills/sync/SKILL.md",
+        ".claude/skills/sync/SKILL.md",
+        ".gemini/skills/sync/SKILL.md",
+        ".agents/skills/sync/SKILL.md",
+        ".codex/skills/sync/SKILL.md",
+        ".hermes/skills/sync/SKILL.md"
+      ]
+    },
+    {
+      "id": "skill:root/team-builder",
+      "type": "skill",
+      "layer": "L3",
+      "name": "team-builder",
+      "scope": "root",
+      "capability": "team-builder",
+      "content_hash": "b2d442108c2f0c78",
+      "version": "1.1.0",
+      "mirrors": [
+        "skills/team-builder/SKILL.md",
+        ".claude/skills/team-builder/SKILL.md",
+        ".gemini/skills/team-builder/SKILL.md",
+        ".agents/skills/team-builder/SKILL.md",
+        ".codex/skills/team-builder/SKILL.md",
+        ".hermes/skills/team-builder/SKILL.md"
+      ]
+    },
+    {
+      "id": "skill:root/test-driven-development",
+      "type": "skill",
+      "layer": "L3",
+      "name": "test-driven-development",
+      "scope": "root",
+      "capability": "test-driven-development",
+      "content_hash": "31bdc8f895a4e8ae",
+      "version": "1.0.0",
+      "mirrors": [
+        "skills/test-driven-development/SKILL.md",
+        ".claude/skills/test-driven-development/SKILL.md",
+        ".gemini/skills/test-driven-development/SKILL.md",
+        ".agents/skills/test-driven-development/SKILL.md",
+        ".codex/skills/test-driven-development/SKILL.md",
+        ".hermes/skills/test-driven-development/SKILL.md"
+      ]
+    },
+    {
+      "id": "skill:root/token-usage-lint",
+      "type": "skill",
+      "layer": "L3",
+      "name": "token-usage-lint",
+      "scope": "root",
+      "capability": "token-usage-lint",
+      "content_hash": "e7762c79dcc9a7f2",
+      "version": "1.1.0",
+      "mirrors": [
+        "skills/token-usage-lint/SKILL.md",
+        ".claude/skills/token-usage-lint/SKILL.md",
+        ".gemini/skills/token-usage-lint/SKILL.md",
+        ".agents/skills/token-usage-lint/SKILL.md",
+        ".codex/skills/token-usage-lint/SKILL.md",
+        ".hermes/skills/token-usage-lint/SKILL.md"
+      ]
+    },
+    {
+      "id": "skill:root/translate",
+      "type": "skill",
+      "layer": "L3",
+      "name": "translate",
+      "scope": "root",
+      "capability": "translate",
+      "content_hash": "130763d32d8932dc",
+      "version": "1.0.3",
+      "mirrors": [
+        "skills/translate/SKILL.md",
+        ".claude/skills/translate/SKILL.md",
+        ".gemini/skills/translate/SKILL.md",
+        ".agents/skills/translate/SKILL.md",
+        ".codex/skills/translate/SKILL.md",
+        ".hermes/skills/translate/SKILL.md"
+      ]
+    },
+    {
+      "id": "skill:root/ui-ux-design-intelligence",
+      "type": "skill",
+      "layer": "L3",
+      "name": "ui-ux-design-intelligence",
+      "scope": "root",
+      "capability": "ui-ux-design-intelligence",
+      "content_hash": "584f569c20014122",
+      "version": "1.0.1",
+      "mirrors": [
+        "skills/ui-ux-design-intelligence/SKILL.md",
+        ".claude/skills/ui-ux-design-intelligence/SKILL.md",
+        ".gemini/skills/ui-ux-design-intelligence/SKILL.md",
+        ".agents/skills/ui-ux-design-intelligence/SKILL.md",
+        ".codex/skills/ui-ux-design-intelligence/SKILL.md",
+        ".hermes/skills/ui-ux-design-intelligence/SKILL.md"
+      ]
+    },
+    {
+      "id": "skill:root/update-bun-packages",
+      "type": "skill",
+      "layer": "L3",
+      "name": "update-bun-packages",
+      "scope": "root",
+      "capability": "update-bun-packages",
+      "content_hash": "d051c963862b0514",
+      "version": "1.3.1",
+      "mirrors": [
+        "skills/update-bun-packages/SKILL.md",
+        ".claude/skills/update-bun-packages/SKILL.md",
+        ".gemini/skills/update-bun-packages/SKILL.md",
+        ".agents/skills/update-bun-packages/SKILL.md",
+        ".codex/skills/update-bun-packages/SKILL.md",
+        ".hermes/skills/update-bun-packages/SKILL.md"
+      ]
+    },
+    {
+      "id": "skill:root/zod-contract-gate",
+      "type": "skill",
+      "layer": "L3",
+      "name": "zod-contract-gate",
+      "scope": "root",
+      "capability": "zod-contract-gate",
+      "content_hash": "81deab19c0e351e7",
+      "version": "1.0.2",
+      "mirrors": [
+        "skills/zod-contract-gate/SKILL.md",
+        ".claude/skills/zod-contract-gate/SKILL.md",
+        ".gemini/skills/zod-contract-gate/SKILL.md",
+        ".agents/skills/zod-contract-gate/SKILL.md",
+        ".codex/skills/zod-contract-gate/SKILL.md",
+        ".hermes/skills/zod-contract-gate/SKILL.md"
+      ]
     },
     {
       "id": "stage.co-game.S1",
@@ -366,545 +1066,106 @@
       "id": "stage.co-game.S2",
       "type": "stage",
       "layer": "L3"
-    },
-    {
-      "id": "standup-synthesizer",
-      "type": "skill",
-      "layer": "L3"
-    },
-    {
-      "id": "sync",
-      "type": "skill",
-      "layer": "L3"
-    },
-    {
-      "id": "team-builder",
-      "type": "skill",
-      "layer": "L3"
-    },
-    {
-      "id": "test-driven-development",
-      "type": "skill",
-      "layer": "L3"
-    },
-    {
-      "id": "test-runner",
-      "type": "agent",
-      "layer": "L3"
-    },
-    {
-      "id": "token-usage-lint",
-      "type": "skill",
-      "layer": "L3"
-    },
-    {
-      "id": "translate",
-      "type": "skill",
-      "layer": "L3"
-    },
-    {
-      "id": "ui-ux-design-intelligence",
-      "type": "skill",
-      "layer": "L3"
-    },
-    {
-      "id": "update-bun-packages",
-      "type": "skill",
-      "layer": "L3"
-    },
-    {
-      "id": "visual-artist",
-      "type": "agent",
-      "layer": "L3"
-    },
-    {
-      "id": "zod-contract-gate",
-      "type": "skill",
-      "layer": "L3"
     }
   ],
   "edges": [
     {
-      "type": "composes_with",
-      "from": "agent-lifecycle-manager",
-      "to": "skill-lifecycle-manager",
-      "source": "relates_to",
-      "symmetric": true,
-      "provenance": {
-        "file": "skills/agent-lifecycle-manager/SKILL.md",
-        "field": "relates_to",
-        "index": 0
-      }
-    },
-    {
       "type": "references",
-      "from": "agent-lifecycle-manager",
-      "to": "skill-lifecycle-manager",
-      "source": "prose"
-    },
-    {
-      "type": "composes_with",
-      "from": "arcade-physics",
-      "to": "code-review",
-      "source": "relates_to",
-      "symmetric": true,
-      "provenance": {
-        "file": "skills/arcade-physics/SKILL.md",
-        "field": "relates_to",
-        "index": 4
-      }
-    },
-    {
-      "type": "references",
-      "from": "arcade-physics",
-      "to": "code-review",
-      "source": "prose"
-    },
-    {
-      "type": "composes_with",
-      "from": "arcade-physics",
-      "to": "documentation-writing",
-      "source": "relates_to",
-      "symmetric": true,
-      "provenance": {
-        "file": "skills/arcade-physics/SKILL.md",
-        "field": "relates_to",
-        "index": 3
-      }
-    },
-    {
-      "type": "used_by",
-      "from": "arcade-physics",
-      "to": "game-developer",
-      "source": "required_skills",
-      "provenance": {
-        "file": "agents/game-developer.md",
-        "field": "required_skills",
-        "index": 0
-      }
-    },
-    {
-      "type": "produces",
-      "from": "arcade-physics",
-      "to": "output_type.arcade_reference_notes",
-      "source": "procedure_schema"
-    },
-    {
-      "type": "produces",
-      "from": "arcade-physics",
-      "to": "output_type.feel_requirements",
-      "source": "procedure_schema"
-    },
-    {
-      "type": "produces",
-      "from": "arcade-physics",
-      "to": "output_type.level_archetypes",
-      "source": "procedure_schema"
-    },
-    {
-      "type": "produces",
-      "from": "arcade-physics",
-      "to": "output_type.level_plan",
-      "source": "procedure_schema"
-    },
-    {
-      "type": "produces",
-      "from": "arcade-physics",
-      "to": "output_type.tuning_parameters",
-      "source": "procedure_schema"
-    },
-    {
-      "type": "produces",
-      "from": "arcade-physics",
-      "to": "output_type.tuning_plan",
-      "source": "procedure_schema"
-    },
-    {
-      "type": "composes_with",
-      "from": "arcade-physics",
-      "to": "research-analysis",
-      "source": "relates_to",
-      "symmetric": true,
-      "provenance": {
-        "file": "skills/arcade-physics/SKILL.md",
-        "field": "relates_to",
-        "index": 0
-      }
-    },
-    {
-      "type": "follows",
-      "from": "arcade-physics",
-      "to": "sound-synth",
-      "source": "relates_to",
-      "provenance": {
-        "file": "skills/arcade-physics/SKILL.md",
-        "field": "relates_to",
-        "index": 2
-      }
-    },
-    {
-      "type": "references",
-      "from": "arcade-physics",
-      "to": "sound-synth",
-      "source": "prose"
-    },
-    {
-      "type": "composes_with",
-      "from": "arcade-physics",
-      "to": "test-driven-development",
-      "source": "relates_to",
-      "symmetric": true,
-      "provenance": {
-        "file": "skills/arcade-physics/SKILL.md",
-        "field": "relates_to",
-        "index": 1
-      }
-    },
-    {
-      "type": "references",
-      "from": "arcade-physics",
-      "to": "test-driven-development",
+      "from": "agent:root/i18n-specialist",
+      "to": "skill:root/i18n-audit",
       "source": "prose"
     },
     {
       "type": "references",
-      "from": "ci-triage",
-      "to": "project-review",
+      "from": "agent:root/i18n-specialist",
+      "to": "skill:root/i18n-formatting",
       "source": "prose"
     },
     {
-      "type": "follows",
-      "from": "code-review",
-      "to": "arcade-physics",
-      "source": "relates_to",
-      "provenance": {
-        "file": "skills/code-review/SKILL.md",
-        "field": "relates_to",
-        "index": 0
-      }
-    },
-    {
-      "type": "produces",
-      "from": "code-review",
-      "to": "output_type.defect_report",
-      "source": "procedure_schema"
-    },
-    {
-      "type": "produces",
-      "from": "code-review",
-      "to": "output_type.defect_sweep_report",
-      "source": "procedure_schema"
-    },
-    {
-      "type": "follows",
-      "from": "code-review",
-      "to": "test-driven-development",
-      "source": "relates_to",
-      "provenance": {
-        "file": "skills/code-review/SKILL.md",
-        "field": "relates_to",
-        "index": 1
-      }
-    },
-    {
       "type": "references",
-      "from": "decision-record",
-      "to": "evidence-ledger",
+      "from": "agent:root/i18n-specialist",
+      "to": "skill:root/i18n-layout",
       "source": "prose"
     },
     {
-      "type": "composes_with",
-      "from": "design-foundation",
-      "to": "accessibility-audit",
-      "source": "relates_to",
-      "symmetric": true,
-      "provenance": {
-        "file": "skills/design-foundation/SKILL.md",
-        "field": "relates_to",
-        "index": 2
-      }
-    },
-    {
       "type": "references",
-      "from": "design-foundation",
-      "to": "accessibility-audit",
+      "from": "agent:root/i18n-specialist",
+      "to": "skill:root/i18n-locale-config",
       "source": "prose"
     },
     {
-      "type": "composes_with",
-      "from": "design-foundation",
-      "to": "token-usage-lint",
-      "source": "relates_to",
-      "symmetric": true,
-      "provenance": {
-        "file": "skills/design-foundation/SKILL.md",
-        "field": "relates_to",
-        "index": 1
-      }
-    },
-    {
       "type": "references",
-      "from": "design-foundation",
-      "to": "token-usage-lint",
+      "from": "agent:root/i18n-specialist",
+      "to": "skill:root/translate",
       "source": "prose"
     },
     {
-      "type": "enables",
-      "from": "design-foundation",
-      "to": "ui-ux-design-intelligence",
-      "source": "relates_to",
-      "provenance": {
-        "file": "skills/design-foundation/SKILL.md",
-        "field": "relates_to",
-        "index": 0
-      }
+      "type": "references",
+      "from": "agent:root/pm",
+      "to": "skill:root/agent-lifecycle-manager",
+      "source": "prose"
     },
     {
       "type": "references",
-      "from": "design-foundation",
-      "to": "ui-ux-design-intelligence",
+      "from": "agent:root/pm",
+      "to": "skill:root/decision-record",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "agent:root/pm",
+      "to": "skill:root/skill-lifecycle-manager",
       "source": "prose"
     },
     {
       "type": "cites_skill",
       "from": "doc:AGENTS.md",
-      "to": "agent-lifecycle-manager",
+      "to": "skill:root/agent-lifecycle-manager",
       "source": "workflow-doc"
     },
     {
       "type": "cites_skill",
       "from": "doc:AGENTS.md",
-      "to": "meeting-facilitation",
+      "to": "skill:root/meeting-facilitation",
       "source": "workflow-doc"
     },
     {
       "type": "cites_skill",
       "from": "doc:AGENTS.md",
-      "to": "skill-lifecycle-manager",
+      "to": "skill:root/skill-lifecycle-manager",
       "source": "workflow-doc"
     },
     {
       "type": "cites_skill",
       "from": "doc:CODEX.md",
-      "to": "meeting-facilitation",
+      "to": "skill:root/meeting-facilitation",
       "source": "workflow-doc"
     },
     {
-      "type": "produces",
-      "from": "documentation-writing",
-      "to": "output_type.content_integration_notes",
-      "source": "procedure_schema"
-    },
-    {
-      "type": "composes_with",
-      "from": "documentation-writing",
-      "to": "team-builder",
-      "source": "relates_to",
-      "symmetric": true,
-      "provenance": {
-        "file": "skills/documentation-writing/SKILL.md",
-        "field": "relates_to",
-        "index": 0
-      }
-    },
-    {
-      "type": "references",
-      "from": "evidence-ledger",
-      "to": "decision-record",
-      "source": "prose"
-    },
-    {
-      "type": "references",
-      "from": "handbook",
-      "to": "handbook-sync-audit",
-      "source": "prose"
-    },
-    {
-      "type": "references",
-      "from": "handbook-sync-audit",
-      "to": "handbook",
-      "source": "prose"
-    },
-    {
-      "type": "references",
-      "from": "handbook-sync-audit",
-      "to": "project-review",
-      "source": "prose"
-    },
-    {
-      "type": "references",
-      "from": "i18n-audit",
-      "to": "i18n-formatting",
-      "source": "prose"
-    },
-    {
-      "type": "references",
-      "from": "i18n-audit",
-      "to": "i18n-layout",
-      "source": "prose"
-    },
-    {
-      "type": "references",
-      "from": "i18n-audit",
-      "to": "i18n-locale-config",
-      "source": "prose"
-    },
-    {
-      "type": "references",
-      "from": "i18n-formatting",
-      "to": "i18n-layout",
-      "source": "prose"
-    },
-    {
-      "type": "references",
-      "from": "i18n-formatting",
-      "to": "i18n-locale-config",
-      "source": "prose"
-    },
-    {
-      "type": "references",
-      "from": "i18n-formatting",
-      "to": "translate",
-      "source": "prose"
-    },
-    {
-      "type": "references",
-      "from": "i18n-layout",
-      "to": "i18n-formatting",
-      "source": "prose"
-    },
-    {
-      "type": "references",
-      "from": "i18n-layout",
-      "to": "i18n-locale-config",
-      "source": "prose"
-    },
-    {
-      "type": "references",
-      "from": "i18n-layout",
-      "to": "translate",
-      "source": "prose"
-    },
-    {
-      "type": "references",
-      "from": "i18n-locale-config",
-      "to": "i18n-formatting",
-      "source": "prose"
-    },
-    {
-      "type": "references",
-      "from": "i18n-locale-config",
-      "to": "i18n-layout",
-      "source": "prose"
-    },
-    {
-      "type": "references",
-      "from": "i18n-locale-config",
-      "to": "translate",
-      "source": "prose"
-    },
-    {
-      "type": "references",
-      "from": "i18n-specialist",
-      "to": "i18n-audit",
-      "source": "prose"
-    },
-    {
-      "type": "references",
-      "from": "i18n-specialist",
-      "to": "i18n-formatting",
-      "source": "prose"
-    },
-    {
-      "type": "references",
-      "from": "i18n-specialist",
-      "to": "i18n-layout",
-      "source": "prose"
-    },
-    {
-      "type": "references",
-      "from": "i18n-specialist",
-      "to": "i18n-locale-config",
-      "source": "prose"
-    },
-    {
-      "type": "references",
-      "from": "i18n-specialist",
-      "to": "translate",
-      "source": "prose"
-    },
-    {
-      "type": "references",
-      "from": "meeting-facilitation",
-      "to": "project-review",
-      "source": "prose"
-    },
-    {
-      "type": "references",
-      "from": "meeting-facilitation",
-      "to": "team-builder",
-      "source": "prose"
-    },
-    {
-      "type": "references",
-      "from": "pm",
-      "to": "agent-lifecycle-manager",
-      "source": "prose"
-    },
-    {
-      "type": "references",
-      "from": "pm",
-      "to": "decision-record",
-      "source": "prose"
-    },
-    {
-      "type": "references",
-      "from": "pm",
-      "to": "skill-lifecycle-manager",
-      "source": "prose"
-    },
-    {
       "type": "step_by_agent",
       "from": "procedure.co-game.game-architecture-design",
-      "to": "arcade-designer",
+      "to": "agent:root/arcade-designer",
       "source": "procedure_schema",
       "actor_type": "agent"
     },
     {
-      "type": "step_uses_skill",
-      "from": "procedure.co-game.game-architecture-design",
-      "to": "arcade-physics",
-      "source": "procedure_schema"
-    },
-    {
-      "type": "step_uses_skill",
-      "from": "procedure.co-game.game-architecture-design",
-      "to": "arcade-physics",
-      "source": "procedure_schema"
-    },
-    {
-      "type": "step_uses_skill",
-      "from": "procedure.co-game.game-architecture-design",
-      "to": "arcade-physics",
-      "source": "procedure_schema"
-    },
-    {
       "type": "step_by_agent",
       "from": "procedure.co-game.game-architecture-design",
-      "to": "architect",
+      "to": "agent:root/architect",
       "source": "procedure_schema",
       "actor_type": "agent"
     },
     {
-      "type": "step_uses_skill",
+      "type": "step_by_agent",
       "from": "procedure.co-game.game-architecture-design",
-      "to": "code-review",
-      "source": "procedure_schema"
+      "to": "agent:root/game-designer",
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "step_by_agent",
       "from": "procedure.co-game.game-architecture-design",
-      "to": "game-designer",
+      "to": "agent:root/puzzle-designer",
       "source": "procedure_schema",
       "actor_type": "agent"
     },
@@ -927,11 +1188,16 @@
       "source": "procedure_schema"
     },
     {
-      "type": "step_by_agent",
+      "type": "step_uses_skill",
       "from": "procedure.co-game.game-architecture-design",
-      "to": "puzzle-designer",
-      "source": "procedure_schema",
-      "actor_type": "agent"
+      "to": "skill:root/arcade-physics",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_uses_skill",
+      "from": "procedure.co-game.game-architecture-design",
+      "to": "skill:root/code-review",
+      "source": "procedure_schema"
     },
     {
       "type": "in_stage",
@@ -942,39 +1208,35 @@
     {
       "type": "step_by_agent",
       "from": "procedure.co-game.game-concept-design",
-      "to": "arcade-designer",
-      "source": "procedure_schema",
-      "actor_type": "agent"
-    },
-    {
-      "type": "step_uses_skill",
-      "from": "procedure.co-game.game-concept-design",
-      "to": "arcade-physics",
-      "source": "procedure_schema"
-    },
-    {
-      "type": "step_uses_skill",
-      "from": "procedure.co-game.game-concept-design",
-      "to": "arcade-physics",
-      "source": "procedure_schema"
-    },
-    {
-      "type": "step_uses_skill",
-      "from": "procedure.co-game.game-concept-design",
-      "to": "arcade-physics",
-      "source": "procedure_schema"
-    },
-    {
-      "type": "step_by_agent",
-      "from": "procedure.co-game.game-concept-design",
-      "to": "architect",
+      "to": "agent:root/arcade-designer",
       "source": "procedure_schema",
       "actor_type": "agent"
     },
     {
       "type": "step_by_agent",
       "from": "procedure.co-game.game-concept-design",
-      "to": "game-designer",
+      "to": "agent:root/architect",
+      "source": "procedure_schema",
+      "actor_type": "agent"
+    },
+    {
+      "type": "step_by_agent",
+      "from": "procedure.co-game.game-concept-design",
+      "to": "agent:root/game-designer",
+      "source": "procedure_schema",
+      "actor_type": "agent"
+    },
+    {
+      "type": "step_by_agent",
+      "from": "procedure.co-game.game-concept-design",
+      "to": "agent:root/puzzle-designer",
+      "source": "procedure_schema",
+      "actor_type": "agent"
+    },
+    {
+      "type": "step_by_agent",
+      "from": "procedure.co-game.game-concept-design",
+      "to": "agent:root/stack-setup",
       "source": "procedure_schema",
       "actor_type": "agent"
     },
@@ -991,24 +1253,22 @@
       "source": "procedure_schema"
     },
     {
-      "type": "step_by_agent",
+      "type": "step_uses_skill",
       "from": "procedure.co-game.game-concept-design",
-      "to": "puzzle-designer",
-      "source": "procedure_schema",
-      "actor_type": "agent"
+      "to": "skill:root/arcade-physics",
+      "source": "procedure_schema"
     },
     {
       "type": "step_uses_skill",
       "from": "procedure.co-game.game-concept-design",
-      "to": "research-analysis",
+      "to": "skill:root/research-analysis",
       "source": "procedure_schema"
     },
     {
-      "type": "step_by_agent",
+      "type": "step_uses_skill",
       "from": "procedure.co-game.game-concept-design",
-      "to": "stack-setup",
-      "source": "procedure_schema",
-      "actor_type": "agent"
+      "to": "skill:root/test-driven-development",
+      "source": "procedure_schema"
     },
     {
       "type": "in_stage",
@@ -1017,29 +1277,25 @@
       "source": "process_schema"
     },
     {
-      "type": "step_uses_skill",
-      "from": "procedure.co-game.game-concept-design",
-      "to": "test-driven-development",
-      "source": "procedure_schema"
-    },
-    {
-      "type": "step_uses_skill",
-      "from": "procedure.co-game.game-content-production",
-      "to": "arcade-physics",
-      "source": "procedure_schema"
-    },
-    {
       "type": "step_by_agent",
       "from": "procedure.co-game.game-content-production",
-      "to": "designer",
+      "to": "agent:root/designer",
       "source": "procedure_schema",
       "actor_type": "agent"
     },
     {
-      "type": "step_uses_skill",
+      "type": "step_by_agent",
       "from": "procedure.co-game.game-content-production",
-      "to": "documentation-writing",
-      "source": "procedure_schema"
+      "to": "agent:root/sound-designer",
+      "source": "procedure_schema",
+      "actor_type": "agent"
+    },
+    {
+      "type": "step_by_agent",
+      "from": "procedure.co-game.game-content-production",
+      "to": "agent:root/visual-artist",
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "produces",
@@ -1054,16 +1310,21 @@
       "source": "procedure_schema"
     },
     {
-      "type": "step_by_agent",
+      "type": "step_uses_skill",
       "from": "procedure.co-game.game-content-production",
-      "to": "sound-designer",
-      "source": "procedure_schema",
-      "actor_type": "agent"
+      "to": "skill:root/arcade-physics",
+      "source": "procedure_schema"
     },
     {
       "type": "step_uses_skill",
       "from": "procedure.co-game.game-content-production",
-      "to": "sound-synth",
+      "to": "skill:root/documentation-writing",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_uses_skill",
+      "from": "procedure.co-game.game-content-production",
+      "to": "skill:root/sound-synth",
       "source": "procedure_schema"
     },
     {
@@ -1074,34 +1335,22 @@
     },
     {
       "type": "step_by_agent",
-      "from": "procedure.co-game.game-content-production",
-      "to": "visual-artist",
-      "source": "procedure_schema",
-      "actor_type": "agent"
-    },
-    {
-      "type": "step_uses_skill",
       "from": "procedure.co-game.game-release-verification",
-      "to": "code-review",
-      "source": "procedure_schema"
-    },
-    {
-      "type": "step_uses_skill",
-      "from": "procedure.co-game.game-release-verification",
-      "to": "code-review",
-      "source": "procedure_schema"
-    },
-    {
-      "type": "step_by_agent",
-      "from": "procedure.co-game.game-release-verification",
-      "to": "game-debugger",
+      "to": "agent:root/game-debugger",
       "source": "procedure_schema",
       "actor_type": "agent"
     },
     {
       "type": "step_by_agent",
       "from": "procedure.co-game.game-release-verification",
-      "to": "game-developer",
+      "to": "agent:root/game-developer",
+      "source": "procedure_schema",
+      "actor_type": "agent"
+    },
+    {
+      "type": "step_by_agent",
+      "from": "procedure.co-game.game-release-verification",
+      "to": "agent:root/test-runner",
       "source": "procedure_schema",
       "actor_type": "agent"
     },
@@ -1118,29 +1367,36 @@
       "source": "procedure_schema"
     },
     {
+      "type": "step_uses_skill",
+      "from": "procedure.co-game.game-release-verification",
+      "to": "skill:root/code-review",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_uses_skill",
+      "from": "procedure.co-game.game-release-verification",
+      "to": "skill:root/test-driven-development",
+      "source": "procedure_schema"
+    },
+    {
       "type": "in_stage",
       "from": "procedure.co-game.game-release-verification",
       "to": "stage.co-game.S1",
       "source": "process_schema"
     },
     {
-      "type": "step_uses_skill",
-      "from": "procedure.co-game.game-release-verification",
-      "to": "test-driven-development",
-      "source": "procedure_schema"
-    },
-    {
       "type": "step_by_agent",
-      "from": "procedure.co-game.game-release-verification",
-      "to": "test-runner",
+      "from": "procedure.co-game.game-security-bootstrap",
+      "to": "agent:root/security-monitor",
       "source": "procedure_schema",
       "actor_type": "agent"
     },
     {
-      "type": "step_uses_skill",
+      "type": "step_by_agent",
       "from": "procedure.co-game.game-security-bootstrap",
-      "to": "code-review",
-      "source": "procedure_schema"
+      "to": "agent:root/stack-setup",
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "produces",
@@ -1161,18 +1417,16 @@
       "source": "procedure_schema"
     },
     {
-      "type": "step_by_agent",
+      "type": "step_uses_skill",
       "from": "procedure.co-game.game-security-bootstrap",
-      "to": "security-monitor",
-      "source": "procedure_schema",
-      "actor_type": "agent"
+      "to": "skill:root/code-review",
+      "source": "procedure_schema"
     },
     {
-      "type": "step_by_agent",
+      "type": "step_uses_skill",
       "from": "procedure.co-game.game-security-bootstrap",
-      "to": "stack-setup",
-      "source": "procedure_schema",
-      "actor_type": "agent"
+      "to": "skill:root/test-driven-development",
+      "source": "procedure_schema"
     },
     {
       "type": "in_stage",
@@ -1181,16 +1435,11 @@
       "source": "process_schema"
     },
     {
-      "type": "step_uses_skill",
-      "from": "procedure.co-game.game-security-bootstrap",
-      "to": "test-driven-development",
-      "source": "procedure_schema"
-    },
-    {
-      "type": "step_uses_skill",
+      "type": "step_by_agent",
       "from": "procedure.co-game.game-security-retrospective",
-      "to": "code-review",
-      "source": "procedure_schema"
+      "to": "agent:root/security-monitor",
+      "source": "procedure_schema",
+      "actor_type": "agent"
     },
     {
       "type": "produces",
@@ -1205,11 +1454,10 @@
       "source": "procedure_schema"
     },
     {
-      "type": "step_by_agent",
+      "type": "step_uses_skill",
       "from": "procedure.co-game.game-security-retrospective",
-      "to": "security-monitor",
-      "source": "procedure_schema",
-      "actor_type": "agent"
+      "to": "skill:root/code-review",
+      "source": "procedure_schema"
     },
     {
       "type": "in_stage",
@@ -1218,35 +1466,23 @@
       "source": "process_schema"
     },
     {
-      "type": "step_uses_skill",
-      "from": "procedure.co-game.gameplay-feature-loop",
-      "to": "arcade-physics",
-      "source": "procedure_schema"
-    },
-    {
-      "type": "step_uses_skill",
-      "from": "procedure.co-game.gameplay-feature-loop",
-      "to": "code-review",
-      "source": "procedure_schema"
-    },
-    {
       "type": "step_by_agent",
       "from": "procedure.co-game.gameplay-feature-loop",
-      "to": "game-debugger",
+      "to": "agent:root/game-debugger",
       "source": "procedure_schema",
       "actor_type": "agent"
     },
     {
       "type": "step_by_agent",
       "from": "procedure.co-game.gameplay-feature-loop",
-      "to": "game-designer",
+      "to": "agent:root/game-designer",
       "source": "procedure_schema",
       "actor_type": "agent"
     },
     {
       "type": "step_by_agent",
       "from": "procedure.co-game.gameplay-feature-loop",
-      "to": "game-developer",
+      "to": "agent:root/game-developer",
       "source": "procedure_schema",
       "actor_type": "agent"
     },
@@ -1257,21 +1493,418 @@
       "source": "procedure_schema"
     },
     {
+      "type": "step_uses_skill",
+      "from": "procedure.co-game.gameplay-feature-loop",
+      "to": "skill:root/arcade-physics",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_uses_skill",
+      "from": "procedure.co-game.gameplay-feature-loop",
+      "to": "skill:root/code-review",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "step_uses_skill",
+      "from": "procedure.co-game.gameplay-feature-loop",
+      "to": "skill:root/test-driven-development",
+      "source": "procedure_schema"
+    },
+    {
       "type": "in_stage",
       "from": "procedure.co-game.gameplay-feature-loop",
       "to": "stage.co-game.S2",
       "source": "process_schema"
     },
     {
-      "type": "step_uses_skill",
-      "from": "procedure.co-game.gameplay-feature-loop",
-      "to": "test-driven-development",
+      "type": "composes_with",
+      "from": "skill:root/agent-lifecycle-manager",
+      "to": "skill:root/skill-lifecycle-manager",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/agent-lifecycle-manager/SKILL.md",
+        "field": "relates_to",
+        "index": 0
+      }
+    },
+    {
+      "type": "references",
+      "from": "skill:root/agent-lifecycle-manager",
+      "to": "skill:root/skill-lifecycle-manager",
+      "source": "prose"
+    },
+    {
+      "type": "used_by",
+      "from": "skill:root/arcade-physics",
+      "to": "agent:root/game-developer",
+      "source": "required_skills",
+      "provenance": {
+        "file": "agents/game-developer.md",
+        "field": "required_skills",
+        "index": 0
+      }
+    },
+    {
+      "type": "produces",
+      "from": "skill:root/arcade-physics",
+      "to": "output_type.arcade_reference_notes",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "produces",
+      "from": "skill:root/arcade-physics",
+      "to": "output_type.feel_requirements",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "produces",
+      "from": "skill:root/arcade-physics",
+      "to": "output_type.level_archetypes",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "produces",
+      "from": "skill:root/arcade-physics",
+      "to": "output_type.level_plan",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "produces",
+      "from": "skill:root/arcade-physics",
+      "to": "output_type.tuning_parameters",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "produces",
+      "from": "skill:root/arcade-physics",
+      "to": "output_type.tuning_plan",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "composes_with",
+      "from": "skill:root/arcade-physics",
+      "to": "skill:root/code-review",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/arcade-physics/SKILL.md",
+        "field": "relates_to",
+        "index": 4
+      }
+    },
+    {
+      "type": "references",
+      "from": "skill:root/arcade-physics",
+      "to": "skill:root/code-review",
+      "source": "prose"
+    },
+    {
+      "type": "composes_with",
+      "from": "skill:root/arcade-physics",
+      "to": "skill:root/documentation-writing",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/arcade-physics/SKILL.md",
+        "field": "relates_to",
+        "index": 3
+      }
+    },
+    {
+      "type": "composes_with",
+      "from": "skill:root/arcade-physics",
+      "to": "skill:root/research-analysis",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/arcade-physics/SKILL.md",
+        "field": "relates_to",
+        "index": 0
+      }
+    },
+    {
+      "type": "follows",
+      "from": "skill:root/arcade-physics",
+      "to": "skill:root/sound-synth",
+      "source": "relates_to",
+      "provenance": {
+        "file": "skills/arcade-physics/SKILL.md",
+        "field": "relates_to",
+        "index": 2
+      }
+    },
+    {
+      "type": "references",
+      "from": "skill:root/arcade-physics",
+      "to": "skill:root/sound-synth",
+      "source": "prose"
+    },
+    {
+      "type": "composes_with",
+      "from": "skill:root/arcade-physics",
+      "to": "skill:root/test-driven-development",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/arcade-physics/SKILL.md",
+        "field": "relates_to",
+        "index": 1
+      }
+    },
+    {
+      "type": "references",
+      "from": "skill:root/arcade-physics",
+      "to": "skill:root/test-driven-development",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "skill:root/ci-triage",
+      "to": "skill:root/project-review",
+      "source": "prose"
+    },
+    {
+      "type": "produces",
+      "from": "skill:root/code-review",
+      "to": "output_type.defect_report",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "produces",
+      "from": "skill:root/code-review",
+      "to": "output_type.defect_sweep_report",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "follows",
+      "from": "skill:root/code-review",
+      "to": "skill:root/arcade-physics",
+      "source": "relates_to",
+      "provenance": {
+        "file": "skills/code-review/SKILL.md",
+        "field": "relates_to",
+        "index": 0
+      }
+    },
+    {
+      "type": "follows",
+      "from": "skill:root/code-review",
+      "to": "skill:root/test-driven-development",
+      "source": "relates_to",
+      "provenance": {
+        "file": "skills/code-review/SKILL.md",
+        "field": "relates_to",
+        "index": 1
+      }
+    },
+    {
+      "type": "references",
+      "from": "skill:root/decision-record",
+      "to": "skill:root/evidence-ledger",
+      "source": "prose"
+    },
+    {
+      "type": "composes_with",
+      "from": "skill:root/design-foundation",
+      "to": "skill:root/accessibility-audit",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/design-foundation/SKILL.md",
+        "field": "relates_to",
+        "index": 2
+      }
+    },
+    {
+      "type": "references",
+      "from": "skill:root/design-foundation",
+      "to": "skill:root/accessibility-audit",
+      "source": "prose"
+    },
+    {
+      "type": "composes_with",
+      "from": "skill:root/design-foundation",
+      "to": "skill:root/token-usage-lint",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/design-foundation/SKILL.md",
+        "field": "relates_to",
+        "index": 1
+      }
+    },
+    {
+      "type": "references",
+      "from": "skill:root/design-foundation",
+      "to": "skill:root/token-usage-lint",
+      "source": "prose"
+    },
+    {
+      "type": "enables",
+      "from": "skill:root/design-foundation",
+      "to": "skill:root/ui-ux-design-intelligence",
+      "source": "relates_to",
+      "provenance": {
+        "file": "skills/design-foundation/SKILL.md",
+        "field": "relates_to",
+        "index": 0
+      }
+    },
+    {
+      "type": "references",
+      "from": "skill:root/design-foundation",
+      "to": "skill:root/ui-ux-design-intelligence",
+      "source": "prose"
+    },
+    {
+      "type": "produces",
+      "from": "skill:root/documentation-writing",
+      "to": "output_type.content_integration_notes",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "composes_with",
+      "from": "skill:root/documentation-writing",
+      "to": "skill:root/team-builder",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/documentation-writing/SKILL.md",
+        "field": "relates_to",
+        "index": 0
+      }
+    },
+    {
+      "type": "references",
+      "from": "skill:root/evidence-ledger",
+      "to": "skill:root/decision-record",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "skill:root/handbook",
+      "to": "skill:root/handbook-sync-audit",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "skill:root/handbook-sync-audit",
+      "to": "skill:root/handbook",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "skill:root/handbook-sync-audit",
+      "to": "skill:root/project-review",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "skill:root/i18n-audit",
+      "to": "skill:root/i18n-formatting",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "skill:root/i18n-audit",
+      "to": "skill:root/i18n-layout",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "skill:root/i18n-audit",
+      "to": "skill:root/i18n-locale-config",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "skill:root/i18n-formatting",
+      "to": "skill:root/i18n-layout",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "skill:root/i18n-formatting",
+      "to": "skill:root/i18n-locale-config",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "skill:root/i18n-formatting",
+      "to": "skill:root/translate",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "skill:root/i18n-layout",
+      "to": "skill:root/i18n-formatting",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "skill:root/i18n-layout",
+      "to": "skill:root/i18n-locale-config",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "skill:root/i18n-layout",
+      "to": "skill:root/translate",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "skill:root/i18n-locale-config",
+      "to": "skill:root/i18n-formatting",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "skill:root/i18n-locale-config",
+      "to": "skill:root/i18n-layout",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "skill:root/i18n-locale-config",
+      "to": "skill:root/translate",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "skill:root/meeting-facilitation",
+      "to": "skill:root/project-review",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "skill:root/meeting-facilitation",
+      "to": "skill:root/team-builder",
+      "source": "prose"
+    },
+    {
+      "type": "composes_with",
+      "from": "skill:root/refactoring",
+      "to": "skill:root/code-review",
+      "source": "relates_to",
+      "symmetric": true,
+      "provenance": {
+        "file": "skills/refactoring/SKILL.md",
+        "field": "relates_to",
+        "index": 0
+      }
+    },
+    {
+      "type": "produces",
+      "from": "skill:root/research-analysis",
+      "to": "output_type.feasibility_findings",
       "source": "procedure_schema"
     },
     {
       "type": "enables",
-      "from": "research-analysis",
-      "to": "documentation-writing",
+      "from": "skill:root/research-analysis",
+      "to": "skill:root/documentation-writing",
       "source": "relates_to",
       "provenance": {
         "file": "skills/research-analysis/SKILL.md",
@@ -1280,21 +1913,15 @@
       }
     },
     {
-      "type": "produces",
-      "from": "research-analysis",
-      "to": "output_type.feasibility_findings",
-      "source": "procedure_schema"
-    },
-    {
       "type": "references",
-      "from": "security-scan",
-      "to": "update-bun-packages",
+      "from": "skill:root/security-scan",
+      "to": "skill:root/update-bun-packages",
       "source": "prose"
     },
     {
       "type": "follows",
-      "from": "service-design",
-      "to": "accessibility-audit",
+      "from": "skill:root/service-design",
+      "to": "skill:root/accessibility-audit",
       "source": "relates_to",
       "provenance": {
         "file": "skills/service-design/SKILL.md",
@@ -1304,8 +1931,8 @@
     },
     {
       "type": "follows",
-      "from": "service-design",
-      "to": "token-usage-lint",
+      "from": "skill:root/service-design",
+      "to": "skill:root/token-usage-lint",
       "source": "relates_to",
       "provenance": {
         "file": "skills/service-design/SKILL.md",
@@ -1315,8 +1942,8 @@
     },
     {
       "type": "follows",
-      "from": "service-design",
-      "to": "ui-ux-design-intelligence",
+      "from": "skill:root/service-design",
+      "to": "skill:root/ui-ux-design-intelligence",
       "source": "relates_to",
       "provenance": {
         "file": "skills/service-design/SKILL.md",
@@ -1326,14 +1953,14 @@
     },
     {
       "type": "references",
-      "from": "skill-lifecycle-manager",
-      "to": "agent-lifecycle-manager",
+      "from": "skill:root/skill-lifecycle-manager",
+      "to": "skill:root/agent-lifecycle-manager",
       "source": "prose"
     },
     {
       "type": "composes_with",
-      "from": "skill-lifecycle-manager",
-      "to": "script-lifecycle-manager",
+      "from": "skill:root/skill-lifecycle-manager",
+      "to": "skill:root/script-lifecycle-manager",
       "source": "relates_to",
       "symmetric": true,
       "provenance": {
@@ -1343,9 +1970,15 @@
       }
     },
     {
+      "type": "produces",
+      "from": "skill:root/sound-synth",
+      "to": "output_type.audio_asset_set",
+      "source": "procedure_schema"
+    },
+    {
       "type": "follows",
-      "from": "sound-synth",
-      "to": "documentation-writing",
+      "from": "skill:root/sound-synth",
+      "to": "skill:root/documentation-writing",
       "source": "relates_to",
       "provenance": {
         "file": "skills/sound-synth/SKILL.md",
@@ -1354,38 +1987,21 @@
       }
     },
     {
-      "type": "produces",
-      "from": "sound-synth",
-      "to": "output_type.audio_asset_set",
-      "source": "procedure_schema"
-    },
-    {
       "type": "references",
-      "from": "team-builder",
-      "to": "agent-lifecycle-manager",
+      "from": "skill:root/team-builder",
+      "to": "skill:root/agent-lifecycle-manager",
       "source": "prose"
     },
     {
       "type": "references",
-      "from": "team-builder",
-      "to": "skill-lifecycle-manager",
+      "from": "skill:root/team-builder",
+      "to": "skill:root/skill-lifecycle-manager",
       "source": "prose"
-    },
-    {
-      "type": "follows",
-      "from": "test-driven-development",
-      "to": "code-review",
-      "source": "relates_to",
-      "provenance": {
-        "file": "skills/test-driven-development/SKILL.md",
-        "field": "relates_to",
-        "index": 0
-      }
     },
     {
       "type": "used_by",
-      "from": "test-driven-development",
-      "to": "game-debugger",
+      "from": "skill:root/test-driven-development",
+      "to": "agent:root/game-debugger",
       "source": "required_skills",
       "provenance": {
         "file": "agents/game-debugger.md",
@@ -1394,21 +2010,9 @@
       }
     },
     {
-      "type": "produces",
-      "from": "test-driven-development",
-      "to": "output_type.prototyping_environment",
-      "source": "procedure_schema"
-    },
-    {
-      "type": "produces",
-      "from": "test-driven-development",
-      "to": "output_type.regression_report",
-      "source": "procedure_schema"
-    },
-    {
       "type": "used_by",
-      "from": "test-driven-development",
-      "to": "test-runner",
+      "from": "skill:root/test-driven-development",
+      "to": "agent:root/test-runner",
       "source": "required_skills",
       "provenance": {
         "file": "agents/test-runner.md",
@@ -1417,9 +2021,32 @@
       }
     },
     {
+      "type": "produces",
+      "from": "skill:root/test-driven-development",
+      "to": "output_type.prototyping_environment",
+      "source": "procedure_schema"
+    },
+    {
+      "type": "produces",
+      "from": "skill:root/test-driven-development",
+      "to": "output_type.regression_report",
+      "source": "procedure_schema"
+    },
+    {
       "type": "follows",
-      "from": "token-usage-lint",
-      "to": "ui-ux-design-intelligence",
+      "from": "skill:root/test-driven-development",
+      "to": "skill:root/code-review",
+      "source": "relates_to",
+      "provenance": {
+        "file": "skills/test-driven-development/SKILL.md",
+        "field": "relates_to",
+        "index": 0
+      }
+    },
+    {
+      "type": "follows",
+      "from": "skill:root/token-usage-lint",
+      "to": "skill:root/ui-ux-design-intelligence",
       "source": "relates_to",
       "provenance": {
         "file": "skills/token-usage-lint/SKILL.md",
@@ -1429,8 +2056,8 @@
     },
     {
       "type": "composes_with",
-      "from": "translate",
-      "to": "documentation-writing",
+      "from": "skill:root/translate",
+      "to": "skill:root/documentation-writing",
       "source": "relates_to",
       "symmetric": true,
       "provenance": {
@@ -1441,8 +2068,8 @@
     },
     {
       "type": "follows",
-      "from": "ui-ux-design-intelligence",
-      "to": "documentation-writing",
+      "from": "skill:root/ui-ux-design-intelligence",
+      "to": "skill:root/documentation-writing",
       "source": "relates_to",
       "provenance": {
         "file": "skills/ui-ux-design-intelligence/SKILL.md",
