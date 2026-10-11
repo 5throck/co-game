@@ -4,6 +4,7 @@
 
 | Date | Summary |
 |------|---------|
+| [2026-10-12](2026-10-12.md) | chore: workspace sync |
 | [2026-10-11](2026-10-11.md) | chore: upgrade template to 0.16.0 |
 | [2026-10-08](2026-10-08.md) | chore: upgrade template to 0.14.0 |
 | [2026-10-07](2026-10-07.md) | chore: upgrade template to 0.13.1 |
