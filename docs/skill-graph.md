@@ -11,7 +11,7 @@
 | Skill (scope/name) | Layer | Version | Required-by Agents | Phases | Relates-to | Inputs | Outputs |
 |--------------------|-------|---------|-------------------|--------|------------|--------|---------|
 | `root/accessibility-audit` | L3 | 1.1.0 | — | — | — | — | — |
-| `root/agent-lifecycle-manager` | L3 | 1.3.0 | — | — | root/skill-lifecycle-manager (composes_with) | — | — |
+| `root/agent-lifecycle-manager` | L3 | 1.3.1 | — | — | root/skill-lifecycle-manager (composes_with) | — | — |
 | `root/api-documentation` | L3 | 1.0.2 | — | — | — | — | — |
 | `root/arcade-physics` | L3 | 1.0.0 | root/game-developer | — | root/code-review (composes_with), root/documentation-writing (composes_with), root/research-analysis (composes_with), root/sound-synth (follows), root/test-driven-development (composes_with) | — | — |
 | `root/ci-triage` | L3 | 0.2.0 | — | — | — | — | — |
@@ -26,10 +26,10 @@
 | `root/graft` | L3 | 1.0.0 | — | — | — | — | — |
 | `root/handbook` | L3 | 0.6.0 | — | — | — | — | — |
 | `root/handbook-sync-audit` | L3 | 1.0.5 | — | — | — | — | — |
-| `root/i18n-audit` | L3 | 1.0.0 | — | — | — | — | — |
-| `root/i18n-formatting` | L3 | 1.0.0 | — | — | — | — | — |
-| `root/i18n-layout` | L3 | 1.0.0 | — | — | — | — | — |
-| `root/i18n-locale-config` | L3 | 1.0.0 | — | — | — | — | — |
+| `root/i18n-audit` | L3 | 1.0.0 | root/i18n-specialist | — | — | — | — |
+| `root/i18n-formatting` | L3 | 1.0.0 | root/i18n-specialist | — | — | — | — |
+| `root/i18n-layout` | L3 | 1.0.0 | root/i18n-specialist | — | — | — | — |
+| `root/i18n-locale-config` | L3 | 1.0.0 | root/i18n-specialist | — | — | — | — |
 | `root/meeting-facilitation` | L3 | 1.4.4 | — | — | — | — | — |
 | `root/platform-command-lifecycle-manager` | L3 | 1.0.3 | — | — | — | — | — |
 | `root/platform-skill-lifecycle-manager` | L3 | 1.0.2 | — | — | — | — | — |
@@ -44,7 +44,7 @@
 | `root/source-command-commit-push-pr` | L3 | 1.0.3 | — | — | — | — | — |
 | `root/standup-synthesizer` | L3 | 1.0.0 | — | — | — | — | — |
 | `root/sync` | L3 | 1.8.0 | — | — | — | — | — |
-| `root/team-builder` | L3 | 1.1.0 | — | — | — | — | — |
+| `root/team-builder` | L3 | 1.2.0 | — | — | — | — | — |
 | `root/test-driven-development` | L3 | 1.0.0 | root/game-debugger, root/test-runner | — | root/code-review (follows) | — | — |
 | `root/token-usage-lint` | L3 | 1.1.0 | — | — | root/ui-ux-design-intelligence (follows) | — | — |
 | `root/translate` | L3 | 1.0.3 | — | — | root/documentation-writing (composes_with) | — | — |
@@ -102,7 +102,7 @@ None — every capability has a single content hash.
 
 ## Skills Without `used_by` (G6)
 
-39 skill nodes have no `used_by` edge (no agent `required_skills` / manifest `used_by_agents` entry).
+35 skill nodes have no `used_by` edge (no agent `required_skills` / manifest `used_by_agents` entry).
 
 ### Suggested `required_by` agents (E4, report-only)
 
@@ -117,7 +117,7 @@ Inferred from procedure steps that cite the skill and are owned via `step_by_age
 
 ## Skill Usage (E3)
 
-Joined from memory `## Skills Used` sections (names resolve via capability); reference date = newest memory log (2026-10-26), window 90 days. Skill nodes with usage: 0.
+Joined from memory `## Skills Used` sections (names resolve via capability); reference date = newest memory log (2026-10-27), window 90 days. Skill nodes with usage: 0.
 
 - **used-but-unlinked** (usage > 0, no `used_by`) (0): —
 - **unused** (0 sessions in 90 days) (41): root/accessibility-audit, root/agent-lifecycle-manager, root/api-documentation, root/arcade-physics, root/ci-triage, root/code-review, root/decision-record, root/design-foundation, root/documentation-writing, root/evidence-ledger, root/explain-me, root/finishing-a-development-branch, root/gateguard, root/graft, root/handbook, root/handbook-sync-audit, root/i18n-audit, root/i18n-formatting, root/i18n-layout, root/i18n-locale-config, root/meeting-facilitation, root/platform-command-lifecycle-manager, root/platform-skill-lifecycle-manager, root/project-review, root/refactoring, root/research-analysis, root/script-lifecycle-manager, root/security-scan, root/service-design, root/skill-lifecycle-manager, root/sound-synth, root/source-command-commit-push-pr, root/standup-synthesizer, root/sync, root/team-builder, root/test-driven-development, root/token-usage-lint, root/translate, root/ui-ux-design-intelligence, root/update-bun-packages … and 1 more
