@@ -4,6 +4,7 @@
 
 | Date | Summary |
 |------|---------|
+| [2026-10-26](2026-10-26.md) | chore(scripts): workspace sync (27 files) |
 | [2026-10-25](2026-10-25.md) | chore(scripts): workspace sync (15 files) |
 | [2026-10-22](2026-10-22.md) | feat(governance): bind PM role bootstrap in AGENTS.md |
 | [2026-10-19](2026-10-19.md) | chore(scripts): workspace sync (16 files) |

@@ -3,13 +3,13 @@
 Auto-composed from `.claude/last-upgrade-delivery.json` at delivery time — this body describes exactly the merged content.
 
 - Variant: co-game
-- Template: 0.20.0 → 0.20.1
-- Delivered: 10 file(s) at 2026-10-24T16:59:49.022Z
+- Template: 0.20.1 → 0.20.1
+- Delivered: 21 file(s) at 2026-10-26T11:54:00.504Z
 
 ### Delivery footprint
 
-- scripts/ — 6 file(s)
-- (root) — 3 file(s)
-- docs/ — 1 file(s)
+- scripts/ — 13 file(s)
+- (root) — 5 file(s)
+- docs/ — 3 file(s)
 
 _Full inventory: `.claude/last-upgrade-delivery.json` (dev-sync Step 3.9 auto-E5 diff attribution)._
