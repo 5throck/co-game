@@ -2,4 +2,4 @@ variant=co-game
 version=0.20.1
 platform=all
 country=none
-upgraded=2026-10-24T16:59:48.959Z
+upgraded=2026-10-26T11:54:00.422Z
