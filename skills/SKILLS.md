@@ -12,7 +12,7 @@ This directory contains variant-specific skills for the `co-game` template.
 | `test-driven-development` | 1.0.0 | active | pm | 2026-07-19 | — | Migrated to SSOT from `.claude/skills/`-only (no prior `skills/` entry) during a full skill-lifecycle audit |
 | `sound-synth` | 1.0.0 | active | sound-designer | 2026-08-06 | — | Web Audio API / jsfxr procedural 8-bit retro sound effect generation rules |
 | `accessibility-audit` | 1.1.0 | active | pm | 2026-09-06 | — | Promoted from co-design (L2-as-basis per ADR-0068 plan): automated WCAG 2.1 AA audits via axe-core |
-| `agent-lifecycle-manager` | 1.3.0 | active | pm | 2026-09-21 | — | — |
+| `agent-lifecycle-manager` | 1.3.1 | active | pm | 2026-09-21 | — | — |
 | `api-documentation` | 1.0.2 | active | pm | 2026-07-19 | — | Promoted from co-work/co-safety duplicate copies — generic REST/GraphQL/SDK documentation generation, not domain-specific |
 | `ci-triage` | 0.2.0 | active | pm | 2026-10-04 | — | CI failure triage and owner routing for scheduled health-check issues |
 | `decision-record` | 1.1.0 | active | pm | 2026-08-25 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
@@ -38,7 +38,7 @@ This directory contains variant-specific skills for the `co-game` template.
 | `source-command-commit-push-pr` | 1.0.3 | active | pm | — | — | Redirects commit+push+PR requests to /sync (mirrored 2026-09-04 from .claude/skills) |
 | `standup-synthesizer` | 1.0.0 | active | pm | 2026-08-06 | — | Daily standup digest synthesizer aggregating commits, issues, PRs, and blockers |
 | `sync` | 1.8.0 | active | pm | 2026-10-08 | — | Full project sync pipeline — lifecycle, audit, publish, commit, push, PR. Reassigned from lifecycle-manager — same orphan cause as security-scan |
-| `team-builder` | 1.1.0 | active | pm | 2026-06-13 | — | — |
+| `team-builder` | 1.2.0 | active | pm | 2026-10-26 | — | — |
 | `token-usage-lint` | 1.1.0 | active | pm | 2026-09-06 | — | Promoted from co-design: token SSOT compliance lint; delegates to scripts/design-lint.ts (L0+L1) |
 | `translate` | 1.0.3 | active | pm | 2026-08-24 | — | — |
 | `ui-ux-design-intelligence` | 1.0.1 | active | pm | 2026-09-06 | — | Promoted from co-design: component design, visual hierarchy, WCAG checklist; enabled by design-foundation |

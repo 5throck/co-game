@@ -9,8 +9,8 @@
       "name": "arcade-designer",
       "scope": "root",
       "capability": "arcade-designer",
-      "content_hash": "984faf29bd0ff597",
-      "version": "1.0.1",
+      "content_hash": "3236bf9e596824c8",
+      "version": "1.1.0",
       "mirrors": [
         "agents/arcade-designer.md"
       ]
@@ -22,8 +22,8 @@
       "name": "architect",
       "scope": "root",
       "capability": "architect",
-      "content_hash": "4edbb7e43ba2bac5",
-      "version": "1.0.1",
+      "content_hash": "7d9e07a4b08f4f8e",
+      "version": "1.1.0",
       "mirrors": [
         "agents/architect.md"
       ]
@@ -35,8 +35,8 @@
       "name": "designer",
       "scope": "root",
       "capability": "designer",
-      "content_hash": "0fce3595e7e8f8c9",
-      "version": "1.0.1",
+      "content_hash": "7b2bf32cc7fd1249",
+      "version": "1.1.0",
       "mirrors": [
         "agents/designer.md"
       ]
@@ -48,8 +48,8 @@
       "name": "game-debugger",
       "scope": "root",
       "capability": "game-debugger",
-      "content_hash": "268f2272183c4717",
-      "version": "1.0.1",
+      "content_hash": "a0acb0a9301f1370",
+      "version": "1.1.0",
       "mirrors": [
         "agents/game-debugger.md"
       ]
@@ -61,8 +61,8 @@
       "name": "game-designer",
       "scope": "root",
       "capability": "game-designer",
-      "content_hash": "f7d6e5ea1f03aab6",
-      "version": "1.0.1",
+      "content_hash": "f50ffbe2966f956e",
+      "version": "1.1.0",
       "mirrors": [
         "agents/game-designer.md"
       ]
@@ -74,8 +74,8 @@
       "name": "game-developer",
       "scope": "root",
       "capability": "game-developer",
-      "content_hash": "1bb52fe37bfcb7aa",
-      "version": "1.0.1",
+      "content_hash": "1bc3d37d0f9caf18",
+      "version": "1.1.0",
       "mirrors": [
         "agents/game-developer.md"
       ]
@@ -87,7 +87,7 @@
       "name": "i18n-specialist",
       "scope": "root",
       "capability": "i18n-specialist",
-      "content_hash": "f9559e9bbb387f61",
+      "content_hash": "6337c4aefb2118ef",
       "version": "1.0.0",
       "mirrors": [
         "agents/i18n-specialist.md"
@@ -113,8 +113,8 @@
       "name": "puzzle-designer",
       "scope": "root",
       "capability": "puzzle-designer",
-      "content_hash": "8ec38fcfcd6dcd5c",
-      "version": "1.0.1",
+      "content_hash": "eabebf6ff4c3ba03",
+      "version": "1.1.0",
       "mirrors": [
         "agents/puzzle-designer.md"
       ]
@@ -126,8 +126,8 @@
       "name": "security-monitor",
       "scope": "root",
       "capability": "security-monitor",
-      "content_hash": "75c34bcc4eb083ad",
-      "version": "1.0.1",
+      "content_hash": "152cddb8a700ff9b",
+      "version": "1.1.0",
       "mirrors": [
         "agents/security-monitor.md"
       ]
@@ -139,8 +139,8 @@
       "name": "sound-designer",
       "scope": "root",
       "capability": "sound-designer",
-      "content_hash": "fbee6a2c3974bb93",
-      "version": "1.0.1",
+      "content_hash": "69a099c16e3797ce",
+      "version": "1.1.0",
       "mirrors": [
         "agents/sound-designer.md"
       ]
@@ -152,8 +152,8 @@
       "name": "stack-setup",
       "scope": "root",
       "capability": "stack-setup",
-      "content_hash": "d4e609a9b85c49fa",
-      "version": "1.0.1",
+      "content_hash": "9786e1fa9d3d9211",
+      "version": "1.1.0",
       "mirrors": [
         "agents/stack-setup.md"
       ]
@@ -165,8 +165,8 @@
       "name": "test-runner",
       "scope": "root",
       "capability": "test-runner",
-      "content_hash": "1d6cc80bfc00ce2d",
-      "version": "1.0.1",
+      "content_hash": "428cc5d86432b347",
+      "version": "1.1.0",
       "mirrors": [
         "agents/test-runner.md"
       ]
@@ -178,8 +178,8 @@
       "name": "visual-artist",
       "scope": "root",
       "capability": "visual-artist",
-      "content_hash": "0bc63e5f64af5e3a",
-      "version": "1.0.1",
+      "content_hash": "5631128b6db83084",
+      "version": "1.1.0",
       "mirrors": [
         "agents/visual-artist.md"
       ]
@@ -349,8 +349,8 @@
       "name": "agent-lifecycle-manager",
       "scope": "root",
       "capability": "agent-lifecycle-manager",
-      "content_hash": "5f3763d3efa41c1b",
-      "version": "1.3.0",
+      "content_hash": "230ce8c036a46601",
+      "version": "1.3.1",
       "mirrors": [
         "skills/agent-lifecycle-manager/SKILL.md",
         ".claude/skills/agent-lifecycle-manager/SKILL.md",
@@ -943,8 +943,8 @@
       "name": "team-builder",
       "scope": "root",
       "capability": "team-builder",
-      "content_hash": "b2d442108c2f0c78",
-      "version": "1.1.0",
+      "content_hash": "c375e7fd2ba21e93",
+      "version": "1.2.0",
       "mirrors": [
         "skills/team-builder/SKILL.md",
         ".claude/skills/team-builder/SKILL.md",
@@ -1811,6 +1811,17 @@
       "source": "prose"
     },
     {
+      "type": "used_by",
+      "from": "skill:root/i18n-audit",
+      "to": "agent:root/i18n-specialist",
+      "source": "required_skills",
+      "provenance": {
+        "file": "agents/i18n-specialist.md",
+        "field": "required_skills",
+        "index": 3
+      }
+    },
+    {
       "type": "references",
       "from": "skill:root/i18n-audit",
       "to": "skill:root/i18n-formatting",
@@ -1827,6 +1838,17 @@
       "from": "skill:root/i18n-audit",
       "to": "skill:root/i18n-locale-config",
       "source": "prose"
+    },
+    {
+      "type": "used_by",
+      "from": "skill:root/i18n-formatting",
+      "to": "agent:root/i18n-specialist",
+      "source": "required_skills",
+      "provenance": {
+        "file": "agents/i18n-specialist.md",
+        "field": "required_skills",
+        "index": 1
+      }
     },
     {
       "type": "references",
@@ -1847,6 +1869,17 @@
       "source": "prose"
     },
     {
+      "type": "used_by",
+      "from": "skill:root/i18n-layout",
+      "to": "agent:root/i18n-specialist",
+      "source": "required_skills",
+      "provenance": {
+        "file": "agents/i18n-specialist.md",
+        "field": "required_skills",
+        "index": 2
+      }
+    },
+    {
       "type": "references",
       "from": "skill:root/i18n-layout",
       "to": "skill:root/i18n-formatting",
@@ -1863,6 +1896,17 @@
       "from": "skill:root/i18n-layout",
       "to": "skill:root/translate",
       "source": "prose"
+    },
+    {
+      "type": "used_by",
+      "from": "skill:root/i18n-locale-config",
+      "to": "agent:root/i18n-specialist",
+      "source": "required_skills",
+      "provenance": {
+        "file": "agents/i18n-specialist.md",
+        "field": "required_skills",
+        "index": 0
+      }
     },
     {
       "type": "references",

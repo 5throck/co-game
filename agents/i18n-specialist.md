@@ -29,11 +29,6 @@ required_skills:
   - i18n-formatting
   - i18n-layout
   - i18n-audit
-lifecycle:
-  phase: production
-  created: "2026-08-24"
-  last_updated: "2026-08-24"
-  governance: docs/lifecycle/agents/i18n-specialist.md
 ---
 
 ## Role
