@@ -87,8 +87,8 @@
       "name": "i18n-specialist",
       "scope": "root",
       "capability": "i18n-specialist",
-      "content_hash": "6337c4aefb2118ef",
-      "version": "1.0.0",
+      "content_hash": "66a85a9135809a0d",
+      "version": "1.3.0",
       "mirrors": [
         "agents/i18n-specialist.md"
       ]
@@ -100,7 +100,7 @@
       "name": "pm",
       "scope": "root",
       "capability": "pm",
-      "content_hash": "188c70c84d910e0c",
+      "content_hash": "6f25023e9c863755",
       "version": "1.1.2",
       "mirrors": [
         "agents/pm.md"
