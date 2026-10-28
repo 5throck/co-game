@@ -1,5 +1,5 @@
 variant=co-game
-version=0.22.0
+version=0.22.1
 platform=all
 country=none
-upgraded=2026-10-27T18:55:50.489Z
+upgraded=2026-10-28T12:17:20.602Z
