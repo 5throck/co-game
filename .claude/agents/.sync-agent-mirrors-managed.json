@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "generated": [
+    "arcade-designer",
+    "architect",
+    "designer",
+    "game-debugger",
+    "game-designer",
+    "game-developer",
+    "i18n-specialist",
+    "pm",
+    "puzzle-designer",
+    "security-monitor",
+    "sound-designer",
+    "stack-setup",
+    "test-runner",
+    "visual-artist"
+  ]
+}

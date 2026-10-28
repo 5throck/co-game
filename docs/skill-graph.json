@@ -9,8 +9,8 @@
       "name": "arcade-designer",
       "scope": "root",
       "capability": "arcade-designer",
-      "content_hash": "3236bf9e596824c8",
-      "version": "1.1.0",
+      "content_hash": "097be004959f4c74",
+      "version": "1.1.1",
       "mirrors": [
         "agents/arcade-designer.md"
       ]
@@ -22,8 +22,8 @@
       "name": "architect",
       "scope": "root",
       "capability": "architect",
-      "content_hash": "7d9e07a4b08f4f8e",
-      "version": "1.1.0",
+      "content_hash": "36c43686f3b1877a",
+      "version": "1.1.1",
       "mirrors": [
         "agents/architect.md"
       ]
@@ -35,8 +35,8 @@
       "name": "designer",
       "scope": "root",
       "capability": "designer",
-      "content_hash": "7b2bf32cc7fd1249",
-      "version": "1.1.0",
+      "content_hash": "615c99bdc3fca0d1",
+      "version": "1.1.1",
       "mirrors": [
         "agents/designer.md"
       ]
@@ -48,8 +48,8 @@
       "name": "game-debugger",
       "scope": "root",
       "capability": "game-debugger",
-      "content_hash": "a0acb0a9301f1370",
-      "version": "1.1.0",
+      "content_hash": "e24b9a780efdd61b",
+      "version": "1.1.1",
       "mirrors": [
         "agents/game-debugger.md"
       ]
@@ -61,8 +61,8 @@
       "name": "game-designer",
       "scope": "root",
       "capability": "game-designer",
-      "content_hash": "f50ffbe2966f956e",
-      "version": "1.1.0",
+      "content_hash": "8b218e82c9bd5534",
+      "version": "1.1.1",
       "mirrors": [
         "agents/game-designer.md"
       ]
@@ -74,8 +74,8 @@
       "name": "game-developer",
       "scope": "root",
       "capability": "game-developer",
-      "content_hash": "1bc3d37d0f9caf18",
-      "version": "1.1.0",
+      "content_hash": "80ac32b459f632c1",
+      "version": "1.1.1",
       "mirrors": [
         "agents/game-developer.md"
       ]
@@ -87,8 +87,8 @@
       "name": "i18n-specialist",
       "scope": "root",
       "capability": "i18n-specialist",
-      "content_hash": "beee33cb58ee3d59",
-      "version": "1.1.0",
+      "content_hash": "d1406d2480f28fc7",
+      "version": "1.1.1",
       "mirrors": [
         "agents/i18n-specialist.md"
       ]
@@ -100,7 +100,7 @@
       "name": "pm",
       "scope": "root",
       "capability": "pm",
-      "content_hash": "6f25023e9c863755",
+      "content_hash": "c43f8eea8e06f16c",
       "version": "1.1.2",
       "mirrors": [
         "agents/pm.md"
@@ -113,8 +113,8 @@
       "name": "puzzle-designer",
       "scope": "root",
       "capability": "puzzle-designer",
-      "content_hash": "eabebf6ff4c3ba03",
-      "version": "1.1.0",
+      "content_hash": "9930583e9b67b862",
+      "version": "1.1.1",
       "mirrors": [
         "agents/puzzle-designer.md"
       ]
@@ -126,8 +126,8 @@
       "name": "security-monitor",
       "scope": "root",
       "capability": "security-monitor",
-      "content_hash": "152cddb8a700ff9b",
-      "version": "1.1.0",
+      "content_hash": "bab2ce39731db2a6",
+      "version": "1.1.1",
       "mirrors": [
         "agents/security-monitor.md"
       ]
@@ -139,8 +139,8 @@
       "name": "sound-designer",
       "scope": "root",
       "capability": "sound-designer",
-      "content_hash": "69a099c16e3797ce",
-      "version": "1.1.0",
+      "content_hash": "acb08724212b6539",
+      "version": "1.1.1",
       "mirrors": [
         "agents/sound-designer.md"
       ]
@@ -152,8 +152,8 @@
       "name": "stack-setup",
       "scope": "root",
       "capability": "stack-setup",
-      "content_hash": "9786e1fa9d3d9211",
-      "version": "1.1.0",
+      "content_hash": "01fae45cd5f339f1",
+      "version": "1.1.1",
       "mirrors": [
         "agents/stack-setup.md"
       ]
@@ -165,8 +165,8 @@
       "name": "test-runner",
       "scope": "root",
       "capability": "test-runner",
-      "content_hash": "428cc5d86432b347",
-      "version": "1.1.0",
+      "content_hash": "fea85c33f2b4f604",
+      "version": "1.1.1",
       "mirrors": [
         "agents/test-runner.md"
       ]
@@ -178,8 +178,8 @@
       "name": "visual-artist",
       "scope": "root",
       "capability": "visual-artist",
-      "content_hash": "5631128b6db83084",
-      "version": "1.1.0",
+      "content_hash": "80186ace20c3c77f",
+      "version": "1.1.1",
       "mirrors": [
         "agents/visual-artist.md"
       ]
