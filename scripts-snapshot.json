@@ -1,5 +1,5 @@
 {
-  "created": "2026-10-31",
+  "created": "2026-11-01",
   "variant": "co-game",
   "l1_source": "templates/common/scripts",
   "scripts": {
@@ -316,7 +316,7 @@
       "status": "active"
     },
     "lib/managed-block-merge.ts": {
-      "version": "1.5.0",
+      "version": "1.6.0",
       "status": "active"
     },
     "lib/platform-skeleton-merge.ts": {
@@ -340,7 +340,7 @@
       "status": "active"
     },
     "lib/upgrade-policy.ts": {
-      "version": "1.33.0",
+      "version": "1.34.0",
       "status": "active"
     },
     "lib/dependency-guard.ts": {
@@ -632,7 +632,7 @@
       "status": "active"
     },
     "validate-templates.ts": {
-      "version": "1.67.0",
+      "version": "1.68.0",
       "status": "active"
     },
     "validate-variant-readiness.ts": {
