@@ -1,22 +1,127 @@
 {
   "schemaVersion": 2,
-  "timestamp": "2026-11-01T07:04:57.193Z",
+  "timestamp": "2026-11-01T18:20:14.987Z",
   "project": "co-game",
-  "templateVersion": "0.26.0",
-  "templateSha": "5ee929ff6fcd355e376fcdd737a42b77154fb712",
-  "baseSha": "295e7d0fda49eab45467dba4e64effabb531d895",
+  "templateVersion": "0.27.0",
+  "templateSha": "42b72bfbe2840c7fa1c469d22131018bff136871",
+  "baseSha": "876e2971e97753e795b565b18a59bc81bdd07369",
   "files": [
-    ".agents/mcp.json",
-    ".gemini/settings.json",
-    ".mcp.json",
-    "opencode.json",
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "docs/standards/llm-interaction-standard.md",
+    "docs/workspace-schema.json",
     "scripts/SCRIPTS.md",
-    "scripts/lib/managed-block-merge.ts",
+    "scripts/audit.ts",
+    "scripts/helpers/template-utils.ts",
+    "scripts/lib/model-literal-patterns.ts",
     "scripts/lib/upgrade-policy.ts",
+    "scripts/validate-doc-folder.ts",
     "scripts/validate-templates.ts",
-    "template-version.txt"
+    "template-version.txt",
+    "docs/stack-profile.json",
+    "scripts/helpers/hub-topology.ts"
   ],
   "baselines": {
+    ".githooks/commit-msg": {
+      "hash": "cd819a49144f4f94ce66ba590dc07d1508dc70238b97d0eeeea047acc3ba950c",
+      "templateVersion": "0.27.0"
+    },
+    ".githooks/post-checkout": {
+      "hash": "53c0cb9125f5d772e128f49cd4d8f21a4ea196d1ec5af6557ff49a3a5484db96",
+      "templateVersion": "0.27.0"
+    },
+    ".githooks/pre-commit": {
+      "hash": "737e7f7e55f1c3498308aa7f8c88313e21d6a4b7c54f64e6d82b54a96c7490a0",
+      "templateVersion": "0.27.0"
+    },
+    ".githooks/pre-push": {
+      "hash": "1d30c52e9bc760e38fbb699c60f8aa1daed7f456a540356c7112a4932098cb95",
+      "templateVersion": "0.27.0"
+    },
+    ".githooks/pre-rebase": {
+      "hash": "654ed0472185851cdc45d0d6e5062425a8ecd51b8ee13d00165004939ac34973",
+      "templateVersion": "0.27.0"
+    },
+    ".gitignore": {
+      "hash": "a30fa52a3f17372aab4142032aa5586b82d397659fcd812dd6222977a74b4e35",
+      "templateVersion": "0.27.0"
+    },
+    "AGENTS.md": {
+      "hash": "43198338080788a615e4e84f6acaf97b3f5d222e9334bd6bbe9ea8705c88718d",
+      "templateVersion": "0.27.0"
+    },
+    "CLAUDE.md": {
+      "hash": "8be95b25e6dd03bf078a85494ff74c0ca3aab08739bd7c75e1f1d779e9ca63a4",
+      "templateVersion": "0.27.0"
+    },
+    "CODEX.md": {
+      "hash": "7ec254ee5a32fc028efd2bb9a7fe747693d2287663e97e2a03a4067143949328",
+      "templateVersion": "0.27.0"
+    },
+    "GEMINI.md": {
+      "hash": "2478b649cf850df6dd9d6c01996a857196fcea8121d78ce28a7349460bf11f07",
+      "templateVersion": "0.27.0"
+    },
+    "HERMES.md": {
+      "hash": "edd5cd09943c717a853c1465bf7a12d165bb196e20a32c518bee04467bb48697",
+      "templateVersion": "0.27.0"
+    },
+    "agents/pm.md": {
+      "hash": "aedd3a5e8f8bce94c4f7cfbfa91d067b6f5f854853c469e54bd695d65dcbcbe2",
+      "templateVersion": "0.27.0"
+    },
+    "docs/co-game.context.md": {
+      "hash": "cf0ba3c97ac492e0de87067178aab5e4dff7c383da1d756cfac8e20e732c0288",
+      "templateVersion": "0.27.0"
+    },
+    "docs/phase-definitions.md": {
+      "hash": "6a7bad1ed8f250a23a4c869e3d69b1402f957810ace054ca6e179547b61f263d",
+      "templateVersion": "0.27.0"
+    },
+    "docs/security.md": {
+      "hash": "6424d80604638ae56523d66a6a3447b3bb14ec249afb20d2fe70f75bca30f87d",
+      "templateVersion": "0.27.0"
+    },
+    "docs/stack-profile.json": {
+      "hash": "9bf7b47505da16b59c3ca137ecb6a2c886a3491bdac16286b23de3608eb4318c",
+      "templateVersion": "0.27.0"
+    },
+    "docs/standards/llm-interaction-standard.md": {
+      "hash": "32751a50c0f4790e640961a1588dff60de22046c42be74b475f45ef4ea87d585",
+      "templateVersion": "0.27.0"
+    },
+    "docs/workspace-schema.json": {
+      "hash": "5b5d62e8ed8723d5f4eb7295086f53b8fbb0fd63103e5c33898b30c23c26dfcd",
+      "templateVersion": "0.27.0"
+    },
+    "scripts/audit.ts": {
+      "hash": "3ca32ead3b11d8c6b77242dd1a1ed7ce742283e628a632250c73c83b8c884c29",
+      "templateVersion": "0.27.0"
+    },
+    "scripts/helpers/hub-topology.ts": {
+      "hash": "8edd27b0195a544d86b8dd0cf4657f9fe73cede4535587373d84be960d6715e6",
+      "templateVersion": "0.27.0"
+    },
+    "scripts/helpers/template-utils.ts": {
+      "hash": "8fdd0cbcab7968ba2e402475c5380ab06387bd4ab37be6dc190c50dedff8bff1",
+      "templateVersion": "0.27.0"
+    },
+    "scripts/lib/model-literal-patterns.ts": {
+      "hash": "eccdd716d13f915d856b1aa13619b71ffd7e0cb493c059277d028c714bbd3851",
+      "templateVersion": "0.27.0"
+    },
+    "scripts/lib/upgrade-policy.ts": {
+      "hash": "e91d652e78627fc2cfb8edbb4c6c8dfbffb0efeb59617efc29b73c8b36174ee3",
+      "templateVersion": "0.27.0"
+    },
+    "scripts/validate-doc-folder.ts": {
+      "hash": "6710b4490aa1cfc7d4465a02df8ba13e40788fb6fff795ceba667b334405a211",
+      "templateVersion": "0.27.0"
+    },
+    "scripts/validate-templates.ts": {
+      "hash": "cd27e5d9aba70136b7e20883472b3d6fdc206c755e07a6d582a2eb79077b6b05",
+      "templateVersion": "0.27.0"
+    },
     ".agents/mcp.json": {
       "hash": "c1391d865620cde604fcdab1b87b329853ffeb16d5a385f10a1b9d3b443a9492",
       "templateVersion": "0.26.0"
@@ -25,68 +130,8 @@
       "hash": "5d4d4584a213bcf5441210c8e4cfbf78040fff2d45aa5db9e3529773fc5cf481",
       "templateVersion": "0.26.0"
     },
-    ".githooks/commit-msg": {
-      "hash": "cd819a49144f4f94ce66ba590dc07d1508dc70238b97d0eeeea047acc3ba950c",
-      "templateVersion": "0.26.0"
-    },
-    ".githooks/post-checkout": {
-      "hash": "53c0cb9125f5d772e128f49cd4d8f21a4ea196d1ec5af6557ff49a3a5484db96",
-      "templateVersion": "0.26.0"
-    },
-    ".githooks/pre-commit": {
-      "hash": "737e7f7e55f1c3498308aa7f8c88313e21d6a4b7c54f64e6d82b54a96c7490a0",
-      "templateVersion": "0.26.0"
-    },
-    ".githooks/pre-push": {
-      "hash": "1d30c52e9bc760e38fbb699c60f8aa1daed7f456a540356c7112a4932098cb95",
-      "templateVersion": "0.26.0"
-    },
-    ".githooks/pre-rebase": {
-      "hash": "654ed0472185851cdc45d0d6e5062425a8ecd51b8ee13d00165004939ac34973",
-      "templateVersion": "0.26.0"
-    },
-    ".gitignore": {
-      "hash": "a30fa52a3f17372aab4142032aa5586b82d397659fcd812dd6222977a74b4e35",
-      "templateVersion": "0.26.0"
-    },
     ".mcp.json": {
       "hash": "c1391d865620cde604fcdab1b87b329853ffeb16d5a385f10a1b9d3b443a9492",
-      "templateVersion": "0.26.0"
-    },
-    "AGENTS.md": {
-      "hash": "b9d3cefb62201920570d1f29215b2cdcbc8c59d4d4aa0ce4c03fc44e75234043",
-      "templateVersion": "0.26.0"
-    },
-    "CLAUDE.md": {
-      "hash": "8be95b25e6dd03bf078a85494ff74c0ca3aab08739bd7c75e1f1d779e9ca63a4",
-      "templateVersion": "0.26.0"
-    },
-    "CODEX.md": {
-      "hash": "7ec254ee5a32fc028efd2bb9a7fe747693d2287663e97e2a03a4067143949328",
-      "templateVersion": "0.26.0"
-    },
-    "GEMINI.md": {
-      "hash": "2478b649cf850df6dd9d6c01996a857196fcea8121d78ce28a7349460bf11f07",
-      "templateVersion": "0.26.0"
-    },
-    "HERMES.md": {
-      "hash": "edd5cd09943c717a853c1465bf7a12d165bb196e20a32c518bee04467bb48697",
-      "templateVersion": "0.26.0"
-    },
-    "agents/pm.md": {
-      "hash": "aedd3a5e8f8bce94c4f7cfbfa91d067b6f5f854853c469e54bd695d65dcbcbe2",
-      "templateVersion": "0.26.0"
-    },
-    "docs/co-game.context.md": {
-      "hash": "cf0ba3c97ac492e0de87067178aab5e4dff7c383da1d756cfac8e20e732c0288",
-      "templateVersion": "0.26.0"
-    },
-    "docs/phase-definitions.md": {
-      "hash": "6a7bad1ed8f250a23a4c869e3d69b1402f957810ace054ca6e179547b61f263d",
-      "templateVersion": "0.26.0"
-    },
-    "docs/security.md": {
-      "hash": "6424d80604638ae56523d66a6a3447b3bb14ec249afb20d2fe70f75bca30f87d",
       "templateVersion": "0.26.0"
     },
     "opencode.json": {
@@ -97,14 +142,6 @@
       "hash": "c3c06058ae743bf4fe66e4e8498c3a603a6dcc4bf25ca6960d0adbfd464b8b82",
       "templateVersion": "0.26.0"
     },
-    "scripts/lib/upgrade-policy.ts": {
-      "hash": "6a06bcc8ac090fdac68a3a32c0ffe66e82fe878e2b297dbc463eeb4ac8fe8ada",
-      "templateVersion": "0.26.0"
-    },
-    "scripts/validate-templates.ts": {
-      "hash": "16117ac3d2cec02f93dc5e00720a78ab9bb952c3a24b0c3e1daf5c3fbb8b70a0",
-      "templateVersion": "0.26.0"
-    },
     ".claude/settings.json": {
       "hash": "47d31f6faf3d055b6e1dc20558f897d4e9291f53fb66d06954e90309d5f5e100",
       "templateVersion": "0.26.0"
@@ -113,16 +150,8 @@
       "hash": "335eb7aea42c683387f592569008ba3f012a5ae97b7ab85a43e9d86801c43ef2",
       "templateVersion": "0.26.0"
     },
-    "docs/workspace-schema.json": {
-      "hash": "0be8005b71f4a00ee2f198a8b0c80870ad8ca04dec79a438806d1f791d0ed25d",
-      "templateVersion": "0.26.0"
-    },
     "scripts/lib/hook-dedupe.ts": {
       "hash": "bd5e5d48f5b701990fe08820f31bd043035e20b3060ffc969e29cffab99296f4",
-      "templateVersion": "0.26.0"
-    },
-    "scripts/lib/model-literal-patterns.ts": {
-      "hash": "5febf3602e7c314582292079cbb148d0c1c76204767bd42c8f5ffc27dbe89967",
       "templateVersion": "0.26.0"
     },
     "scripts/lib/self-managed-tools.ts": {
@@ -147,10 +176,6 @@
     },
     "scripts/agent-lifecycle-audit.ts": {
       "hash": "8a95c2ff8e447fedfdd7deb4d164adcdc27ea1b1db7c3ea549bf02b46b4ad463",
-      "templateVersion": "0.25.0"
-    },
-    "scripts/audit.ts": {
-      "hash": "f0cece80ffb041ed5dc2a37693796fc707c8a18d787a6861fff460b2dc3d2fa8",
       "templateVersion": "0.25.0"
     },
     "scripts/changelog-normalize.ts": {
@@ -211,10 +236,6 @@
     },
     "scripts/test-runner.ts": {
       "hash": "8bf65f5b805237c34b710c1e98946ad89530f98373d98a2aae2087d30e31926f",
-      "templateVersion": "0.25.0"
-    },
-    "scripts/validate-doc-folder.ts": {
-      "hash": "2e01dfa8f2226fd6383311615339d83bb7c98f1833731e605753480b93e83b97",
       "templateVersion": "0.25.0"
     },
     "agents/arcade-designer.md": {
@@ -1295,6 +1316,14 @@
       "path": "AGENTS.md",
       "policy": "MERGE_MANAGED",
       "pass": "DOCS_MERGE",
+      "verdict": "TEMPLATE_DELTA",
+      "detail": "template-authoritative managed block restamped (template wins): COMMON-AGENTS — project block diverged from the template and was restamped (31 line(s) → 35 line(s))",
+      "severity": "INFO"
+    },
+    {
+      "path": "AGENTS.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "DOCS_MERGE",
       "verdict": "MERGE",
       "detail": "managed-zone merge delivered (non-destructive union/insert)",
       "severity": "INFO"
@@ -1344,26 +1373,66 @@
       "severity": "INFO"
     },
     {
-      "path": "scripts/lib/managed-block-merge.ts",
+      "path": "scripts/audit.ts",
       "policy": "SYNC",
       "pass": "SYNC_IF_NEWER: scripts/",
       "verdict": "ADOPT",
-      "detail": "1.5.0 → 1.6.0 — version-gated delivery over the delivered baseline",
+      "detail": "2.60.0 → 2.61.0 — version-gated delivery over the delivered baseline",
       "baseline": {
-        "hash": "c9228d105918b2188170478fa821198c5dbddfaa11a36025e1c5b79adf38c0ba",
-        "templateVersion": "0.22.1"
+        "hash": "f0cece80ffb041ed5dc2a37693796fc707c8a18d787a6861fff460b2dc3d2fa8",
+        "templateVersion": "0.25.0"
       },
       "severity": "INFO"
+    },
+    {
+      "path": "scripts/helpers/hub-topology.ts",
+      "policy": "SYNC",
+      "pass": "SYNC_IF_NEWER: scripts/",
+      "verdict": "NEW",
+      "detail": "delivered (none) → 1.0.1",
+      "severity": "INFO"
+    },
+    {
+      "path": "scripts/helpers/template-utils.ts",
+      "policy": "SYNC",
+      "pass": "SYNC_IF_NEWER: scripts/",
+      "verdict": "DRIFT_RESTORED",
+      "detail": "1.3.0 equal-version content drift — restored to canonical (ADR-0085 D3 integrity rule)",
+      "severity": "WARN"
+    },
+    {
+      "path": "scripts/lib/model-literal-patterns.ts",
+      "policy": "SYNC",
+      "pass": "SYNC_IF_NEWER: scripts/",
+      "verdict": "DRIFT_RESTORED",
+      "detail": "1.1.0 equal-version content drift — restored to canonical (ADR-0085 D3 integrity rule)",
+      "baseline": {
+        "hash": "5febf3602e7c314582292079cbb148d0c1c76204767bd42c8f5ffc27dbe89967",
+        "templateVersion": "0.26.0"
+      },
+      "severity": "WARN"
     },
     {
       "path": "scripts/lib/upgrade-policy.ts",
       "policy": "SYNC",
       "pass": "SYNC_IF_NEWER: scripts/",
       "verdict": "ADOPT",
-      "detail": "1.33.0 → 1.34.0 — version-gated delivery over the delivered baseline",
+      "detail": "1.34.0 → 1.36.0 — version-gated delivery over the delivered baseline",
       "baseline": {
-        "hash": "010b43c7b4c1d0b6aeb8536bc32697c32e72397f1ad28a7856f17fa13d0f5fe0",
+        "hash": "6a06bcc8ac090fdac68a3a32c0ffe66e82fe878e2b297dbc463eeb4ac8fe8ada",
         "templateVersion": "0.26.0"
+      },
+      "severity": "INFO"
+    },
+    {
+      "path": "scripts/validate-doc-folder.ts",
+      "policy": "SYNC",
+      "pass": "SYNC_IF_NEWER: scripts/",
+      "verdict": "ADOPT",
+      "detail": "1.2.2 → 1.2.3 — version-gated delivery over the delivered baseline",
+      "baseline": {
+        "hash": "2e01dfa8f2226fd6383311615339d83bb7c98f1833731e605753480b93e83b97",
+        "templateVersion": "0.25.0"
       },
       "severity": "INFO"
     },
@@ -1372,9 +1441,9 @@
       "policy": "SYNC",
       "pass": "SYNC_IF_NEWER: scripts/",
       "verdict": "ADOPT",
-      "detail": "1.67.0 → 1.68.0 — version-gated delivery over the delivered baseline",
+      "detail": "1.68.0 → 1.70.0 — version-gated delivery over the delivered baseline",
       "baseline": {
-        "hash": "38631cd1115e81c1712bad2eacfe0874d0a69e0c6607cb2fb0cef924f7748111",
+        "hash": "16117ac3d2cec02f93dc5e00720a78ab9bb952c3a24b0c3e1daf5c3fbb8b70a0",
         "templateVersion": "0.26.0"
       },
       "severity": "INFO"
@@ -1442,6 +1511,14 @@
       "verdict": "NEW",
       "detail": "whole skill directory delivered (none) → 2.1.2",
       "severity": "INFO"
+    },
+    {
+      "path": "skills/accessibility-audit/SKILL.md",
+      "policy": "SYNC",
+      "pass": "SYNC_IF_NEWER: skills/",
+      "verdict": "DRIFT_PRESERVE",
+      "detail": "same-version content drift — project copy PRESERVED (ADR-0085 D3)",
+      "severity": "WARN"
     },
     {
       "path": "skills/k-law/SKILL.md",
@@ -1596,14 +1673,6 @@
       "severity": "INFO"
     },
     {
-      "path": ".gemini/settings.json",
-      "policy": "JSON_MERGE",
-      "pass": "TEMPLATE TREE SYNC",
-      "verdict": "MERGE",
-      "detail": "settings deep-merged — project-only entries preserved: mcpServers.graft.args[]",
-      "severity": "INFO"
-    },
-    {
       "path": "docs/designs/plans/2026-07-03-project-improvement-plan.md",
       "policy": "WORKSPACE",
       "pass": "TEMPLATE TREE SYNC",
@@ -1641,6 +1710,14 @@
       "pass": "TEMPLATE TREE SYNC",
       "verdict": "SEED_SKIP",
       "detail": "project workspace file exists — seed-only claim withheld (never overwritten, never pruned)",
+      "severity": "INFO"
+    },
+    {
+      "path": "docs/stack-profile.json",
+      "policy": "SYNC",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "NEW",
+      "detail": "delivered — project copy absent",
       "severity": "INFO"
     },
     {
@@ -1764,28 +1841,28 @@
       "severity": "INFO"
     },
     {
-      "path": ".mcp.json",
-      "policy": "JSON_MERGE",
-      "pass": "TEMPLATE TREE SYNC",
-      "verdict": "MERGE",
-      "detail": "settings deep-merged — project-only entries preserved: mcpServers.graft",
-      "severity": "INFO"
-    },
-    {
-      "path": ".agents/mcp.json",
-      "policy": "JSON_MERGE",
-      "pass": "TEMPLATE TREE SYNC",
-      "verdict": "MERGE",
-      "detail": "settings deep-merged — project-only entries preserved: mcpServers.graft",
-      "severity": "INFO"
-    },
-    {
       "path": "docs/specs/registry.json",
       "policy": "WORKSPACE",
       "pass": "TEMPLATE TREE SYNC",
       "verdict": "SEED_SKIP",
       "detail": "project workspace file exists — seed-only claim withheld (never overwritten, never pruned)",
       "severity": "INFO"
+    },
+    {
+      "path": "docs/workspace-schema.json",
+      "policy": "SCHEMA_MERGE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "MERGE",
+      "detail": "schema merge — landed: hub_topology; preserved: —; landed template deltas: 0; template changes withheld (project-wins): 1",
+      "severity": "INFO"
+    },
+    {
+      "path": "docs/workspace-schema.json",
+      "policy": "SCHEMA_MERGE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "TEMPLATE_DELTA",
+      "detail": "template change withheld (project-wins): rootAllowlist.dirs — project [\".git\",\"scripts\",\"tests\",\"agents\",\"skills\",\"docs\",\"memory\",\"templates\",\"tickets\",\"schemas\",\".claude\",\".gemini\",\".githo… (624 chars) vs template [\".git\",\"scripts\",\"tests\",\"agents\",\"skills\",\"docs\",\"memory\",\"templates\",\"tickets\",\"schemas\",\".claude\",\".gemini\",\".githo… (633 chars)",
+      "severity": "WARN"
     },
     {
       "path": "docs/lifecycle/skills/i18n-formatting.md",
@@ -1844,6 +1921,14 @@
       "severity": "INFO"
     },
     {
+      "path": "docs/standards/llm-interaction-standard.md",
+      "policy": "SYNC",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "ADOPT",
+      "detail": "(content changed) — version-gated delivery over the delivered baseline",
+      "severity": "INFO"
+    },
+    {
       "path": ".codex/hooks.json",
       "policy": "ADD_IF_MISSING",
       "pass": "TEMPLATE TREE SYNC",
@@ -1857,14 +1942,6 @@
       "pass": "TEMPLATE TREE SYNC",
       "verdict": "SEED_SKIP",
       "detail": "project copy exists — add-if-missing seed withheld (project-owned config)",
-      "severity": "INFO"
-    },
-    {
-      "path": "opencode.json",
-      "policy": "JSON_MERGE",
-      "pass": "TEMPLATE TREE SYNC",
-      "verdict": "MERGE",
-      "detail": "settings deep-merged — project-only entries preserved: mcp.graft",
       "severity": "INFO"
     },
     {
