@@ -68,7 +68,7 @@ bun run <alias>                     # via package.json alias (preferred for CI)
 | `analyze-git-history.ts` | L0 | 1.0.2 | active | —| —| L0+L1 | —|
 | `archive-memory.ts` | L0 | 1.1.0 | active | —| —| L0+L1 | —|
 | `audit-variant.ts` | L3 | 1.0.0 | active | Variant audit hook (co-game, ADR-0044 / audit.ts §27): FAILs when tracked files carry machine-local absolute paths (graft issue #1048 re-bake guard); WARNs when the untracked `.claude/helpers/graft.local.json` override is absent. | —| L3 | — |
-| `audit.ts` | L0 | 2.60.0 | active | —| —| L0+L1 | —|
+| `audit.ts` | L0 | 2.61.0 | active | —| —| L0+L1 | —|
 | `cleanup-completed-md.ts` | L0 | 1.1.0 | active | —| —| L0+L1 | —|
 | `clear-pm-approval.ts` | L0 | 1.0.0 | active | —| —| L0+L1 | —|
 | `compile-tokens.ts` | L0 | 1.3.0 | active | —| —| L0+L1 | —|
@@ -143,7 +143,7 @@ bun run <alias>                     # via package.json alias (preferred for CI)
 | `test-runner.ts` | L0 | 1.9.0 | active | `--parallel`, `--sequential`, `--concurrency <n>`, `--timeout <ms>` | —| L0+L1 | —|
 | `translate-readme.ts` | L0 | 1.0.0 | active | —| —| L0+L1 | —|
 | `validate-agents.ts` | L0 | 1.4.1 | active | —| —| L0+L1 | —|
-| `validate-doc-folder.ts` | L0 | 1.2.2 | active | —| —| L0+L1 | —|
+| `validate-doc-folder.ts` | L0 | 1.2.3 | active | —| —| L0+L1 | —|
 | `validate-docs-links.ts` | L0 | 1.6.0 | active | —| —| L0+L1 | —|
 | `validate-md-language.ts` | L0 | 1.16.1 | active | —| —| L0+L1 | —|
 | `validate-model-registry.ts` | L0 | 2.3.0 | active | —| —| L0+L1 | —|
@@ -160,7 +160,7 @@ bun run <alias>                     # via package.json alias (preferred for CI)
 | `validate-pm-extends.ts` | L0 | 0.3.1 | active | —| —| L0+L1 | —|
 | `resolve-variants.ts` | L0 | 1.0.3 | active | —| —| L0+L1 | —|
 | `validate-variant-readiness.ts` | L0 | 1.1.0 | active | —| —| L0+L1 | —|
-| `validate-templates.ts` | L0 | 1.68.0 | active | —| —| L0+L1 | —|
+| `validate-templates.ts` | L0 | 1.70.0 | active | —| —| L0+L1 | —|
 | `helpers/upgrade-versions.ts` | L0+L1 | 1.2.0 | active | —| —| L0+L1 | —|
 | `typecheck.ts` | L0 | 1.2.0 | active | —| —| L0+L1 | —|
 | `lib/local-date.ts` | L0 | 1.0.0 | active | —| —| L0+L1 | —|
@@ -185,7 +185,7 @@ bun run <alias>                     # via package.json alias (preferred for CI)
 | `graph-delta-log.ts` | L0 | 1.1.0 | active | Graph Delta Log — compute and persist per-scope structural diffs between committed and derived skill graphs (ADR-0084 §5); two-layer delivery (workspace root + projects); consumed by evidence-backport-scan.ts maturity bar (M2, M4, M6b tests) | —| L0+L1 | —|
 | `helpers/merge-state.ts` | L0 | 1.0.0 | active | §3.3 shared-file taxonomy + unresolved-conflict parsing for dev-sync main-drift/--conclude-merge (ADR-0081/T-20260918-002) | —| L0+L1 | —|
 | `lib/dependency-guard.ts` | L0 | 1.0.2 | active | DEPENDENCY GUARD — scans delivered scripts' bare-package imports vs project package.json, reports missing packages in the upgrade plan (T-20260920-001) | —| L0+L1 | —|
-| `lib/upgrade-policy.ts` | L0 | 1.34.0 | active | exports `lifecyclelessText()` (equal-version agent drift) + `isDeliveredDiff()` (dev-sync 3.9 auto-E5, rollout hardening 2026-09-21) | —| L0+L1 | —|
+| `lib/upgrade-policy.ts` | L0 | 1.36.0 | active | exports `lifecyclelessText()` (equal-version agent drift) + `isDeliveredDiff()` (dev-sync 3.9 auto-E5, rollout hardening 2026-09-21) | —| L0+L1 | —|
 | `helpers/golden-reference-loader.ts` | L0 | 1.1.0 | active | —| —| L0+L1 | —|
 | `helpers/mirror-hygiene.ts` | L0 | 1.0.0 | active | v1.0.0 mirror-hygiene scanner (R6, spec docs/designs/2026-09-25-verifier-platform-expansion-design.md): a platform skill mirror contains only skill directories; stray files (SKILLS.md/README*.md) and non-skill dirs are findings; wired into validate-templates checkMirrorHygiene (WARN soak) | —| L0+L1 | —|
 | `helpers/registries/capability-registry.ts` | L0 | 1.1.0 | active | —| —| L0+L1 | —|
@@ -229,6 +229,7 @@ bun run <alias>                     # via package.json alias (preferred for CI)
 | `lib/generator-manifest.ts` | L0 | 1.0.0 | active | v1.0.0 (2026-10-31, U-20261029-004 — spec docs/designs/2026-10-31-variant-generators-design.md §6.1): loader + runner for project-authored `scripts/<variant>/generators.json` generator manifests — strict parse (JSON shape, `version: 1`, `{}` = the documented empty-manifest no-op, name charset, ≤ 16 generators / ≤ 8 outputs, argv[0] must be `bun`, outputs non-empty, sources advisory), path containment (absolute paths and `..` traversal rejected; command script must exist with its realpath inside the project root — symlink escape rejected at declaration-load time; outputs/sources re-checked lexically against the concrete root), duplicate-name rejection across manifests; `runDeclaredGenerators` executes array-form Bun.spawnSync with cwd pinned to the project root (no env fabrication), verifies outputs on exit 0, stages them via array-form `git add`, and fails loudly (`[generator:<name>]` rows, last 20 lines secret-scrubbed via scrubSecretLines — key/token/secret/password/credential value assignments elided, no partial staging). Consumed by dev-sync step 3.86 and validate-templates.ts (additive arm). Unit-pinned by tests/unit/generator-manifest.test.ts | —| L0+L1 | —|
 | `route-audit-scan.ts` | L0 | 1.0.1 | active | v1.0.0 (2026-10-29, T-20261029-005 — spec docs/designs/2026-10-29-route-audit-scan-fleet-design.md): fleet-general write-route audit tripwire generalized from Projects/co-newbiz/scripts/co-newbiz/route-audit-scan.ts (co-newbiz PR #742, FR-SEC-07 — swept 226 write routes to 0 unaudited). Every route.ts exporting POST/PUT/PATCH/DELETE must reach an auditTokenPatterns match within its local import graph (depth-3) or carry a reason-mandatory (>= 10 chars), wildcard-rejected, stale-checked allowlist entry; no-API-surface targets are a SKIP (exit 0, design-lint skip convention). ONE config mechanism: docs/workspace-schema.json `routeAudit` block (auditTokenPatterns + optional allowlist/sharedInfra; designLint/platform_surfaces block precedent) — script constants carry the co-newbiz defaults verbatim; a present-but-malformed block is a hard error. Unit-pinned by tests/unit/route-audit-scan.test.ts. NOT wired into audit.ts/dev-sync — wiring is a deliberate follow-up once a host project adopts the routeAudit block | —| L0+L1 | —|
 | `lib/hook-dedupe.ts` | L0 | 1.1.0 | active | v1.1.0 (2026-10-31, design docs/designs/2026-10-31-graft-trail-migration-design.md R2.4 arm (a), U-20261031-009): dropMissingPathHookEntries(template, exists) — the trail-migration JSON_MERGE guard; drops template hook entries whose command references a repo-relative path the exists predicate reports missing (shell-token path extraction: script/config extensions only, `${CLAUDE_PROJECT_DIR:-.}/` interpolation stripped, absolute/`..` tokens ignored, extensionless tokens never candidates); pure, injectable exists for fixture tests. tests/unit/graft-trail-migration.test.ts. Prior: v1.0.0 (2026-10-31, spec docs/designs/2026-10-31-template-security-hardening-design.md R2.6, U-20261031-008): hook-entry dedupe + drift analysis for .claude/settings.json — dedupeClaudeSettingsHooks (consumed by upgrade-project's JSON_MERGE pass) collapses exact (event, matcher, command) duplicates, first occurrence wins, distinct commands preserved; analyzeClaudeHookDrift (consumed by lifecycle-sync-audit Check I) flags within-event duplicate pairs and per-event entry counts exceeding the common template; dedup is within-event only (cross-event repeats are intentional) | —| L0+L1 | —|
+| `helpers/hub-topology.ts` | L0+L1 | 1.0.1 | active | v1.0.1 (2026-11-01): drop stray // @l2-propagate: false header (copy-paste remnant from hub-promotion.ts) — the header made delivery derivation (scaffold-markers.ts deriveNewProjectDelivery) exclude an L0+L1 script that scaffolding delivers, failing test-new-project E2E Test 26; comment-only, no behavior change. Prior: v1.0.0 (2026-11-01, design docs/designs/2026-11-01-hub-consolidation-design.md §2.4 Phase 1): pure hub_topology registry helpers — strict semver parse/compare, registry shape validation (fail-closed), cross-variant duplicate derivation (L1-common excluded via common-contract), the three FAIL legs (unregistered-duplicates with declared-soak WARN, variant-identity clobber, consumer minimum_version), consuming-variant loader; one derivation shared by validate-templates.ts v1.70.0 hub legs, audit.ts v2.61.0 hub-resolve, and hub-promotion.ts v1.0.0. Unit-pinned by tests/unit/hub-topology-legs.test.ts | —| L0+L1 | —|
 
 ---
 
