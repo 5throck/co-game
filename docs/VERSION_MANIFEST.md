@@ -1,6 +1,6 @@
 # VERSION_MANIFEST.md
 
-**Generated**: 2026-11-02T00:15:37.773Z
+**Generated**: 2026-11-02T22:51:02.423Z
 **Manifest Version**: 1.0
 **Location**: docs/VERSION_MANIFEST.md
 
@@ -9,7 +9,7 @@
 ## Summary
 
 - **Agents**: 15
-- **Skills**: 41
+- **Skills**: 42
 - **Scripts**: 101 *(top-level CLI scripts; library/helper modules under `scripts/lib/`, `scripts/helpers/`, `scripts/hooks/`, and `scripts/validators/` plus experiment files under `scripts/experiments/` are excluded here — `scripts/SCRIPTS.md` is the full registry)*
 - **Commands**: 9
 
@@ -20,7 +20,7 @@
 | Name | File | Tier | Model | Last Modified |
 |------|------|------|-------|---------------|
 | arcade-designer | agents/arcade-designer.md | high | claude-opus-5-5 | 2026-10-28 |
-| architect | agents/architect.md | high | claude-opus-5-5 | 2026-10-28 |
+| architect | agents/architect.md | high | claude-opus-5-5 | 2026-11-02 |
 | designer | agents/designer.md | medium | claude-sonnet-5-5 | 2026-10-28 |
 | game-debugger | agents/game-debugger.md | medium | claude-sonnet-5-5 | 2026-10-28 |
 | game-designer | agents/game-designer.md | high | claude-opus-5-5 | 2026-10-28 |
@@ -32,7 +32,7 @@
 | security-monitor | agents/security-monitor.md | medium | claude-sonnet-5-5 | 2026-10-28 |
 | sound-designer | agents/sound-designer.md | medium | claude-sonnet-5-5 | 2026-10-28 |
 | stack-setup | agents/stack-setup.md | low | claude-haiku-5-5 | 2026-10-28 |
-| test-runner | agents/test-runner.md | medium | claude-sonnet-5-5 | 2026-10-28 |
+| test-runner | agents/test-runner.md | medium | claude-sonnet-5-5 | 2026-11-02 |
 | visual-artist | agents/visual-artist.md | medium | claude-sonnet-5-5 | 2026-10-28 |
 
 ---
@@ -49,6 +49,7 @@
 | ci-triage | 0.2.0 | active | skills/ci-triage/SKILL.md | workspace | ci failure, triage failure, audit gate failed, scaffold failed, fix the pipeline | pm |
 | code-review | 1.1.0 | active | skills/code-review/SKILL.md | workspace | code review, review pr, evaluate code, check code quality, pull request review, code inspection | pm |
 | decision-record | 1.1.0 | active | skills/decision-record/SKILL.md | workspace | decision record, gate ruling, go/no-go decision, escalation decision, record a decision | pm |
+| delegate-to-hub | 1.0.1 | active | skills/delegate-to-hub/SKILL.md | workspace | delegate to hub, delegation ticket, hub delegation, escalate to hub, file delegation | pm |
 | design-foundation | 1.1.0 | active | skills/design-foundation/SKILL.md | workspace | design foundation, design principles, design guide, design tokens setup, design decision record | architect |
 | documentation-writing | 1.0.3 | active | skills/documentation-writing/SKILL.md | workspace | write documentation, create guide, draft communication, write manual, create tutorial, documentation, technical writing | pm |
 | evidence-ledger | 1.1.0 | active | skills/evidence-ledger/SKILL.md | workspace | evidence ledger, citation ledger, claim verification, source verification, evidence tracking | pm |
@@ -218,8 +219,8 @@
 
 - **Commands with parity (gemini mirror)**: 9 / 9
 - **Commands with codex prompts mapping**: 9 / 9
-- **Skills in all four mirrors**: 0 / 41
-- **Skills in claude+gemini only (both)**: 0 / 41 (common-template skills are parity-exempt)
+- **Skills in all four mirrors**: 0 / 42
+- **Skills in claude+gemini only (both)**: 0 / 42 (common-template skills are parity-exempt)
 
 ---
 
