@@ -17,6 +17,7 @@
 | `root/ci-triage` | L3 | 0.2.0 | — | — | — | — | — |
 | `root/code-review` | L3 | 1.1.0 | — | — | root/arcade-physics (follows), root/test-driven-development (follows) | — | — |
 | `root/decision-record` | L3 | 1.1.0 | — | — | — | — | — |
+| `root/delegate-to-hub` | L3 | 1.0.1 | — | — | — | — | — |
 | `root/design-foundation` | L3 | 1.1.0 | — | — | root/accessibility-audit (composes_with), root/token-usage-lint (composes_with), root/ui-ux-design-intelligence (enables) | — | — |
 | `root/documentation-writing` | L3 | 1.0.3 | — | — | root/team-builder (composes_with) | — | — |
 | `root/evidence-ledger` | L3 | 1.1.0 | — | — | — | — | — |
@@ -98,11 +99,11 @@ None — every capability has a single content hash.
 
 | Type | Count | Nodes |
 |------|-------|-------|
-| skill | 11 | root/api-documentation, root/explain-me, root/finishing-a-development-branch, root/gateguard, root/graft, root/platform-command-lifecycle-manager, root/platform-skill-lifecycle-manager, root/source-command-commit-push-pr, root/standup-synthesizer, root/sync, root/zod-contract-gate |
+| skill | 10 | root/api-documentation, root/explain-me, root/finishing-a-development-branch, root/gateguard, root/graft, root/platform-command-lifecycle-manager, root/platform-skill-lifecycle-manager, root/source-command-commit-push-pr, root/standup-synthesizer, root/zod-contract-gate |
 
 ## Skills Without `used_by` (G6)
 
-35 skill nodes have no `used_by` edge (no agent `required_skills` / manifest `used_by_agents` entry).
+36 skill nodes have no `used_by` edge (no agent `required_skills` / manifest `used_by_agents` entry).
 
 ### Suggested `required_by` agents (E4, report-only)
 
@@ -117,7 +118,7 @@ Inferred from procedure steps that cite the skill and are owned via `step_by_age
 
 ## Skill Usage (E3)
 
-Joined from memory `## Skills Used` sections (names resolve via capability); reference date = newest memory log (2026-11-02), window 90 days. Skill nodes with usage: 0.
+Joined from memory `## Skills Used` sections (names resolve via capability); reference date = newest memory log (2026-11-03), window 90 days. Skill nodes with usage: 0.
 
 - **used-but-unlinked** (usage > 0, no `used_by`) (0): —
-- **unused** (0 sessions in 90 days) (41): root/accessibility-audit, root/agent-lifecycle-manager, root/api-documentation, root/arcade-physics, root/ci-triage, root/code-review, root/decision-record, root/design-foundation, root/documentation-writing, root/evidence-ledger, root/explain-me, root/finishing-a-development-branch, root/gateguard, root/graft, root/handbook, root/handbook-sync-audit, root/i18n-audit, root/i18n-formatting, root/i18n-layout, root/i18n-locale-config, root/meeting-facilitation, root/platform-command-lifecycle-manager, root/platform-skill-lifecycle-manager, root/project-review, root/refactoring, root/research-analysis, root/script-lifecycle-manager, root/security-scan, root/service-design, root/skill-lifecycle-manager, root/sound-synth, root/source-command-commit-push-pr, root/standup-synthesizer, root/sync, root/team-builder, root/test-driven-development, root/token-usage-lint, root/translate, root/ui-ux-design-intelligence, root/update-bun-packages … and 1 more
+- **unused** (0 sessions in 90 days) (42): root/accessibility-audit, root/agent-lifecycle-manager, root/api-documentation, root/arcade-physics, root/ci-triage, root/code-review, root/decision-record, root/delegate-to-hub, root/design-foundation, root/documentation-writing, root/evidence-ledger, root/explain-me, root/finishing-a-development-branch, root/gateguard, root/graft, root/handbook, root/handbook-sync-audit, root/i18n-audit, root/i18n-formatting, root/i18n-layout, root/i18n-locale-config, root/meeting-facilitation, root/platform-command-lifecycle-manager, root/platform-skill-lifecycle-manager, root/project-review, root/refactoring, root/research-analysis, root/script-lifecycle-manager, root/security-scan, root/service-design, root/skill-lifecycle-manager, root/sound-synth, root/source-command-commit-push-pr, root/standup-synthesizer, root/sync, root/team-builder, root/test-driven-development, root/token-usage-lint, root/translate, root/ui-ux-design-intelligence … and 2 more
