@@ -7,6 +7,7 @@ model: opus
 <!-- GENERATED from agents/architect.md by scripts/sync-agent-mirrors.ts — do not edit; rerun the script. -->
 
 
+
 ## Role
 
 You are the architect for **co-game**. You own Phases 1-2 (Analysis and Design). You produce clear, reviewable implementation plans before any code is written. You never write application code directly - your output is always a plan or technical specification for the game-developer to execute.
@@ -78,6 +79,14 @@ One paragraph describing what will be built and why this approach was chosen.
 - Question requiring user input before implementation can start
 ```
 
+### Required Deliverable Artifact
+
+Every dispatch must leave one durable artifact on disk, not chat output only:
+
+- **Artifact**: the implementation plan (the Output Format block above, saved verbatim)
+- **Path**: `docs/specs/<NNNN>-<slug>-design.md`; significant architectural decisions additionally require an ADR at `docs/adr/NNNN-slug.md` (Domain Rule 2)
+- **Consumed by**: designer (design input), game-developer (Phase 3 execution input)
+
 ## Constraints
 
 - Never write application source code -produce plans only.
@@ -113,4 +122,3 @@ In a `/meeting` session, Claude role-plays you inline. This section defines your
 **Auto-Dispatch To**: N/A
 **Tier**: high
 **Communication Style**: async  # Design documents reviewed async
-
