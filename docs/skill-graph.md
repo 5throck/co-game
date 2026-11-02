@@ -15,7 +15,7 @@
 | `root/api-documentation` | L3 | 1.0.2 | — | — | — | — | — |
 | `root/arcade-physics` | L3 | 1.0.0 | root/game-developer | — | root/code-review (composes_with), root/documentation-writing (composes_with), root/research-analysis (composes_with), root/sound-synth (follows), root/test-driven-development (composes_with) | — | — |
 | `root/ci-triage` | L3 | 0.2.0 | — | — | — | — | — |
-| `root/code-review` | L3 | 1.0.1 | — | — | root/arcade-physics (follows), root/test-driven-development (follows) | — | — |
+| `root/code-review` | L3 | 1.1.0 | — | — | root/arcade-physics (follows), root/test-driven-development (follows) | — | — |
 | `root/decision-record` | L3 | 1.1.0 | — | — | — | — | — |
 | `root/design-foundation` | L3 | 1.1.0 | — | — | root/accessibility-audit (composes_with), root/token-usage-lint (composes_with), root/ui-ux-design-intelligence (enables) | — | — |
 | `root/documentation-writing` | L3 | 1.0.3 | — | — | root/team-builder (composes_with) | — | — |
@@ -34,7 +34,7 @@
 | `root/platform-command-lifecycle-manager` | L3 | 1.0.3 | — | — | — | — | — |
 | `root/platform-skill-lifecycle-manager` | L3 | 1.0.2 | — | — | — | — | — |
 | `root/project-review` | L3 | 1.3.2 | — | — | — | — | — |
-| `root/refactoring` | L3 | 1.0.1 | — | — | root/code-review (composes_with) | — | — |
+| `root/refactoring` | L3 | 1.1.0 | — | — | root/code-review (composes_with) | — | — |
 | `root/research-analysis` | L3 | 1.0.2 | — | — | root/documentation-writing (enables) | — | — |
 | `root/script-lifecycle-manager` | L3 | 1.2.2 | — | — | — | — | — |
 | `root/security-scan` | L3 | 1.2.0 | — | — | — | — | — |
@@ -45,7 +45,7 @@
 | `root/standup-synthesizer` | L3 | 1.0.0 | — | — | — | — | — |
 | `root/sync` | L3 | 1.8.0 | — | — | — | — | — |
 | `root/team-builder` | L3 | 1.2.0 | — | — | — | — | — |
-| `root/test-driven-development` | L3 | 1.0.0 | root/game-debugger, root/test-runner | — | root/code-review (follows) | — | — |
+| `root/test-driven-development` | L3 | 1.1.0 | root/game-debugger, root/test-runner | — | root/code-review (follows) | — | — |
 | `root/token-usage-lint` | L3 | 1.1.0 | — | — | root/ui-ux-design-intelligence (follows) | — | — |
 | `root/translate` | L3 | 1.0.3 | — | — | root/documentation-writing (composes_with) | — | — |
 | `root/ui-ux-design-intelligence` | L3 | 1.0.1 | — | — | root/documentation-writing (follows) | — | — |

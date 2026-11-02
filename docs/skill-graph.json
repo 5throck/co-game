@@ -22,8 +22,8 @@
       "name": "architect",
       "scope": "root",
       "capability": "architect",
-      "content_hash": "36c43686f3b1877a",
-      "version": "1.1.1",
+      "content_hash": "cec84b7f081a553a",
+      "version": "1.2.0",
       "mirrors": [
         "agents/architect.md"
       ]
@@ -165,8 +165,8 @@
       "name": "test-runner",
       "scope": "root",
       "capability": "test-runner",
-      "content_hash": "fea85c33f2b4f604",
-      "version": "1.1.1",
+      "content_hash": "13710dcfb773b583",
+      "version": "1.2.0",
       "mirrors": [
         "agents/test-runner.md"
       ]
@@ -422,7 +422,7 @@
       "scope": "root",
       "capability": "game-code-review",
       "content_hash": "84a8c5b0308263c0",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "mirrors": [
         "skills/code-review/SKILL.md",
         ".claude/skills/code-review/SKILL.md",
@@ -763,8 +763,8 @@
       "name": "refactoring",
       "scope": "root",
       "capability": "refactoring",
-      "content_hash": "ac456953a305a80b",
-      "version": "1.0.1",
+      "content_hash": "78fbd8fe249ed20d",
+      "version": "1.1.0",
       "mirrors": [
         "skills/refactoring/SKILL.md",
         ".claude/skills/refactoring/SKILL.md",
@@ -962,7 +962,7 @@
       "scope": "root",
       "capability": "test-driven-development",
       "content_hash": "31bdc8f895a4e8ae",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "mirrors": [
         "skills/test-driven-development/SKILL.md",
         ".claude/skills/test-driven-development/SKILL.md",
