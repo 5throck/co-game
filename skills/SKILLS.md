@@ -8,11 +8,11 @@ This directory contains variant-specific skills for the `co-game` template.
 |-------|---------|--------|-------|---------------|--------------|-------|
 | `arcade-physics` | 1.0.0 | active | pm | 2026-08-25 | — | Minimal Arcade-class physics on the ECS core: MovementSystem integration, gravity/damping, AABB collision response (backlog Low row) |
 | `code-review` | 1.1.0 | active | pm | 2026-11-02 | — | Migrated to SSOT from `.claude/skills/`-only (no prior `skills/` entry) during a full skill-lifecycle audit |
-| `refactoring` | 1.1.0 | active | pm | 2026-11-02 | — | Migrated to SSOT from `.claude/skills/`-only (no prior `skills/` entry) during a full skill-lifecycle audit |
-| `test-driven-development` | 1.1.0 | active | pm | 2026-11-02 | — | Migrated to SSOT from `.claude/skills/`-only (no prior `skills/` entry) during a full skill-lifecycle audit |
+| `refactoring` | 1.2.0 | active | pm | 2026-11-06 | — | Migrated to SSOT from `.claude/skills/`-only (no prior `skills/` entry) during a full skill-lifecycle audit |
+| `test-driven-development` | 1.2.0 | active | pm | 2026-11-06 | — | Migrated to SSOT from `.claude/skills/`-only (no prior `skills/` entry) during a full skill-lifecycle audit |
 | `sound-synth` | 1.0.0 | active | sound-designer | 2026-08-06 | — | Web Audio API / jsfxr procedural 8-bit retro sound effect generation rules |
 | `accessibility-audit` | 1.1.0 | active | pm | 2026-09-06 | — | Promoted from co-design (L2-as-basis per ADR-0068 plan): automated WCAG 2.1 AA audits via axe-core |
-| `agent-lifecycle-manager` | 1.3.1 | active | pm | 2026-09-21 | — | — |
+| `agent-lifecycle-manager` | 1.4.0 | active | pm | 2026-11-06 | — | — |
 | `api-documentation` | 1.0.2 | active | pm | 2026-07-19 | — | Promoted from co-work/co-safety duplicate copies — generic REST/GraphQL/SDK documentation generation, not domain-specific |
 | `ci-triage` | 0.2.0 | active | pm | 2026-10-04 | — | CI failure triage and owner routing for scheduled health-check issues |
 | `decision-record` | 1.1.0 | active | pm | 2026-08-25 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
@@ -25,7 +25,7 @@ This directory contains variant-specific skills for the `co-game` template.
 | `handbook-sync-audit` | 1.0.5 | active | pm | 2026-08-29 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
 | `i18n-audit` | 1.0.0 | active | pm | 2026-08-29 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
 | `i18n-formatting` | 1.0.0 | active | pm | 2026-08-24 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
-| `i18n-layout` | 1.0.0 | active | pm | 2026-08-24 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
+| `i18n-layout` | 1.0.1 | active | pm | 2026-11-06 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
 | `i18n-locale-config` | 1.0.0 | active | pm | 2026-08-24 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
 | `meeting-facilitation` | 1.4.4 | active | pm | 2026-09-26 | — | Canonical meeting skill; `meeting` is a trigger alias, not a separate skill directory |
 | `platform-command-lifecycle-manager` | 1.0.3 | active | pm | 2026-09-25 | — | Mirrored 2026-09-04 from .claude/skills |
@@ -33,11 +33,11 @@ This directory contains variant-specific skills for the `co-game` template.
 | `project-review` | 1.3.2 | active | pm | 2026-10-08 | — | — |
 | `research-analysis` | 1.0.2 | active | pm | 2026-07-19 | — | Promoted from co-work/co-safety duplicate copies — generic research synthesis and evidence gathering, not domain-specific |
 | `script-lifecycle-manager` | 1.2.2 | active | pm | 2026-05-30 | — | — |
-| `security-scan` | 1.2.0 | active | pm | 2026-08-30 | — | Reassigned from security-expert — not defined in templates/common/agents/ or any variant, caused orphan on every propagated variant |
+| `security-scan` | 1.3.0 | active | pm | 2026-11-04 | — | Reassigned from security-expert — not defined in templates/common/agents/ or any variant, caused orphan on every propagated variant |
 | `skill-lifecycle-manager` | 1.5.0 | active | pm | 2026-09-21 | — | — |
 | `source-command-commit-push-pr` | 1.0.3 | active | pm | — | — | Redirects commit+push+PR requests to /sync (mirrored 2026-09-04 from .claude/skills) |
-| `standup-synthesizer` | 1.0.0 | active | pm | 2026-08-06 | — | Daily standup digest synthesizer aggregating commits, issues, PRs, and blockers |
-| `sync` | 1.8.0 | active | pm | 2026-10-08 | — | Full project sync pipeline — lifecycle, audit, publish, commit, push, PR. Reassigned from lifecycle-manager — same orphan cause as security-scan |
+| `standup-synthesizer` | 1.1.0 | active | pm | 2026-11-06 | — | Daily standup digest synthesizer aggregating commits, issues, PRs, and blockers |
+| `sync` | 1.9.0 | active | pm | 2026-11-07 | — | Full project sync pipeline — lifecycle, audit, publish, commit, push, PR. Reassigned from lifecycle-manager — same orphan cause as security-scan |
 | `team-builder` | 1.2.0 | active | pm | 2026-10-26 | — | — |
 | `token-usage-lint` | 1.1.0 | active | pm | 2026-09-06 | — | Promoted from co-design: token SSOT compliance lint; delegates to scripts/design-lint.ts (L0+L1) |
 | `translate` | 1.0.3 | active | pm | 2026-08-24 | — | — |

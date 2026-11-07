@@ -11,11 +11,11 @@
 | Skill (scope/name) | Layer | Version | Required-by Agents | Phases | Relates-to | Inputs | Outputs |
 |--------------------|-------|---------|-------------------|--------|------------|--------|---------|
 | `root/accessibility-audit` | L3 | 1.1.0 | — | — | — | — | — |
-| `root/agent-lifecycle-manager` | L3 | 1.3.1 | — | — | root/skill-lifecycle-manager (composes_with) | — | — |
+| `root/agent-lifecycle-manager` | L3 | 1.4.0 | — | — | root/skill-lifecycle-manager (composes_with) | — | — |
 | `root/api-documentation` | L3 | 1.0.2 | — | — | — | — | — |
-| `root/arcade-physics` | L3 | 1.0.0 | root/game-developer | — | root/code-review (composes_with), root/documentation-writing (composes_with), root/research-analysis (composes_with), root/sound-synth (follows), root/test-driven-development (composes_with) | — | — |
+| `root/arcade-physics` | L3 | 1.0.0 | root/game-debugger, root/game-developer | — | root/code-review (composes_with), root/documentation-writing (composes_with), root/research-analysis (composes_with), root/sound-synth (follows), root/test-driven-development (composes_with) | — | — |
 | `root/ci-triage` | L3 | 0.2.0 | — | — | — | — | — |
-| `root/code-review` | L3 | 1.1.0 | — | — | root/arcade-physics (follows), root/test-driven-development (follows) | — | — |
+| `root/code-review` | L3 | 1.1.0 | root/game-debugger, root/game-developer | — | root/arcade-physics (follows), root/test-driven-development (follows) | — | — |
 | `root/decision-record` | L3 | 1.1.0 | — | — | — | — | — |
 | `root/delegate-to-hub` | L3 | 1.0.1 | — | — | — | — | — |
 | `root/design-foundation` | L3 | 1.1.0 | — | — | root/accessibility-audit (composes_with), root/token-usage-lint (composes_with), root/ui-ux-design-intelligence (enables) | — | — |
@@ -29,24 +29,24 @@
 | `root/handbook-sync-audit` | L3 | 1.0.5 | — | — | — | — | — |
 | `root/i18n-audit` | L3 | 1.0.0 | root/i18n-specialist | — | — | — | — |
 | `root/i18n-formatting` | L3 | 1.0.0 | root/i18n-specialist | — | — | — | — |
-| `root/i18n-layout` | L3 | 1.0.0 | root/i18n-specialist | — | — | — | — |
+| `root/i18n-layout` | L3 | 1.0.1 | root/i18n-specialist | — | — | — | — |
 | `root/i18n-locale-config` | L3 | 1.0.0 | root/i18n-specialist | — | — | — | — |
 | `root/meeting-facilitation` | L3 | 1.4.4 | — | — | — | — | — |
 | `root/platform-command-lifecycle-manager` | L3 | 1.0.3 | — | — | — | — | — |
 | `root/platform-skill-lifecycle-manager` | L3 | 1.0.2 | — | — | — | — | — |
 | `root/project-review` | L3 | 1.3.2 | — | — | — | — | — |
-| `root/refactoring` | L3 | 1.1.0 | — | — | root/code-review (composes_with) | — | — |
+| `root/refactoring` | L3 | 1.2.0 | root/game-debugger, root/game-developer | — | root/code-review (composes_with) | — | — |
 | `root/research-analysis` | L3 | 1.0.2 | — | — | root/documentation-writing (enables) | — | — |
 | `root/script-lifecycle-manager` | L3 | 1.2.2 | — | — | — | — | — |
-| `root/security-scan` | L3 | 1.2.0 | — | — | — | — | — |
+| `root/security-scan` | L3 | 1.3.0 | — | — | — | — | — |
 | `root/service-design` | L3 | 1.1.0 | — | — | root/accessibility-audit (follows), root/token-usage-lint (follows), root/ui-ux-design-intelligence (follows) | — | — |
 | `root/skill-lifecycle-manager` | L3 | 1.5.0 | — | — | root/script-lifecycle-manager (composes_with) | — | — |
-| `root/sound-synth` | L3 | 1.0.0 | — | — | root/documentation-writing (follows) | — | — |
+| `root/sound-synth` | L3 | 1.0.0 | root/sound-designer | — | root/documentation-writing (follows) | — | — |
 | `root/source-command-commit-push-pr` | L3 | 1.0.3 | — | — | — | — | — |
-| `root/standup-synthesizer` | L3 | 1.0.0 | — | — | — | — | — |
-| `root/sync` | L3 | 1.8.0 | — | — | — | — | — |
+| `root/standup-synthesizer` | L3 | 1.1.0 | — | — | — | — | — |
+| `root/sync` | L3 | 1.9.0 | — | — | — | — | — |
 | `root/team-builder` | L3 | 1.2.0 | — | — | — | — | — |
-| `root/test-driven-development` | L3 | 1.1.0 | root/game-debugger, root/test-runner | — | root/code-review (follows) | — | — |
+| `root/test-driven-development` | L3 | 1.2.0 | root/game-debugger, root/game-developer, root/test-runner | — | root/code-review (follows) | — | — |
 | `root/token-usage-lint` | L3 | 1.1.0 | — | — | root/ui-ux-design-intelligence (follows) | — | — |
 | `root/translate` | L3 | 1.0.3 | — | — | root/documentation-writing (composes_with) | — | — |
 | `root/ui-ux-design-intelligence` | L3 | 1.0.1 | — | — | root/documentation-writing (follows) | — | — |
@@ -103,7 +103,7 @@ None — every capability has a single content hash.
 
 ## Skills Without `used_by` (G6)
 
-36 skill nodes have no `used_by` edge (no agent `required_skills` / manifest `used_by_agents` entry).
+33 skill nodes have no `used_by` edge (no agent `required_skills` / manifest `used_by_agents` entry).
 
 ### Suggested `required_by` agents (E4, report-only)
 
@@ -111,14 +111,12 @@ Inferred from procedure steps that cite the skill and are owned via `step_by_age
 
 | Skill | Suggested agents (via procedures) |
 |-------|-----------------------------------|
-| `root/code-review` | root/architect (co-game.game-architecture-design); root/game-debugger (co-game.game-release-verification, co-game.gameplay-feature-loop); root/game-developer (co-game.game-release-verification); root/security-monitor (co-game.game-security-bootstrap, co-game.game-security-retrospective) |
 | `root/documentation-writing` | root/designer (co-game.game-content-production) |
 | `root/research-analysis` | root/architect (co-game.game-concept-design) |
-| `root/sound-synth` | root/sound-designer (co-game.game-content-production) |
 
 ## Skill Usage (E3)
 
-Joined from memory `## Skills Used` sections (names resolve via capability); reference date = newest memory log (2026-11-03), window 90 days. Skill nodes with usage: 0.
+Joined from memory `## Skills Used` sections (names resolve via capability); reference date = newest memory log (2026-11-08), window 90 days. Skill nodes with usage: 0.
 
 - **used-but-unlinked** (usage > 0, no `used_by`) (0): —
 - **unused** (0 sessions in 90 days) (42): root/accessibility-audit, root/agent-lifecycle-manager, root/api-documentation, root/arcade-physics, root/ci-triage, root/code-review, root/decision-record, root/delegate-to-hub, root/design-foundation, root/documentation-writing, root/evidence-ledger, root/explain-me, root/finishing-a-development-branch, root/gateguard, root/graft, root/handbook, root/handbook-sync-audit, root/i18n-audit, root/i18n-formatting, root/i18n-layout, root/i18n-locale-config, root/meeting-facilitation, root/platform-command-lifecycle-manager, root/platform-skill-lifecycle-manager, root/project-review, root/refactoring, root/research-analysis, root/script-lifecycle-manager, root/security-scan, root/service-design, root/skill-lifecycle-manager, root/sound-synth, root/source-command-commit-push-pr, root/standup-synthesizer, root/sync, root/team-builder, root/test-driven-development, root/token-usage-lint, root/translate, root/ui-ux-design-intelligence … and 2 more
