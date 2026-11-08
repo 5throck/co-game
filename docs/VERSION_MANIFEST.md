@@ -1,6 +1,6 @@
 # VERSION_MANIFEST.md
 
-**Generated**: 2026-11-07T22:30:44.090Z
+**Generated**: 2026-11-08T03:39:02.039Z
 **Manifest Version**: 1.0
 **Location**: docs/VERSION_MANIFEST.md
 
@@ -22,15 +22,15 @@
 | arcade-designer | agents/arcade-designer.md | high | claude-opus-5-5 | 2026-10-28 |
 | architect | agents/architect.md | high | claude-opus-5-5 | 2026-11-02 |
 | designer | agents/designer.md | medium | claude-sonnet-5-5 | 2026-10-28 |
-| game-debugger | agents/game-debugger.md | medium | claude-sonnet-5-5 | 2026-10-28 |
+| game-debugger | agents/game-debugger.md | medium | claude-sonnet-5-5 | 2026-11-07 |
 | game-designer | agents/game-designer.md | high | claude-opus-5-5 | 2026-10-28 |
-| game-developer | agents/game-developer.md | low | claude-haiku-5-5 | 2026-10-28 |
-| i18n-specialist | agents/i18n-specialist.md | medium | claude-sonnet-5-5 | 2026-10-28 |
+| game-developer | agents/game-developer.md | low | claude-haiku-5-5 | 2026-11-07 |
+| i18n-specialist | agents/i18n-specialist.md | medium | claude-sonnet-5-5 | 2026-11-07 |
 | pm | agents/pm.md | medium | inherit | 2026-10-28 |
 | puzzle-designer | agents/puzzle-designer.md | high | claude-opus-5-5 | 2026-10-28 |
 | README_ko | agents/README_ko.md | N/A | — | 2026-10-10 |
 | security-monitor | agents/security-monitor.md | medium | claude-sonnet-5-5 | 2026-10-28 |
-| sound-designer | agents/sound-designer.md | medium | claude-sonnet-5-5 | 2026-10-28 |
+| sound-designer | agents/sound-designer.md | medium | claude-sonnet-5-5 | 2026-11-07 |
 | stack-setup | agents/stack-setup.md | low | claude-haiku-5-5 | 2026-10-28 |
 | test-runner | agents/test-runner.md | medium | claude-sonnet-5-5 | 2026-11-02 |
 | visual-artist | agents/visual-artist.md | medium | claude-sonnet-5-5 | 2026-10-28 |
@@ -61,7 +61,7 @@
 | handbook-sync-audit | 1.0.5 | active | skills/handbook-sync-audit/SKILL.md | workspace | audit handbook, handbook parity check, handbook sync audit, textbook drift check | pm |
 | i18n-audit | 1.0.0 | active | skills/i18n-audit/SKILL.md | workspace | i18n audit, locale parity, translation parity, glossary audit, L10N parity | pm |
 | i18n-formatting | 1.0.0 | active | skills/i18n-formatting/SKILL.md | workspace | date format, number format, currency format, unit conversion, paper size, korean numerals | pm |
-| i18n-layout | 1.0.1 | active | skills/i18n-layout/SKILL.md | workspace | character encoding, RTL, bidi, font selection, CRLF, BOM | pm |
+| i18n-layout | 1.1.0 | active | skills/i18n-layout/SKILL.md | workspace | character encoding, RTL, bidi, font selection, CRLF, BOM | pm |
 | i18n-locale-config | 1.0.0 | active | skills/i18n-locale-config/SKILL.md | workspace | locale config, locale code, BCP 47, collation, collation order, timezone | pm |
 | meeting-facilitation | 1.4.4 | active | skills/meeting-facilitation/SKILL.md | workspace | meeting, agent discussion, collaborative decision, multi-agent coordination, facilitate meeting | pm |
 | platform-command-lifecycle-manager | 1.0.3 | active | skills/platform-command-lifecycle-manager/SKILL.md | workspace | create platform command, new .claude command, new .gemini command, platform command lifecycle, command parity, propagate command | pm |
@@ -128,7 +128,7 @@
 | deploy-handbook.ts | 1.1.0 | scripts/handbook/deploy-handbook.ts | N/A |
 | deploy-readme-patch.test.ts | 1.0.0 | scripts/tests/deploy-readme-patch.test.ts | bun:test |
 | design-lint.ts | 2.5.0 | scripts/design-lint.ts | js-yaml |
-| dev-sync.ts | 1.42.0 | scripts/dev-sync.ts | bun |
+| dev-sync.ts | 1.43.0 | scripts/dev-sync.ts | bun |
 | dispatch-parallel.ts | 1.1.1 | scripts/dispatch-parallel.ts | N/A |
 | dispatch-serial.ts | 1.1.2 | scripts/dispatch-serial.ts | N/A |
 | dispatch.ts | 1.1.1 | scripts/dispatch.ts | N/A |
@@ -159,7 +159,7 @@
 | route-audit-scan.ts | 1.0.1 | scripts/route-audit-scan.ts | N/A |
 | scaffold-handbook.ts | 1.2.0 | scripts/handbook/scaffold-handbook.ts | N/A |
 | setup-github-branch-protection.ts | 1.0.1 | scripts/setup-github-branch-protection.ts | bun |
-| skill-lifecycle-audit.ts | 1.10.0 | scripts/skill-lifecycle-audit.ts | N/A |
+| skill-lifecycle-audit.ts | 1.11.0 | scripts/skill-lifecycle-audit.ts | N/A |
 | skill-session-review.ts | 1.3.0 | scripts/skill-session-review.ts | bun |
 | spec-register.ts | 1.6.0 | scripts/spec-register.ts | N/A |
 | sync-agent-mirrors.ts | 1.3.0 | scripts/sync-agent-mirrors.ts | js-yaml |

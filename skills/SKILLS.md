@@ -25,7 +25,7 @@ This directory contains variant-specific skills for the `co-game` template.
 | `handbook-sync-audit` | 1.0.5 | active | pm | 2026-08-29 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
 | `i18n-audit` | 1.0.0 | active | pm | 2026-08-29 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
 | `i18n-formatting` | 1.0.0 | active | pm | 2026-08-24 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
-| `i18n-layout` | 1.0.1 | active | pm | 2026-11-06 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
+| `i18n-layout` | 1.1.0 | active | pm | 2026-11-06 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
 | `i18n-locale-config` | 1.0.0 | active | pm | 2026-08-24 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
 | `meeting-facilitation` | 1.4.4 | active | pm | 2026-09-26 | — | Canonical meeting skill; `meeting` is a trigger alias, not a separate skill directory |
 | `platform-command-lifecycle-manager` | 1.0.3 | active | pm | 2026-09-25 | — | Mirrored 2026-09-04 from .claude/skills |
@@ -46,7 +46,6 @@ This directory contains variant-specific skills for the `co-game` template.
 | `zod-contract-gate` | 1.0.2 | active | architect | 2026-08-06 | — | Defines Zod runtime schema validation patterns and contract safety rules |
 | `design-foundation` | 1.1.0 | active | architect | 2026-09-26 | — | — |
 | `service-design` | 1.1.0 | active | pm | 2026-09-27 | — | — |
-| `graft` | 1.0.0 | active | pm | 2026-10-01 | — | — |
 | `delegate-to-hub` | 1.0.1 | active | pm | 2026-11-02 | — | — |
 
 
