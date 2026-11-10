@@ -9,7 +9,7 @@
       "name": "arcade-designer",
       "scope": "root",
       "capability": "arcade-designer",
-      "content_hash": "097be004959f4c74",
+      "content_hash": "5c07461670760ca9",
       "version": "1.1.1",
       "mirrors": [
         "agents/arcade-designer.md"
@@ -22,7 +22,7 @@
       "name": "architect",
       "scope": "root",
       "capability": "architect",
-      "content_hash": "cec84b7f081a553a",
+      "content_hash": "2574e3fac595f861",
       "version": "1.2.0",
       "mirrors": [
         "agents/architect.md"
@@ -35,7 +35,7 @@
       "name": "designer",
       "scope": "root",
       "capability": "designer",
-      "content_hash": "615c99bdc3fca0d1",
+      "content_hash": "cf752c0df9f6b379",
       "version": "1.1.1",
       "mirrors": [
         "agents/designer.md"
@@ -48,7 +48,7 @@
       "name": "game-debugger",
       "scope": "root",
       "capability": "game-debugger",
-      "content_hash": "c049b7a415ed0b5a",
+      "content_hash": "1cee1ac0c2833cb9",
       "version": "1.1.2",
       "mirrors": [
         "agents/game-debugger.md"
@@ -61,7 +61,7 @@
       "name": "game-designer",
       "scope": "root",
       "capability": "game-designer",
-      "content_hash": "8b218e82c9bd5534",
+      "content_hash": "22e295743b01672f",
       "version": "1.1.1",
       "mirrors": [
         "agents/game-designer.md"
@@ -74,7 +74,7 @@
       "name": "game-developer",
       "scope": "root",
       "capability": "game-developer",
-      "content_hash": "4ee0bdb031dc2c20",
+      "content_hash": "b92d1784bd92bfe1",
       "version": "1.1.2",
       "mirrors": [
         "agents/game-developer.md"
@@ -87,7 +87,7 @@
       "name": "i18n-specialist",
       "scope": "root",
       "capability": "i18n-specialist",
-      "content_hash": "bcd1b046707ffb6d",
+      "content_hash": "3965e06d6ed7e780",
       "version": "1.1.1",
       "mirrors": [
         "agents/i18n-specialist.md"
@@ -113,7 +113,7 @@
       "name": "puzzle-designer",
       "scope": "root",
       "capability": "puzzle-designer",
-      "content_hash": "9930583e9b67b862",
+      "content_hash": "34645bc0bfdb57ba",
       "version": "1.1.1",
       "mirrors": [
         "agents/puzzle-designer.md"
@@ -126,7 +126,7 @@
       "name": "security-monitor",
       "scope": "root",
       "capability": "security-monitor",
-      "content_hash": "bab2ce39731db2a6",
+      "content_hash": "dc9d7b81e6a87292",
       "version": "1.1.1",
       "mirrors": [
         "agents/security-monitor.md"
@@ -139,7 +139,7 @@
       "name": "sound-designer",
       "scope": "root",
       "capability": "sound-designer",
-      "content_hash": "4b6d7d995caa6c6a",
+      "content_hash": "2e1a7e94ccab2839",
       "version": "1.1.2",
       "mirrors": [
         "agents/sound-designer.md"
@@ -152,7 +152,7 @@
       "name": "stack-setup",
       "scope": "root",
       "capability": "stack-setup",
-      "content_hash": "01fae45cd5f339f1",
+      "content_hash": "25ef945a7d5ea637",
       "version": "1.1.1",
       "mirrors": [
         "agents/stack-setup.md"
@@ -165,7 +165,7 @@
       "name": "test-runner",
       "scope": "root",
       "capability": "test-runner",
-      "content_hash": "13710dcfb773b583",
+      "content_hash": "d7aaed5c829b27b1",
       "version": "1.2.0",
       "mirrors": [
         "agents/test-runner.md"
@@ -178,7 +178,7 @@
       "name": "visual-artist",
       "scope": "root",
       "capability": "visual-artist",
-      "content_hash": "80186ace20c3c77f",
+      "content_hash": "873f3032bb9d712d",
       "version": "1.1.1",
       "mirrors": [
         "agents/visual-artist.md"
@@ -1094,6 +1094,42 @@
   "edges": [
     {
       "type": "references",
+      "from": "agent:root/arcade-designer",
+      "to": "skill:root/meeting-facilitation",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "agent:root/architect",
+      "to": "skill:root/meeting-facilitation",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "agent:root/designer",
+      "to": "skill:root/meeting-facilitation",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "agent:root/game-debugger",
+      "to": "skill:root/meeting-facilitation",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "agent:root/game-designer",
+      "to": "skill:root/meeting-facilitation",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "agent:root/game-developer",
+      "to": "skill:root/meeting-facilitation",
+      "source": "prose"
+    },
+    {
+      "type": "references",
       "from": "agent:root/i18n-specialist",
       "to": "skill:root/i18n-audit",
       "source": "prose"
@@ -1119,6 +1155,12 @@
     {
       "type": "references",
       "from": "agent:root/i18n-specialist",
+      "to": "skill:root/meeting-facilitation",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "agent:root/i18n-specialist",
       "to": "skill:root/translate",
       "source": "prose"
     },
@@ -1138,6 +1180,42 @@
       "type": "references",
       "from": "agent:root/pm",
       "to": "skill:root/skill-lifecycle-manager",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "agent:root/puzzle-designer",
+      "to": "skill:root/meeting-facilitation",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "agent:root/security-monitor",
+      "to": "skill:root/meeting-facilitation",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "agent:root/sound-designer",
+      "to": "skill:root/meeting-facilitation",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "agent:root/stack-setup",
+      "to": "skill:root/meeting-facilitation",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "agent:root/test-runner",
+      "to": "skill:root/meeting-facilitation",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "agent:root/visual-artist",
+      "to": "skill:root/meeting-facilitation",
       "source": "prose"
     },
     {
