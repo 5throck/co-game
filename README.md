@@ -1,6 +1,6 @@
 ---
 sync_version: 1
-content_hash: a8f2cf58a3d98c95d87d24d074eed39ef8adab2182c324e60ae2c814448a1d13
+content_hash: 4a4c3a504295113ec7b35b803e53d91ab5b7f2eb7245bcfc0fe71c956de7f9b5
 ---
 
 # co-game
@@ -80,7 +80,7 @@ Our daily operations are driven by slash commands (registered as Skills by Claud
 - `/sync "feat: ..."` — Full pipeline: memlog → changelog → audit → commit → PR.
 - `/changelog "..."` — Add an entry to `CHANGELOG.md`.
 - `/memlog "summary"` — Append a summary to today's session log.
-- `/meeting` — Run a structured, inline multi-agent discussion.
+- `meeting-facilitation` — Run a structured, inline multi-agent discussion (skill; the legacy `/meeting` slash command is retired).
 
 ## Variant Type
 
@@ -94,4 +94,4 @@ Promoted from beta on 2026-08-12. See `variant.json` for lifecycle history.
 
 ---
 
-*Last Updated: 2026-08-22*
+*Last Updated: 2026-11-10*

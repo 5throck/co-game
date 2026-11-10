@@ -1,6 +1,6 @@
 ---
 sync_version: 1
-translated_from_hash: a8f2cf58a3d98c95d87d24d074eed39ef8adab2182c324e60ae2c814448a1d13
+translated_from_hash: 4a4c3a504295113ec7b35b803e53d91ab5b7f2eb7245bcfc0fe71c956de7f9b5
 lang: ko
 lang_reason: source-material
 ---
@@ -82,7 +82,7 @@ Vanilla TypeScript 기반 HTML5 Canvas 게임 개발을 위한 variant입니다.
 - `/sync "feat: ..."` — 전체 파이프라인: memlog → changelog → audit → commit → PR.
 - `/changelog "..."` — `CHANGELOG.md`에 항목 추가.
 - `/memlog "summary"` — 오늘 세션 로그에 요약 추가.
-- `/meeting` — 구조화된 인라인 다중 에이전트 토론 진행.
+- `meeting-facilitation` — 구조화된 인라인 다중 에이전트 토론 진행 (스킬; 기존 `/meeting` 슬래시 명령어는 폐기됨).
 
 ## 변형 유형
 
