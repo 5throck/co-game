@@ -1,6 +1,6 @@
 # VERSION_MANIFEST.md
 
-**Generated**: 2026-11-10T02:13:44.791Z
+**Generated**: 2026-11-17T02:31:48.570Z
 **Manifest Version**: 1.0
 **Location**: docs/VERSION_MANIFEST.md
 
@@ -19,21 +19,21 @@
 
 | Name | File | Tier | Model | Last Modified |
 |------|------|------|-------|---------------|
-| arcade-designer | agents/arcade-designer.md | high | claude-opus-5-5 | 2026-10-28 |
-| architect | agents/architect.md | high | claude-opus-5-5 | 2026-11-02 |
-| designer | agents/designer.md | medium | claude-sonnet-5-5 | 2026-10-28 |
-| game-debugger | agents/game-debugger.md | medium | claude-sonnet-5-5 | 2026-11-07 |
-| game-designer | agents/game-designer.md | high | claude-opus-5-5 | 2026-10-28 |
-| game-developer | agents/game-developer.md | low | claude-haiku-5-5 | 2026-11-07 |
-| i18n-specialist | agents/i18n-specialist.md | medium | claude-sonnet-5-5 | 2026-11-07 |
+| arcade-designer | agents/arcade-designer.md | high | claude-opus-5-5 | 2026-11-10 |
+| architect | agents/architect.md | high | claude-opus-5-5 | 2026-11-10 |
+| designer | agents/designer.md | medium | claude-sonnet-5-5 | 2026-11-10 |
+| game-debugger | agents/game-debugger.md | medium | claude-sonnet-5-5 | 2026-11-10 |
+| game-designer | agents/game-designer.md | high | claude-opus-5-5 | 2026-11-10 |
+| game-developer | agents/game-developer.md | low | claude-haiku-5-5 | 2026-11-10 |
+| i18n-specialist | agents/i18n-specialist.md | medium | claude-sonnet-5-5 | 2026-11-10 |
 | pm | agents/pm.md | medium | inherit | 2026-10-28 |
-| puzzle-designer | agents/puzzle-designer.md | high | claude-opus-5-5 | 2026-10-28 |
+| puzzle-designer | agents/puzzle-designer.md | high | claude-opus-5-5 | 2026-11-10 |
 | README_ko | agents/README_ko.md | N/A | — | 2026-10-10 |
-| security-monitor | agents/security-monitor.md | medium | claude-sonnet-5-5 | 2026-10-28 |
-| sound-designer | agents/sound-designer.md | medium | claude-sonnet-5-5 | 2026-11-07 |
-| stack-setup | agents/stack-setup.md | low | claude-haiku-5-5 | 2026-10-28 |
-| test-runner | agents/test-runner.md | medium | claude-sonnet-5-5 | 2026-11-02 |
-| visual-artist | agents/visual-artist.md | medium | claude-sonnet-5-5 | 2026-10-28 |
+| security-monitor | agents/security-monitor.md | medium | claude-sonnet-5-5 | 2026-11-10 |
+| sound-designer | agents/sound-designer.md | medium | claude-sonnet-5-5 | 2026-11-10 |
+| stack-setup | agents/stack-setup.md | low | claude-haiku-5-5 | 2026-11-10 |
+| test-runner | agents/test-runner.md | medium | claude-sonnet-5-5 | 2026-11-10 |
+| visual-artist | agents/visual-artist.md | medium | claude-sonnet-5-5 | 2026-11-10 |
 
 ---
 
