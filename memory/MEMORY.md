@@ -4,9 +4,10 @@
 
 | Date | Summary |
 |------|---------|
+| [2026-11-17](2026-11-17.md) | chore(sync): land 2026-11-10 graft-to-trail migration residue — platform configs and helpers deletion per provenance audit |
 | [2026-11-10](2026-11-10.md) | chore(skills): remove stale /meeting command stubs (retired 2026-09-26; workspace-root T-20261109-003) |
-| [2026-11-08](2026-11-08.md) | docs(skills): workspace sync (90 files) |
-| [2026-11-03](2026-11-03.md) | docs(skills): workspace sync (21 files) |
+| 2026-11-08 | docs(skills): workspace sync (90 files) |
+| 2026-11-03 | docs(skills): workspace sync (21 files) |
 | 2026-11-02 | chore(templates): upgrade template delivery 0.26.0 -> 0.27.0 |
 | 2026-11-01 | chore(templates): upgrade template delivery 0.25.0 -> 0.26.0 |
 | 2026-10-31 | chore(templates): upgrade template delivery 0.23.0 -> 0.25.0 |
