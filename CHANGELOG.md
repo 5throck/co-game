@@ -3,6 +3,8 @@
 All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
+- **[2026-11-18]**: chore(upgrade): template sync v0.30.0 (270 file(s) delivered; engine-scaffolded — edit or merge before commit; see templates/CHANGELOG.md v0.30.0)
+
 - **[2026-11-02]**: chore(spine): re-derive the co-develop dev spine from the hub-doctrine canonicals (DEC-20261102-01; spec 2026-11-01-hub-consolidation-design) — agents/architect.md and agents/test-runner.md re-derived from `templates/co-develop` canonicals v1.2.0: adopted the Required Deliverable Artifact subsections, substituted the co-game bindings per the canonicals' Spoke Derivation Notes ({{PROJECT_IMPLEMENTATION_AGENT}}→game-developer, {{PROJECT_AUDIT_COMMAND}}→`bash scripts/audit.sh`, `handoff_to: [designer, game-developer]` / `handoff_from: [game-developer]`, `capabilities: [architecture|testing]`, max 2 QA iterations), version 1.1.1 → 1.2.0; skills code-review/refactoring/test-driven-development bumped 1.0.1/1.0.1/1.0.0 → 1.1.0 (canonical version alignment; batch D's deferred bump) with `last_reviewed` 2026-11-02 and the pre-consolidation stray `",` EOF artifact cleaned from refactoring; SKILLS.md catalog rows and docs/skill-graph.json regenerated; platform mirrors (.claude/.gemini/.agents/.codex/.hermes) re-synced. Game-specific bindings preserved (capability `game-code-review`, `arcade-physics` relates_to). Note: the documented audit binding `bash scripts/audit.sh` references a script that does not exist in this repo (pre-existing; actual entrypoint `scripts/audit.ts`) — binding kept per the canonical note.
 
 - **[2026-11-01]**: chore(upgrade): template sync v0.27.0 (25 file(s) delivered; engine-scaffolded — edit or merge before commit; see templates/CHANGELOG.md v0.27.0)
