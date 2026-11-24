@@ -87,19 +87,6 @@
         ]
       }
     ],
-    "WorktreeCreate": [
-      {
-        "matcher": "",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "git config core.hooksPath .githooks",
-            "async": true,
-            "statusMessage": "Configuring git hooks in new worktree..."
-          }
-        ]
-      }
-    ],
     "TaskCompleted": [
       {
         "matcher": "",
@@ -184,5 +171,9 @@
   "worktree": {
     "bgIsolation": "none"
   },
-  "footerLinksRegexes": []
+  "footerLinksRegexes": [],
+  "attribution": {
+    "commit": "",
+    "pr": ""
+  }
 }
