@@ -1,6 +1,6 @@
 # VERSION_MANIFEST.md
 
-**Generated**: 2026-11-18T18:18:31.250Z
+**Generated**: 2026-11-23T18:17:39.411Z
 **Manifest Version**: 1.0
 **Location**: docs/VERSION_MANIFEST.md
 
@@ -21,15 +21,15 @@
 |------|------|------|-------|---------------|
 | arcade-designer | agents/arcade-designer.md | high | claude-opus-5-5 | 2026-11-10 |
 | architect | agents/architect.md | high | claude-opus-5-5 | 2026-11-10 |
-| automation-engineer | agents/automation-engineer.md | medium | claude-sonnet-5-5 | N/A |
-| contract-gate-engineer | agents/contract-gate-engineer.md | medium | claude-sonnet-5-5 | N/A |
-| design-system-lead | agents/design-system-lead.md | medium | claude-sonnet-5-5 | N/A |
+| automation-engineer | agents/automation-engineer.md | medium | claude-sonnet-5-5 | 2026-11-18 |
+| contract-gate-engineer | agents/contract-gate-engineer.md | medium | claude-sonnet-5-5 | 2026-11-18 |
+| design-system-lead | agents/design-system-lead.md | medium | claude-sonnet-5-5 | 2026-11-18 |
 | designer | agents/designer.md | medium | claude-sonnet-5-5 | 2026-11-10 |
 | game-debugger | agents/game-debugger.md | medium | claude-sonnet-5-5 | 2026-11-10 |
 | game-designer | agents/game-designer.md | high | claude-opus-5-5 | 2026-11-10 |
 | game-developer | agents/game-developer.md | low | claude-haiku-5-5 | 2026-11-10 |
 | i18n-specialist | agents/i18n-specialist.md | medium | claude-sonnet-5-5 | 2026-11-10 |
-| pm | agents/pm.md | medium | inherit | 2026-10-28 |
+| pm | agents/pm.md | medium | inherit | 2026-11-18 |
 | puzzle-designer | agents/puzzle-designer.md | high | claude-opus-5-5 | 2026-11-10 |
 | security-monitor | agents/security-monitor.md | medium | claude-sonnet-5-5 | 2026-11-10 |
 | sound-designer | agents/sound-designer.md | medium | claude-sonnet-5-5 | 2026-11-10 |
