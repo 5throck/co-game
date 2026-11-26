@@ -5,12 +5,12 @@ description: 'Orchestrates multi-agent workflows. Enforces quality gates. Decide
 tier: medium
 model: inherit
 variant: co-game
-version: "1.1.2"
-last_updated: 2026-11-18
+version: "1.2.2"
+last_updated: 2026-11-26
 lifecycle:
   phase: production
   created: '2026-09-04'
-  last_updated: 2026-11-18
+  last_updated: 2026-11-26
   governance: docs/lifecycle/agents/pm.md
 ---
 
