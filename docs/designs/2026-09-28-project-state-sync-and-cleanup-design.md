@@ -88,3 +88,9 @@ No other junk classes were found (no `.DS_Store`, `*.bak`, `*.tmp`, `nul` artifa
 - Positive: project identity is accurate for every AI tool that reads `docs/project.md`; tracked helpers stay clean across graft upgrades on this machine; audit is green; the three manifest WARNINGs are resolved with zero behavior changes to dispatch or skills.
 - Cost: `graft.local.json` must be recreated per machine (one file, one field). If graft re-bakes the helpers again, audit now blocks the commit (D6.4) and the D1 revert applies. The L0/L1 generator edit lives in the workspace-root repository and must ride its normal review/PR flow.
 - Neutral: launcher-form divergence from the template is recorded, not acted on, in this repository.
+
+## Addendum — Hook declaration (2026-11-27, T-20261126-006)
+
+Owner ruling 2026-11-26 (workspace governance ticket T-20261126-006) directed a declared-or-inert assessment of `scripts/audit-variant.ts` (the D6.4 graft re-bake guard). Assessment (2026-11-27): the hook runs green through containment (`bun scripts/audit-variant.ts`, exit 0); it covers the graft-#1048 machine-path re-bake invariant, which the generic audit.ts does not scan for; and it has never been declared — `variant.json` carries no `script_manifest`, so activation has been via audit.ts §27's conventional-path probe, which runs the hook unconditionally of any declaration.
+
+**Decision: declare the hook.** `variant.json` gains `script_manifest.local = [{name: "audit-variant", path: "scripts/audit-variant.ts"}]` (co-newbiz house shape; the canonical form of AGENTS.md "Pluggable Variant Audit Hooks"). Runtime behavior is unchanged — the declared path is the same file §27 already selected first — but a future deletion of the hook now surfaces as a §27 declared-but-missing WARN instead of skipping silently.
