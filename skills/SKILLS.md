@@ -11,15 +11,15 @@ This directory contains variant-specific skills for the `co-game` template.
 | `refactoring` | 1.2.0 | active | pm | 2026-11-06 | — | Migrated to SSOT from `.claude/skills/`-only (no prior `skills/` entry) during a full skill-lifecycle audit |
 | `test-driven-development` | 1.2.0 | active | pm | 2026-11-06 | — | Migrated to SSOT from `.claude/skills/`-only (no prior `skills/` entry) during a full skill-lifecycle audit |
 | `sound-synth` | 1.0.0 | active | sound-designer | 2026-08-06 | — | Web Audio API / jsfxr procedural 8-bit retro sound effect generation rules |
-| `accessibility-audit` | 1.1.0 | active | pm | 2026-09-06 | — | Promoted from co-design (L2-as-basis per ADR-0068 plan): automated WCAG 2.1 AA audits via axe-core |
+| `accessibility-audit` | 1.1.1 | active | pm | 2026-11-08 | — | Promoted from co-design (L2-as-basis per ADR-0068 plan): automated WCAG 2.1 AA audits via axe-core |
 | `agent-lifecycle-manager` | 1.4.0 | active | pm | 2026-11-06 | — | — |
 | `api-documentation` | 1.0.2 | active | pm | 2026-07-19 | — | Promoted from co-work/co-safety duplicate copies — generic REST/GraphQL/SDK documentation generation, not domain-specific |
-| `ci-triage` | 0.2.0 | active | pm | 2026-10-04 | — | CI failure triage and owner routing for scheduled health-check issues |
-| `decision-record` | 1.1.0 | active | pm | 2026-08-25 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
+| `ci-triage` | 0.2.1 | active | pm | 2026-11-26 | — | CI failure triage and owner routing for scheduled health-check issues |
+| `decision-record` | 1.1.1 | active | pm | 2026-11-26 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
 | `documentation-writing` | 1.0.3 | active | pm | 2026-07-19 | — | Promoted from co-work/co-safety duplicate copies — generic guide/manual/tutorial writing, not domain-specific |
-| `evidence-ledger` | 1.1.0 | active | pm | 2026-08-25 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
+| `evidence-ledger` | 1.1.1 | active | pm | 2026-11-26 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
 | `explain-me` | 1.0.1 | experimental | pm | 2026-08-03 | — | Single-file interactive HTML report generation. Inspired by beret21/reportme (MIT). Korean loanword data in references/loanword-refinements.json |
-| `finishing-a-development-branch` | 1.0.2 | active | pm | 2026-11-08 | — | Workspace override — redirects branch completion to /sync (mirrored 2026-09-04 from .claude/skills) |
+| `finishing-a-development-branch` | 1.0.3 | active | pm | 2026-11-08 | — | Workspace override — redirects branch completion to /sync (mirrored 2026-09-04 from .claude/skills) |
 | `gateguard` | 1.0.2 | active | pm | 2026-08-01 | — | Pre-edit fact-forcing quality gate — investigate importers, schemas, scope constraints before editing (Hook-Prompt-Skill 3-layer enforcement) |
 | `handbook` | 0.6.2 | active | pm | 2026-09-20 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
 | `handbook-sync-audit` | 1.0.5 | active | pm | 2026-08-29 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
@@ -32,9 +32,9 @@ This directory contains variant-specific skills for the `co-game` template.
 | `platform-skill-lifecycle-manager` | 1.0.3 | active | pm | 2026-11-08 | — | Mirrored 2026-09-04 from .claude/skills |
 | `project-review` | 1.3.2 | active | pm | 2026-10-08 | — | — |
 | `research-analysis` | 1.0.2 | active | pm | 2026-07-19 | — | Promoted from co-work/co-safety duplicate copies — generic research synthesis and evidence gathering, not domain-specific |
-| `script-lifecycle-manager` | 1.2.2 | active | pm | 2026-05-30 | — | — |
+| `script-lifecycle-manager` | 1.2.3 | active | pm | 2026-11-26 | — | — |
 | `security-scan` | 1.3.0 | active | pm | 2026-11-04 | — | Reassigned from security-expert — not defined in templates/common/agents/ or any variant, caused orphan on every propagated variant |
-| `skill-lifecycle-manager` | 1.5.0 | active | pm | 2026-09-21 | — | — |
+| `skill-lifecycle-manager` | 1.5.1 | active | pm | 2026-09-21 | — | — |
 | `source-command-commit-push-pr` | 1.0.3 | active | pm | — | — | Redirects commit+push+PR requests to /sync (mirrored 2026-09-04 from .claude/skills) |
 | `standup-synthesizer` | 1.1.0 | active | pm | 2026-11-06 | — | Daily standup digest synthesizer aggregating commits, issues, PRs, and blockers |
 | `sync` | 1.10.0 | active | automation-engineer | 2026-11-18 | — | Full project sync pipeline — lifecycle, audit, publish, commit, push, PR. Reassigned from lifecycle-manager — same orphan cause as security-scan |
