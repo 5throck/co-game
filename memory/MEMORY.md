@@ -4,6 +4,7 @@
 
 | Date | Summary |
 |------|---------|
+| [2026-11-28](2026-11-28.md) | chore: upgrade template to 0.31.0 - nightly sync wave 2026-11-28 (core scripts + common skills mirrors) |
 | [2026-11-27](2026-11-27.md) | chore(skills): workspace sync — delivery wave 3 (8 adjudicated skill rows + script bumps) |
 | [2026-11-26](2026-11-26.md) | chore(scripts): workspace sync (16 files) |
 | [2026-11-25](2026-11-25.md) | chore(upgrade): template 0.30.0 wave delivery (delivery lane completed per T-20261124-013 family) |
