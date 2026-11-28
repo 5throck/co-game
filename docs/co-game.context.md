@@ -167,8 +167,6 @@ Avoid: GPL-3.0, AGPL-3.0, SSPL, BSL unless explicitly justified.
 
 <!-- END VARIANT-INJECT -->
 
----
-
 ## File Organization Policy
 
 ### Recommended Folder Structure (co-game)
