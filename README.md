@@ -1,6 +1,6 @@
 ---
 sync_version: 1
-content_hash: 4a4c3a504295113ec7b35b803e53d91ab5b7f2eb7245bcfc0fe71c956de7f9b5
+content_hash: c4604ca632fd39edb950452d6c471e1eaf4a43ba5100b458234abfcb661d7492
 ---
 
 # co-game
@@ -12,6 +12,12 @@ content_hash: 4a4c3a504295113ec7b35b803e53d91ab5b7f2eb7245bcfc0fe71c956de7f9b5
 ## Overview
 
 Game development variant for HTML5 Canvas games using Vanilla TypeScript. Specialized agents for game design, arcade/puzzle genres, visual art, sound, engine implementation, debugging, and testing, plus architecture planning, security monitoring, and tech-stack setup. See docs/context.md for full architecture and standards.
+
+## What's New (2026-11)
+
+- **Game-UI token baseline + a11y extension proposal** (2026-11-29) — variant-level game-UI token baseline (hud.color/hud.size/motion.duration/focus groups) with portal as first adopter and a pacman-derived a11y checklist template; proposal only, no game or visual change yet.
+- **Dev spine re-derived from co-develop hub canonicals** (2026-11-02) — `architect` / `test-runner` agents to v1.2.0; `code-review`, `refactoring`, `test-driven-development` skills to v1.1.0.
+- **Template syncs**: v0.31.0 (2026-11-27, 34 files), v0.30.0 (2026-11-18, 270 files), v0.27.0 (2026-11-01, 25 files).
 
 ## Quick Start
 
@@ -49,12 +55,96 @@ Your partners consist of specialized agents, each with a distinct role. The **Pr
 | **security-monitor** | Security monitor — scans vulnerabilities, advisories, secret leaks. | medium | inherit |
 | **stack-setup** | Stack setup — environment config, build setup, stack recovery. | low | inherit |
 
-## Skills
+Additional delivered definitions in `agents/`: `automation-engineer`, `contract-gate-engineer`, `design-system-lead`, `i18n-specialist`.
 
-- **code-review**: Conducts thorough code reviews focusing on correctness, maintainability, security, and best practices.
-- **refactoring**: Improves code structure and design while preserving behavior using systematic refactoring techniques.
-- **test-driven-development**: Implements software using Test-Driven Development (TDD) methodology with red-green-refactor cycle.
-- **sound-synth**: Procedural 8-bit retro sound effect and audio synthesis rules using Web Audio API and jsfxr parameter specifications for games and interactive web apps.
+## Game Projects & Engine Core
+
+Four playable game projects live under `projects/`, each a standalone Vite + Vanilla TypeScript app:
+
+| Project | Genre | Tests |
+|---------|-------|-------|
+| `projects/pacman` | Arcade maze chase | vitest suite (unit/integration specs: ghost house release, mode reversal, Elroy speed, plus `tests/e2e/`) |
+| `projects/donkey-kong` | Platform arcade | vitest suite (3 spec files) |
+| `projects/portal` | Puzzle portal mechanics | vitest suite (2 spec files) |
+| `projects/bubble-bobble` | Bubble shooter arcade | no tests yet |
+
+The shared zero-dependency ECS engine core lives in `src/ecs/` (`ecs-core.ts`, `arcade-puzzle-template.ts`) — physics, game loop system order, and AABB collision are built on it (see the `arcade-physics` skill).
+
+## Capabilities — Skills Inventory
+
+42 registered skills (`skills/SKILLS.md`). Grouped by capability, one line each:
+
+### Game Domain
+
+| Skill | What it does |
+|-------|--------------|
+| `arcade-physics` | Minimal 2D arcade physics over the ECS core — velocity, gravity, damping, AABB collision |
+| `sound-synth` | Procedural 8-bit retro SFX/audio synthesis rules (Web Audio API + jsfxr specs) |
+
+### Development & Quality
+
+| Skill | What it does |
+|-------|--------------|
+| `code-review` | Correctness/maintainability/security-focused reviews |
+| `refactoring` | Behavior-preserving structure improvements |
+| `test-driven-development` | Red-green-refactor TDD workflow |
+| `ci-triage` | Deterministic repro → root-cause fix for CI/audit failures |
+| `gateguard` | Pre-edit fact-forcing gate (hook → prompt → skill) |
+| `zod-contract-gate` | Zod runtime-validation patterns for contract safety |
+| `graft` | Repo context-graph usage before grepping or reading sources |
+| `accessibility-audit` | WCAG 2.1 AA evaluation rules and axe-core remediation |
+
+### Design & UX
+
+| Skill | What it does |
+|-------|--------------|
+| `design-foundation` | Project-specific design system and 3-layer token derivation |
+| `ui-ux-design-intelligence` | Design systems, component design, visual hierarchy |
+| `token-usage-lint` | Flags hardcoded design values bypassing the tokens SSOT |
+| `service-design` | Journeys, blueprints, operational process design |
+
+### Documentation & i18n
+
+| Skill | What it does |
+|-------|--------------|
+| `documentation-writing` | Guides and documentation for mixed audiences |
+| `api-documentation` | REST/GraphQL/SDK documentation generation |
+| `handbook` | Searchable themed handbook sites (H-Stage/M-Stage) |
+| `handbook-sync-audit` | Handbook drift and language-parity audit |
+| `explain-me` | Single-file interactive HTML report generation |
+| `translate` | README/documentation translation helper |
+| `i18n-audit` | Locale parity, glossary adherence, drift reporting |
+| `i18n-formatting` | Locale-specific date/number/currency/unit formatting |
+| `i18n-layout` | Encoding, RTL/bidi, script-specific font guidance |
+| `i18n-locale-config` | BCP 47 locales, collation, timezone, region matrix |
+
+### Research & Governance
+
+| Skill | What it does |
+|-------|--------------|
+| `research-analysis` | Systematic research and evidence-based analysis |
+| `decision-record` | Gate rulings as durable `docs/decisions/DEC-*` files |
+| `evidence-ledger` | Claim-to-source evidence ledger (ADR-0061) |
+| `project-review` | Validator baseline + parallel specialist review report |
+| `meeting-facilitation` | Structured multi-agent meetings (successor to retired `/meeting`) |
+| `standup-synthesizer` | Daily standup digest from commits, issues, PRs, tickets |
+| `delegate-to-hub` | Delegation tickets to a domain hub with gate enforcement |
+| `team-builder` | Interview → benchmark → proposal for new agent teams |
+
+### Lifecycle & Operations
+
+| Skill | What it does |
+|-------|--------------|
+| `sync` | Full sync pipeline — lifecycle, audit, publish, commit, push, PR |
+| `finishing-a-development-branch` | Redirects branch completion into `/sync` gates |
+| `source-command-commit-push-pr` | Redirects commit+push+PR requests to `/sync` |
+| `agent-lifecycle-manager` | Agent hire/fire with skill packages |
+| `skill-lifecycle-manager` | Skill creation/validation/deprecation |
+| `script-lifecycle-manager` | Script versioning in the `SCRIPTS.md` registry |
+| `platform-command-lifecycle-manager` | `.claude`/`.gemini` command parity and propagation |
+| `platform-skill-lifecycle-manager` | `.claude`/`.gemini` skill versioning and propagation |
+| `security-scan` | Static analysis, gitleaks secrets, `bun audit` vulnerabilities |
+| `update-bun-packages` | Bun dependency updates with lockfile consistency |
 
 ## How to Collaborate
 
@@ -82,6 +172,36 @@ Our daily operations are driven by slash commands (registered as Skills by Claud
 - `/memlog "summary"` — Append a summary to today's session log.
 - `meeting-facilitation` — Run a structured, inline multi-agent discussion (skill; the legacy `/meeting` slash command is retired).
 
+## Automation & Scripts
+
+Scripts are Bun/TypeScript, registered in `scripts/SCRIPTS.md`. Common entry points (`bun run <alias>`):
+
+- `bun run audit` — workspace audit gate (`scripts/audit.ts`).
+- `bun run dev-sync` — the single mandatory commit/push/PR pathway (`scripts/dev-sync.ts`).
+- `bun run qa-gate` — quality-gate battery before landing.
+- `bun run test` / `test:unit` / `test:e2e` / `test:full` — template-infrastructure suites via `scripts/test-runner.ts`.
+- `bun run agent:create|agent:list|agent:delete|agent:verify` — agent roster management.
+- `scripts/audit-variant.ts` — variant-local guard (declared in `variant.json` `script_manifest`).
+- Per-game suites run with `bun run test` (vitest) inside each `projects/<game>/`.
+
+## Testing & CI
+
+- **Game projects**: vitest suites per game (see the Game Projects table above).
+- **Repo infrastructure**: `bun scripts/test-runner.ts` (unit / integration / scenarios).
+- **CI** (`.github/workflows/ci.yml`): **Documentation Audit**, **Dependency Audit** (vulnerability scan + external-dependency manifest gate), **Secret Scan** (gitleaks), **Unit Tests** (multi-OS matrix). Manual full runs via `workflow_dispatch`.
+
+## Documentation Map
+
+| Path | Contents |
+|------|----------|
+| `docs/context.md` / `docs/co-game.context.md` | Architecture SSOT — stack, workflow, agent system |
+| `docs/phase-definitions.md` | Workflow phase definitions |
+| `docs/scene-management.md` | Scene management spec |
+| `docs/handoff-spec.md` / `docs/handoff-spec_ko.md` | Handoff spec (EN/KO pair) |
+| `docs/security.md` | Security policies and reporting |
+| `docs/designs/`, `docs/decisions/`, `docs/specs/`, `docs/governance/` | Design docs, decision records, spec registry, governance |
+| `docs/VERSION_MANIFEST.md` | Skill/script version registry |
+
 ## Variant Type
 
 **Type**: game
@@ -94,4 +214,4 @@ Promoted from beta on 2026-08-12. See `variant.json` for lifecycle history.
 
 ---
 
-*Last Updated: 2026-11-10*
+*Last Updated: 2026-11-29*
