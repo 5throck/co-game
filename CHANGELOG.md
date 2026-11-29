@@ -3,6 +3,8 @@
 All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
+- **[2026-11-29]**: docs(designs): shared game-UI token baseline + a11y extension PROPOSAL registered draft (spec `2026-11-29-game-ui-token-baseline-design`; dispatch T-20261129-004, fleet design scan 2026-11-28) — verified U-20261129-001 delivery state (variant.json `designLint.scanRoots: ["src"]` landed template-side, arrives by the next upgrade wave; the delivered design-lint-roots v1.1.0 conventional fallback already scans `src/` today as `conventional-fallback`; no duplication performed) and quantified the four game DOM/CSS surfaces (portal 212-line style.css with an undeclared 44-var layer is the largest; donkey-kong/bubble-bobble/pacman minimal); proposal: variant-level game-UI token baseline (hud.color/hud.size/motion.duration/focus groups — structure not values, no co-design value imports), portal as first adopter, designLint coverage notes incl. the canvas-literal extension point; a11y extension beyond pacman: promote pacman ui-spec §6 (color-independence, WCAG AA, keyboard, ARIA live, reduced-motion) to a variant checklist template plus a state-signaling event surface in `src/ecs/arcade-puzzle-template.ts`; ui-spec backfill for the three doc-less games flagged. Proposal only — no game or visual change.
+
 - **[2026-11-27]**: chore(upgrade): template sync v0.31.0 (34 file(s) delivered; engine-scaffolded — edit or merge before commit; see templates/CHANGELOG.md v0.31.0)
 
 - **[2026-11-18]**: chore(upgrade): template sync v0.30.0 (270 file(s) delivered; engine-scaffolded — edit or merge before commit; see templates/CHANGELOG.md v0.30.0)
