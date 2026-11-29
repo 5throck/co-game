@@ -1,6 +1,6 @@
 ---
 sync_version: 1
-translated_from_hash: 4a4c3a504295113ec7b35b803e53d91ab5b7f2eb7245bcfc0fe71c956de7f9b5
+translated_from_hash: c4604ca632fd39edb950452d6c471e1eaf4a43ba5100b458234abfcb661d7492
 lang: ko
 lang_reason: source-material
 ---
@@ -14,6 +14,12 @@ lang_reason: source-material
 ## 개요
 
 Vanilla TypeScript 기반 HTML5 Canvas 게임 개발을 위한 variant입니다. 게임 디자인, 아케이드/퍼즐 장르, 시각 아트, 사운드, 엔진 구현, 디버깅, 테스트를 위한 전문 에이전트를 포함하며, 아키텍처 설계, 보안 모니터링, 기술 스택 설정 에이전트도 포함합니다. 전체 아키텍처와 표준은 docs/context.md를 참고하세요.
+
+## 새 소식 (2026-11)
+
+- **게임 UI 토큰 베이스라인 + a11y 확장 제안** (2026-11-29) — variant 수준 게임 UI 토큰 베이스라인(hud.color/hud.size/motion.duration/focus 그룹), portal을 첫 적용 대상으로, pacman에서 파생한 a11y 체크리스트 템플릿 제안; 현재는 제안 단계이며 게임·비주얼 변경은 없음.
+- **co-develop 허브 정본 기반 dev spine 재파생** (2026-11-02) — `architect`/`test-runner` 에이전트 v1.2.0, `code-review`·`refactoring`·`test-driven-development` 스킬 v1.1.0.
+- **템플릿 동기화**: v0.31.0 (2026-11-27, 34개 파일), v0.30.0 (2026-11-18, 270개 파일), v0.27.0 (2026-11-01, 25개 파일).
 
 ## 빠른 시작
 
@@ -51,12 +57,96 @@ Vanilla TypeScript 기반 HTML5 Canvas 게임 개발을 위한 variant입니다.
 | **security-monitor** | 보안 모니터 — 취약점, 권고, 시크릿 유출 스캔 | medium | inherit |
 | **stack-setup** | 스택 설정 — 환경 구성, 빌드 설정, 스택 복구 | low | inherit |
 
-## 스킬
+`agents/`에 추가로 전달된 정의: `automation-engineer`, `contract-gate-engineer`, `design-system-lead`, `i18n-specialist`.
 
-- **code-review**: 정확성, 유지보수성, 보안, 모범 사례에 중점을 둔 철저한 코드 리뷰를 수행합니다.
-- **refactoring**: 동작을 보존하면서 체계적인 리팩토링 기법으로 코드 구조와 설계를 개선합니다.
-- **test-driven-development**: red-green-refactor 주기를 통한 TDD 방법론으로 소프트웨어를 구현합니다.
-- **sound-synth**: Web Audio API 및 jsfxr 파라미터 명세를 사용한 절차적 8비트 레트로 사운드 이펙트 및 오디오 합성 규칙.
+## 게임 프로젝트 및 엔진 코어
+
+4개의 플레이 가능한 게임 프로젝트가 `projects/` 아래에 있으며, 각각 독립적인 Vite + Vanilla TypeScript 앱입니다:
+
+| 프로젝트 | 장르 | 테스트 |
+|----------|------|--------|
+| `projects/pacman` | 아케이드 미로 추격 | vitest 스위트(단위/통합 스펙: 유령하우스 출현, 모드 반전, Elroy 속도 등, `tests/e2e/` 포함) |
+| `projects/donkey-kong` | 플랫폼 아케이드 | vitest 스위트(스펙 3개) |
+| `projects/portal` | 퍼즐 포탈 메커닉 | vitest 스위트(스펙 2개) |
+| `projects/bubble-bobble` | 버블 슈팅 아케이드 | 테스트 없음 |
+
+공유하는 제로 디펜던시 ECS 엔진 코어는 `src/ecs/`에 있습니다(`ecs-core.ts`, `arcade-puzzle-template.ts`) — 물리, 게임 루프 시스템 순서, AABB 충돌이 이 위에서 구동됩니다(`arcade-physics` 스킬 참고).
+
+## 역량 — 스킬 인벤토리
+
+42개의 등록된 스킬(`skills/SKILLS.md`). 역량별로 묶어 한 줄씩 요약했습니다:
+
+### 게임 도메인
+
+| 스킬 | 하는 일 |
+|------|---------|
+| `arcade-physics` | ECS 코어 기반 최소 2D 아케이드 물리 — 속도, 중력, 감쇠, AABB 충돌 |
+| `sound-synth` | 절차적 8비트 레트로 SFX/오디오 합성 규칙(Web Audio API + jsfxr 명세) |
+
+### 개발 및 품질
+
+| 스킬 | 하는 일 |
+|------|---------|
+| `code-review` | 정확성/유지보수성/보안 중심 코드 리뷰 |
+| `refactoring` | 동작 보존형 구조 개선 |
+| `test-driven-development` | red-green-refactor TDD 워크플로 |
+| `ci-triage` | CI/감사 실패의 결정적 재현→원인 수정 |
+| `gateguard` | 편집 전 팩트 강제 게이트(훅 → 프롬프트 → 스킬) |
+| `zod-contract-gate` | 계약 안전을 위한 Zod 런타임 검증 패턴 |
+| `graft` | grep·소스 열기 전 저장소 컨텍스트 그래프 활용 |
+| `accessibility-audit` | WCAG 2.1 AA 평가 규칙과 axe-core remediation |
+
+### 디자인 및 UX
+
+| 스킬 | 하는 일 |
+|------|---------|
+| `design-foundation` | 프로젝트 고유 디자인 시스템·3계층 토큰 도출 |
+| `ui-ux-design-intelligence` | 디자인 시스템, 컴포넌트 설계, 시각 위계 |
+| `token-usage-lint` | 토큰 SSOT을 우회하는 하드코딩 디자인 값 검출 |
+| `service-design` | 여정, 블루프린트, 운영 프로세스 설계 |
+
+### 문서 및 i18n
+
+| 스킬 | 하는 일 |
+|------|---------|
+| `documentation-writing` | 혼합 대상자용 가이드·문서 작성 |
+| `api-documentation` | REST/GraphQL/SDK 문서 생성 |
+| `handbook` | 검색 가능한 테마 핸드북 사이트(H-Stage/M-Stage) |
+| `handbook-sync-audit` | 핸드북 드리프트·언어 패리티 감사 |
+| `explain-me` | 단일 파일 인터랙티브 HTML 리포트 생성 |
+| `translate` | README/문서 번역 도우미 |
+| `i18n-audit` | 로케일 패리티, 용어집 준수, 드리프트 리포트 |
+| `i18n-formatting` | 로케일별 날짜/숫자/통화/단위 서식 |
+| `i18n-layout` | 인코딩, RTL/bidi, 문자별 글꼴 가이드 |
+| `i18n-locale-config` | BCP 47 로케일, 정렬, 시간대, 지역 매트릭스 |
+
+### 조사 및 거버넌스
+
+| 스킬 | 하는 일 |
+|------|---------|
+| `research-analysis` | 체계적 조사와 증거 기반 분석 |
+| `decision-record` | 게이트 판정을 `docs/decisions/DEC-*` 파일로 기록 |
+| `evidence-ledger` | 주장-출처 증거 원장(ADR-0061) |
+| `project-review` | 검증기 베이스라인 + 병렬 전문가 리뷰 리포트 |
+| `meeting-facilitation` | 구조화된 다중 에이전트 회의(폐기된 `/meeting`의 후속) |
+| `standup-synthesizer` | 커밋·이슈·PR·티켓 집계 일일 스탠드업 다이제스트 |
+| `delegate-to-hub` | 게이트 강제와 함께 도메인 허브 위임 티켓 발행 |
+| `team-builder` | 새 에이전트 팀 구축 인터뷰→벤치마크→제안 |
+
+### 라이프사이클 및 운영
+
+| 스킬 | 하는 일 |
+|------|---------|
+| `sync` | 전체 동기화 파이프라인 — 라이프사이클, 감사, 게시, 커밋, 푸시, PR |
+| `finishing-a-development-branch` | 브랜치 완료 요청을 `/sync` 게이트로 전환 |
+| `source-command-commit-push-pr` | commit+push+PR 요청을 `/sync`로 리디렉션 |
+| `agent-lifecycle-manager` | 스킬 패키지를 포함한 에이전트 영입/퇴출 |
+| `skill-lifecycle-manager` | 스킬 생성/검증/폐기 |
+| `script-lifecycle-manager` | `SCRIPTS.md` 레지스트리 스크립트 버전 관리 |
+| `platform-command-lifecycle-manager` | `.claude`/`.gemini` 명령어 패리티·전파 |
+| `platform-skill-lifecycle-manager` | `.claude`/`.gemini` 스킬 버전 관리·전파 |
+| `security-scan` | 정적 분석, gitleaks 시크릿, `bun audit` 취약점 |
+| `update-bun-packages` | 락파일 일관성을 포함한 Bun 의존성 업데이트 |
 
 ## 협업 방법
 
@@ -84,6 +174,36 @@ Vanilla TypeScript 기반 HTML5 Canvas 게임 개발을 위한 variant입니다.
 - `/memlog "summary"` — 오늘 세션 로그에 요약 추가.
 - `meeting-facilitation` — 구조화된 인라인 다중 에이전트 토론 진행 (스킬; 기존 `/meeting` 슬래시 명령어는 폐기됨).
 
+## 자동화 및 스크립트
+
+스크립트는 Bun/TypeScript 기반이며 `scripts/SCRIPTS.md`에 등록됩니다. 주요 진입점(`bun run <alias>`):
+
+- `bun run audit` — 워크스페이스 감사 게이트(`scripts/audit.ts`).
+- `bun run dev-sync` — 유일한 필수 커밋/푸시/PR 경로(`scripts/dev-sync.ts`).
+- `bun run qa-gate` — 랜딩 전 품질 게이트 배터리.
+- `bun run test` / `test:unit` / `test:e2e` / `test:full` — `scripts/test-runner.ts` 기반 템플릿 인프라 스위트.
+- `bun run agent:create|agent:list|agent:delete|agent:verify` — 에이전트 명단 관리.
+- `scripts/audit-variant.ts` — 배리언트 로컬 가드(`variant.json` `script_manifest` 선언).
+- 게임별 스위트는 각 `projects/<game>/` 안에서 `bun run test`(vitest)로 실행합니다.
+
+## 테스트 및 CI
+
+- **게임 프로젝트**: 게임별 vitest 스위트(위 게임 프로젝트 표 참고).
+- **저장소 인프라**: `bun scripts/test-runner.ts` (unit / integration / scenarios).
+- **CI** (`.github/workflows/ci.yml`): **문서 감사**, **의존성 감사**(취약점 스캔 + 외부 의존성 매니페스트 게이트), **시크릿 스캔**(gitleaks), **단위 테스트**(다중 OS 매트릭스). 수동 전체 실행은 `workflow_dispatch`로 가능합니다.
+
+## 문서 지도
+
+| 경로 | 내용 |
+|------|------|
+| `docs/context.md` / `docs/co-game.context.md` | 아키텍처 SSOT — 스택, 워크플로, 에이전트 시스템 |
+| `docs/phase-definitions.md` | 워크플로 단계 정의 |
+| `docs/scene-management.md` | 씬 관리 명세 |
+| `docs/handoff-spec.md` / `docs/handoff-spec_ko.md` | 핸드오프 명세(EN/KO 쌍) |
+| `docs/security.md` | 보안 정책 및 보고 |
+| `docs/designs/`, `docs/decisions/`, `docs/specs/`, `docs/governance/` | 설계 문서, 결정 기록, 스펙 레지스트리, 거버넌스 |
+| `docs/VERSION_MANIFEST.md` | 스킬/스크립트 버전 레지스트리 |
+
 ## 변형 유형
 
 **유형**: game
@@ -96,4 +216,4 @@ Vanilla TypeScript 기반 HTML5 Canvas 게임 개발을 위한 variant입니다.
 
 ---
 
-*최근 업데이트: 2026-08-12*
+*최근 업데이트: 2026-11-29*
