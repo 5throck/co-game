@@ -132,7 +132,7 @@ bun run <alias>                     # via package.json alias (preferred for CI)
 | `render-pdf-deck.ts` | L0 | 1.0.1 | active | —| —| L0+L1 | —|
 | `retry-handler.ts` | L0 | 1.1.0 | active | —| —| L0+L1 | —|
 | `setup-github-branch-protection.ts` | L0 | 1.0.1 | active | `--repo`, `--branch`, `--check` (repeatable), `--dry-run` | —| L0+L1 | —|
-| `skill-lifecycle-audit.ts` | L0 | 1.15.0 | active | —| —| L0+L1 | —|
+| `skill-lifecycle-audit.ts` | L0 | 1.16.0 | active | v1.16.0 (2026-12-01, T-20261201-011 — spec docs/designs/2026-12-01-skill-lifecycle-audit-hub-scopes-design.md): accept hub-consumed scopes from `variant.json` `hub.consumes` and `docs/workspace-schema.json` `hub_topology.entries`, and drop trailing empty pipe in allowed-scope warning list | —| L0+L1 | —|
 | `spec-register.ts` | L0 | 1.6.1 | active | `--file`, `--source`, `--update`, `--status`, `--list`, `--ref`, `--id` | —| L0+L1 | —|
 | `sync-md.ts` | L0 | 1.4.0 | active | —| —| L0+L1 | —|
 | `sync-skill-status.ts` | L0 | 1.1.0 | active | — | — | L0+L1 | — |
