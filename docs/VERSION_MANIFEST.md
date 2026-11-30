@@ -1,6 +1,6 @@
 # VERSION_MANIFEST.md
 
-**Generated**: 2026-11-30T17:36:08.095Z
+**Generated**: 2026-11-30T21:28:22.344Z
 **Manifest Version**: 1.0
 **Location**: docs/VERSION_MANIFEST.md
 
@@ -164,7 +164,7 @@
 | route-audit-scan.ts | 1.0.1 | scripts/route-audit-scan.ts | fs, path |
 | scaffold-handbook.ts | 1.3.1 | scripts/handbook/scaffold-handbook.ts | fs, path |
 | setup-github-branch-protection.ts | 1.0.1 | scripts/setup-github-branch-protection.ts | bun, fs, os, path |
-| skill-lifecycle-audit.ts | 1.15.0 | scripts/skill-lifecycle-audit.ts | fs, path, process |
+| skill-lifecycle-audit.ts | 1.16.0 | scripts/skill-lifecycle-audit.ts | fs, path, process |
 | skill-session-review.ts | 1.3.0 | scripts/skill-session-review.ts | bun, fs, path |
 | spec-register.ts | 1.6.1 | scripts/spec-register.ts | fs, path |
 | sync-agent-mirrors.ts | 1.4.0 | scripts/sync-agent-mirrors.ts | fs, js-yaml, path, url |
