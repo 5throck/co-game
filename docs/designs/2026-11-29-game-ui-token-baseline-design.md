@@ -1,7 +1,7 @@
 # Design: Shared Game-UI Token Baseline + designLint scanRoots + A11y Extension (Proposal)
 
 - **Date**: 2026-11-29
-- **Status**: Draft (registered — Design Gate input for the next implementation cycle; this document does not implement anything)
+- **Status**: superseded (by `2026-12-01-game-ui-token-baseline-design` — PM triage + Design Gate ruling 2026-12-01 corrected `scanRoots` coverage, glob behavior, test wiring, and Pac-Man a11y gaps)
 - **Decision**: pending owner/PM review
 - **Dispatch**: T-20261129-004 (fleet design scan 2026-11-28 follow-up; context Projects/co-design/memory/2026-11-28.md, upstream U-20261129-001)
 - **Related**: `design-foundation` / `token-usage-lint` / `accessibility-audit` skills (workspace common), `docs/design-foundation.md`, `docs/design-tokens.template.css`, pacman a11y spec (`projects/pacman/docs/ui-spec.md` §6), shared engine (`src/ecs/`)
