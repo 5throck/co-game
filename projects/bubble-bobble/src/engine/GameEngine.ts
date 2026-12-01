@@ -34,10 +34,10 @@ interface WindParticle {
 }
 
 const BUBBLE_POP_COLORS: { [key: string]: string } = {
-  STANDARD: '#99ff99',
-  WATER: '#66ccff',
-  FIRE: '#ff6633',
-  LIGHTNING: '#ffee00',
+  STANDARD: '#99ff99', // design-token-exempt: canvas-art-palette
+  WATER: '#66ccff', // design-token-exempt: canvas-art-palette
+  FIRE: '#ff6633', // design-token-exempt: canvas-art-palette
+  LIGHTNING: '#ffee00', // design-token-exempt: canvas-art-palette
 };
 
 const LANDING_VY_THRESHOLD = 2.5;
@@ -351,7 +351,7 @@ export class GameEngine {
 
       // Bigger colorful burst + floating score text for enemy defeats
       this.particles.spawnBurst(bubble.centerX, bubble.centerY, 16, popColor, { size: 2, life: 0.5 });
-      this.particles.spawnText(bubble.centerX, bubble.centerY, '+1000', '#ffee00');
+      this.particles.spawnText(bubble.centerX, bubble.centerY, '+1000', '#ffee00'); // design-token-exempt: canvas-art-palette
     } else {
       // Standard bubble pop: small burst in the bubble's own color
       this.particles.spawnBurst(bubble.centerX, bubble.centerY, 8, popColor, { size: 1.5, life: 0.35 });
@@ -512,7 +512,7 @@ export class GameEngine {
       player.update(dt);
 
       if (!wasGrounded && player.isGrounded && vyBeforeLanding > LANDING_VY_THRESHOLD) {
-        this.particles.spawnBurst(player.centerX, player.bottom, 5, '#c9b78a', {
+        this.particles.spawnBurst(player.centerX, player.bottom, 5, '#c9b78a', { // design-token-exempt: canvas-art-palette
           size: 1.5,
           life: 0.3,
         });
@@ -798,14 +798,14 @@ export class GameEngine {
         if (player.dead || this.isOutOfLives(player) || !item.active) return;
         if (CollisionSystem.checkAABB(player, item)) {
           player.score += item.scoreValue;
-          this.particles.spawnBurst(item.centerX, item.centerY, 10, '#fff2a8', { size: 1.5, life: 0.4 });
+          this.particles.spawnBurst(item.centerX, item.centerY, 10, '#fff2a8', { size: 1.5, life: 0.4 }); // design-token-exempt: canvas-art-palette
           if (item.type === 'SNEAKERS') {
             player.hasSneakers = true;
-            this.particles.spawnBurst(item.centerX, item.centerY, 12, '#ff33aa', { size: 2, life: 0.5 });
+            this.particles.spawnBurst(item.centerX, item.centerY, 12, '#ff33aa', { size: 2, life: 0.5 }); // design-token-exempt: canvas-art-palette
             audio.playPickup(2);
           } else if (item.type === 'CANDY') {
             player.hasCandy = true;
-            this.particles.spawnBurst(item.centerX, item.centerY, 12, '#ff3366', { size: 2, life: 0.5 });
+            this.particles.spawnBurst(item.centerX, item.centerY, 12, '#ff3366', { size: 2, life: 0.5 }); // design-token-exempt: canvas-art-palette
             audio.playPickup(2);
           } else {
             audio.playPickup(item.scoreValue >= 1000 ? 1 : 0);
@@ -849,7 +849,7 @@ export class GameEngine {
   }
 
   private draw(): void {
-    this.ctx.fillStyle = '#000000';
+    this.ctx.fillStyle = '#000000'; // design-token-exempt: canvas-art-palette
     this.ctx.fillRect(0, 0, this.canvas.width, this.canvas.height);
 
     this.ctx.save();
@@ -873,36 +873,36 @@ export class GameEngine {
   }
 
   private drawStartScreen(): void {
-    this.ctx.fillStyle = '#000000';
+    this.ctx.fillStyle = '#000000'; // design-token-exempt: canvas-art-palette
     this.ctx.fillRect(0, 0, SCREEN_WIDTH, SCREEN_HEIGHT);
 
     // Title
-    this.ctx.fillStyle = '#00ffcc';
-    this.ctx.font = 'bold 28px monospace';
+    this.ctx.fillStyle = '#00ffcc'; // design-token-exempt: canvas-art-palette
+    this.ctx.font = 'bold 28px monospace'; // design-token-exempt: canvas-art-palette
     this.ctx.textAlign = 'center';
     this.ctx.fillText('BUBBLE BOBBLE', SCREEN_WIDTH / 2, 140);
 
-    this.ctx.fillStyle = '#ffff00';
-    this.ctx.font = '14px monospace';
+    this.ctx.fillStyle = '#ffff00'; // design-token-exempt: canvas-art-palette
+    this.ctx.font = '14px monospace'; // design-token-exempt: canvas-art-palette
     this.ctx.fillText('PRESS ENTER OR SPACE TO START', SCREEN_WIDTH / 2, 220);
 
-    this.ctx.fillStyle = '#aaaaaa';
-    this.ctx.font = '11px monospace';
+    this.ctx.fillStyle = '#aaaaaa'; // design-token-exempt: canvas-art-palette
+    this.ctx.font = '11px monospace'; // design-token-exempt: canvas-art-palette
     this.ctx.fillText('P1 Move: WASD / Arrows  |  Jump: W / ArrowUp  |  Shoot: Space / J', SCREEN_WIDTH / 2, 280);
     this.ctx.fillText('P2 Move: F / H  |  Jump: T  |  Shoot: G', SCREEN_WIDTH / 2, 300);
   }
 
   private drawGameOverScreen(): void {
-    this.ctx.fillStyle = '#000000';
+    this.ctx.fillStyle = '#000000'; // design-token-exempt: canvas-art-palette
     this.ctx.fillRect(0, 0, SCREEN_WIDTH, SCREEN_HEIGHT);
 
-    this.ctx.fillStyle = '#ff3333';
-    this.ctx.font = 'bold 28px monospace';
+    this.ctx.fillStyle = '#ff3333'; // design-token-exempt: canvas-art-palette
+    this.ctx.font = 'bold 28px monospace'; // design-token-exempt: canvas-art-palette
     this.ctx.textAlign = 'center';
     this.ctx.fillText('GAME OVER', SCREEN_WIDTH / 2, 200);
 
-    this.ctx.fillStyle = '#ffffff';
-    this.ctx.font = '14px monospace';
+    this.ctx.fillStyle = '#ffffff'; // design-token-exempt: canvas-art-palette
+    this.ctx.font = '14px monospace'; // design-token-exempt: canvas-art-palette
     this.ctx.fillText(`P1 SCORE ${`${this.players[0].score}`.padStart(6, '0')}`, SCREEN_WIDTH / 2, 240);
     this.ctx.fillText('PRESS SPACE TO RESTART', SCREEN_WIDTH / 2, 270);
   }
@@ -920,7 +920,7 @@ export class GameEngine {
 
   private drawLives(player: Player, color: string, rightAligned: boolean): void {
     this.ctx.fillStyle = color;
-    this.ctx.strokeStyle = '#ffffff';
+    this.ctx.strokeStyle = '#ffffff'; // design-token-exempt: canvas-art-palette
     this.ctx.lineWidth = 1;
     for (let i = 0; i < player.lives; i++) {
       const lx = rightAligned ? SCREEN_WIDTH - 20 - i * 12 : 20 + i * 12;
@@ -964,7 +964,7 @@ export class GameEngine {
     }
 
     // 2. Draw Wind Current Visual Particles
-    this.ctx.strokeStyle = 'rgba(255, 255, 255, 0.08)';
+    this.ctx.strokeStyle = 'rgba(255, 255, 255, 0.08)'; // design-token-exempt: canvas-art-palette
     this.ctx.lineWidth = 1;
     this.windParticles.forEach((p) => {
       this.ctx.beginPath();
@@ -1001,47 +1001,47 @@ export class GameEngine {
 
     // 8. Draw HUD - Classic Bubble Bobble arcade style
     // Left: 1UP (P1) in green, score in white
-    this.ctx.fillStyle = '#00ff00';
-    this.ctx.font = 'bold 12px monospace';
+    this.ctx.fillStyle = '#00ff00'; // design-token-exempt: canvas-art-palette
+    this.ctx.font = 'bold 12px monospace'; // design-token-exempt: canvas-art-palette
     this.ctx.textAlign = 'left';
     this.ctx.fillText('1UP', 16, 14);
-    this.ctx.fillStyle = '#ffffff';
-    this.ctx.font = '12px monospace';
+    this.ctx.fillStyle = '#ffffff'; // design-token-exempt: canvas-art-palette
+    this.ctx.font = '12px monospace'; // design-token-exempt: canvas-art-palette
     this.ctx.fillText(`${this.players[0].score}`.padStart(6, '0'), 16, 26);
 
     // Center: HIGH SCORE in red
-    this.ctx.fillStyle = '#ff3333';
-    this.ctx.font = 'bold 12px monospace';
+    this.ctx.fillStyle = '#ff3333'; // design-token-exempt: canvas-art-palette
+    this.ctx.font = 'bold 12px monospace'; // design-token-exempt: canvas-art-palette
     this.ctx.textAlign = 'center';
     this.ctx.fillText('HIGH SCORE', SCREEN_WIDTH / 2, 14);
-    this.ctx.fillStyle = '#ffffff';
-    this.ctx.font = '12px monospace';
+    this.ctx.fillStyle = '#ffffff'; // design-token-exempt: canvas-art-palette
+    this.ctx.font = '12px monospace'; // design-token-exempt: canvas-art-palette
     const topScore = Math.max(loadHighScore(), ...this.players.map((p) => p.score));
     this.ctx.fillText(`${topScore}`.padStart(6, '0'), SCREEN_WIDTH / 2, 26);
 
     // Right: 2UP (P2) in blue/cyan
-    this.ctx.fillStyle = '#00ccff';
-    this.ctx.font = 'bold 12px monospace';
+    this.ctx.fillStyle = '#00ccff'; // design-token-exempt: canvas-art-palette
+    this.ctx.font = 'bold 12px monospace'; // design-token-exempt: canvas-art-palette
     this.ctx.textAlign = 'right';
     this.ctx.fillText('2UP', SCREEN_WIDTH - 16, 14);
-    this.ctx.fillStyle = '#ffffff';
-    this.ctx.font = '12px monospace';
+    this.ctx.fillStyle = '#ffffff'; // design-token-exempt: canvas-art-palette
+    this.ctx.font = '12px monospace'; // design-token-exempt: canvas-art-palette
     this.ctx.fillText(`${this.players[1].score}`.padStart(6, '0'), SCREEN_WIDTH - 16, 26);
 
     // 8.5 Draw In-Game Round number 1-100 (top-left, green number)
-    this.ctx.fillStyle = '#00ff00';
-    this.ctx.font = 'bold 16px monospace';
+    this.ctx.fillStyle = '#00ff00'; // design-token-exempt: canvas-art-palette
+    this.ctx.font = 'bold 16px monospace'; // design-token-exempt: canvas-art-palette
     this.ctx.textAlign = 'left';
     this.ctx.fillText(`${this.currentRound}`, 24, 48);
 
     // 8.6 Draw Player Lives as bubble circles: P1 bottom-left (green),
     // P2 bottom-right (cyan)
-    this.drawLives(this.players[0], '#33ff55', false);
-    this.drawLives(this.players[1], '#00ccff', true);
+    this.drawLives(this.players[0], '#33ff55', false); // design-token-exempt: canvas-art-palette
+    this.drawLives(this.players[1], '#00ccff', true); // design-token-exempt: canvas-art-palette
 
     if (this.state === 'STAGE_CLEAR') {
-      this.ctx.fillStyle = '#00ffcc';
-      this.ctx.font = 'bold 20px monospace';
+      this.ctx.fillStyle = '#00ffcc'; // design-token-exempt: canvas-art-palette
+      this.ctx.font = 'bold 20px monospace'; // design-token-exempt: canvas-art-palette
       this.ctx.textAlign = 'center';
       this.ctx.fillText('STAGE CLEAR!', SCREEN_WIDTH / 2, SCREEN_HEIGHT / 2);
     }
@@ -1049,8 +1049,8 @@ export class GameEngine {
     // Hurry Up warning flash
     if (this.hurryUpTriggered && this.state === 'PLAYING') {
       if (Math.floor(Date.now() / 250) % 2 === 0) {
-        this.ctx.fillStyle = '#ff3333';
-        this.ctx.font = 'bold 18px monospace';
+        this.ctx.fillStyle = '#ff3333'; // design-token-exempt: canvas-art-palette
+        this.ctx.font = 'bold 18px monospace'; // design-token-exempt: canvas-art-palette
         this.ctx.textAlign = 'center';
         this.ctx.fillText('HURRY UP!', SCREEN_WIDTH / 2, 60);
       }

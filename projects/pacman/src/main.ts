@@ -79,10 +79,10 @@ import { GameOverScreen } from './ui/GameOverScreen';
 // === Ghost Color Map ===
 
 const GHOST_COLORS: Record<GhostName, string> = {
-  [GhostName.BLINKY]: '#FF0000',
-  [GhostName.PINKY]: '#FFB8FF',
-  [GhostName.INKY]: '#00FFFF',
-  [GhostName.CLYDE]: '#FFB852',
+  [GhostName.BLINKY]: '#FF0000', // design-token-exempt: canvas-art-palette
+  [GhostName.PINKY]: '#FFB8FF', // design-token-exempt: canvas-art-palette
+  [GhostName.INKY]: '#00FFFF', // design-token-exempt: canvas-art-palette
+  [GhostName.CLYDE]: '#FFB852', // design-token-exempt: canvas-art-palette
 };
 
 // === Game Class ===
@@ -738,8 +738,8 @@ class PacmanGame {
     // 7. READY! banner at stage start (arcade: yellow text under the ghost house).
     if (this.readyTimer > 0 && state !== GameState.DYING) {
       ctx.save();
-      ctx.fillStyle = '#ffff00';
-      ctx.font = 'bold 14px monospace';
+      ctx.fillStyle = '#ffff00'; // design-token-exempt: canvas-art-palette
+      ctx.font = 'bold 14px monospace'; // design-token-exempt: canvas-art-palette
       ctx.textAlign = 'center';
       ctx.fillText(
         'READY!',
@@ -772,13 +772,13 @@ class PacmanGame {
     const y = this.fruit.position.y;
     const radius = 6;
 
-    ctx.fillStyle = '#FF0000';
+    ctx.fillStyle = '#FF0000'; // design-token-exempt: canvas-art-palette
     ctx.beginPath();
     ctx.arc(x, y, radius, 0, Math.PI * 2);
     ctx.fill();
 
     // Small stem
-    ctx.strokeStyle = '#00FF00';
+    ctx.strokeStyle = '#00FF00'; // design-token-exempt: canvas-art-palette
     ctx.lineWidth = 1;
     ctx.beginPath();
     ctx.moveTo(x, y - radius);

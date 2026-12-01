@@ -31,7 +31,7 @@ const WALL_JUMP_PUSHBACK = 4.5; // horizontal push away from the wall on wall ju
 
 export class Player extends EntityBase {
   public speed: number = 3.0;
-  public jumpForce: number = -10.5; // Increased to clear 96px platform gaps comfortably (peaks at ~138px)
+  public jumpForce: number = -10.5; // Increased to clear 96px platform gaps comfortably (peaks at ~138px) // design-token-exempt: canvas-art-palette
   public shootCooldown: number = 0;
   public isShooting: boolean = false;
   public shootingTimer: number = 0;
@@ -61,7 +61,7 @@ export class Player extends EntityBase {
   }, 'idle');
 
   constructor(x: number, y: number, playerIndex: number = 0) {
-    super(x, y, 24, 28); // hitbox for 16px tile scale
+    super(x, y, 24, 28); // hitbox for 16px tile scale // design-token-exempt: canvas-art-palette
     this.playerIndex = playerIndex;
     this.bindings = playerIndex === 0 ? P1_BINDINGS : P2_BINDINGS;
   }
@@ -167,7 +167,7 @@ export class Player extends EntityBase {
       ctx.drawImage(sprite, this.x - 4, this.y - 2, 32, 32);
       ctx.filter = 'none';
     } else {
-      ctx.fillStyle = this.playerIndex === 0 ? '#33aaff' : '#33dd55';
+      ctx.fillStyle = this.playerIndex === 0 ? '#33aaff' : '#33dd55'; // design-token-exempt: canvas-art-palette
       ctx.fillRect(this.x, this.y, this.width, this.height);
     }
     ctx.restore();

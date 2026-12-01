@@ -26,5 +26,16 @@
     "profiles_dir": "docs/countries",
     "supported": [],
     "default": null
+  },
+  "designLint": {
+    "enabled": true,
+    "scanRoots": [
+      "src",
+      "projects/portal/src",
+      "projects/donkey-kong/src",
+      "projects/bubble-bobble/src",
+      "projects/pacman/src"
+    ],
+    "allowlist": []
   }
 }

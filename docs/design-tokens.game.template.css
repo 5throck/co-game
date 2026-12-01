@@ -1,0 +1,126 @@
+/*
+ * co-game Shared Game-UI Token Baseline Template (3-Layer Architecture)
+ * Spec: docs/designs/2026-12-01-game-ui-token-baseline-design.md
+ * Scope: DOM chrome, portal UI, HUD bars, overlays, focus & motion controls.
+ * Canvas game-art palettes (sprites, tiles, maze walls) stay in per-game tokens.ts.
+ * Values are co-game's own measured arcade defaults (zero values copied from co-design).
+ */
+
+/* ── Layer 1: Primitive Tokens (theme-neutral raw values) ─────────────────── */
+:root {
+  /* Neutrals */
+  --game-color-bg: #0a0a12;
+  --game-color-surface: #14141f;
+  --game-color-raised: #1d1d2e;
+  --game-color-text: #e8e8f0;
+  --game-color-text-dim: #8a8a9e;
+  --game-color-black: #000000;
+  --game-color-white: #ffffff;
+
+  /* Game accent ramp */
+  --game-color-accent: #ff3ec8;
+  --game-color-accent-dim: #b32a8d;
+  --game-color-cabinet-pacman: #ffe600;
+  --game-color-cabinet-bubble-bobble: #3ec6ff;
+  --game-color-cabinet-donkey-kong: #ff3333;
+
+  /* Status hues */
+  --game-color-success: #22c55e;
+  --game-color-warning: #ffcc00;
+  --game-color-danger: #f80000;
+
+  /* Spacing & geometry */
+  --game-space-1: 4px;
+  --game-space-2: 8px;
+  --game-space-3: 16px;
+  --game-space-4: 24px;
+  --game-space-5: 40px;
+  --game-radius-sm: 4px;
+  --game-radius-md: 6px;
+  --game-border-width-1: 1px;
+  --game-border-width-2: 2px;
+  --game-border-width-4: 4px;
+
+  /* Typography (full fallback + terminating generic family) */
+  --game-font-arcade: 'Courier New', 'Consolas', monospace;
+  --game-text-sm: 0.75rem;
+  --game-text-md: 0.9rem;
+  --game-text-lg: 1.25rem;
+
+  /* Motion durations */
+  --game-duration-fast: 120ms;
+  --game-duration-base: 240ms;
+  --game-duration-slow: 400ms;
+}
+
+/* ── Layer 2: Semantic Tokens ─────────────────────────────────────────────── */
+:root {
+  --hud-bg: var(--game-color-bg);
+  --hud-surface: var(--game-color-surface);
+  --hud-surface-raised: var(--game-color-raised);
+  --hud-fg: var(--game-color-text);
+  --hud-fg-muted: var(--game-color-text-dim);
+  --hud-border: var(--game-color-text-dim);
+  --hud-accent: var(--game-color-accent);
+  --hud-accent-dim: var(--game-color-accent-dim);
+  --hud-accent-hover: color-mix(in srgb, var(--hud-accent) 85%, var(--game-color-white));
+  --hud-accent-active: color-mix(in srgb, var(--hud-accent) 85%, var(--game-color-black));
+  --hud-canvas-bg: var(--game-color-black);
+
+  /* Status bg/fg/border triplets */
+  --hud-success-bg: color-mix(in srgb, var(--game-color-success) 18%, var(--game-color-bg));
+  --hud-success-fg: var(--game-color-success);
+  --hud-success-border: var(--game-color-success);
+
+  --hud-warning-bg: color-mix(in srgb, var(--game-color-warning) 18%, var(--game-color-bg));
+  --hud-warning-fg: var(--game-color-warning);
+  --hud-warning-border: var(--game-color-warning);
+
+  --hud-danger-bg: color-mix(in srgb, var(--game-color-danger) 18%, var(--game-color-bg));
+  --hud-danger-fg: var(--game-color-danger);
+  --hud-danger-border: var(--game-color-danger);
+
+  /* Focus & motion */
+  --focus-ring-color: var(--game-color-cabinet-pacman);
+  --focus-ring-width: var(--game-border-width-2);
+  --focus-ring-offset: var(--game-space-1);
+  --motion-duration-fast: var(--game-duration-fast);
+  --motion-duration-base: var(--game-duration-base);
+  --motion-duration-slow: var(--game-duration-slow);
+}
+
+/* High-contrast theme overrides semantic color and shadow tokens only (DESIGN-R2) */
+[data-theme="high-contrast"] {
+  --hud-bg: #000000;
+  --hud-surface: #000000;
+  --hud-surface-raised: #0a0a0a;
+  --hud-fg: #ffffff;
+  --hud-fg-muted: #e5e5e5;
+  --hud-border: #ffffff;
+  --hud-accent: #ffff00;
+  --hud-accent-hover: #ffffff;
+  --hud-accent-active: #ffcc00;
+  --focus-ring-color: #00ffff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-duration-fast: 0ms;
+    --motion-duration-base: 0ms;
+    --motion-duration-slow: 0ms;
+  }
+}
+
+/* ── Layer 3: Component Tokens (semantic-only references) ─────────────────── */
+:root {
+  --card-bg: var(--hud-surface);
+  --card-radius: var(--game-radius-md);
+  --btn-fg: var(--hud-canvas-bg);
+  --btn-bg: var(--hud-accent);
+  --btn-bg-hover: var(--hud-accent-hover);
+  --viewer-bar-bg: var(--hud-surface-raised);
+  --cabinet-pacman: var(--game-color-cabinet-pacman);
+  --cabinet-bubble-bobble: var(--game-color-cabinet-bubble-bobble);
+  --cabinet-donkey-kong: var(--game-color-cabinet-donkey-kong);
+  --overlay-scrim: color-mix(in srgb, var(--hud-canvas-bg) 82%, transparent);
+}

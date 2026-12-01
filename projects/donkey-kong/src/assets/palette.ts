@@ -4,27 +4,27 @@
  * ladders, and the classic skin/suit colors for Jumpman, DK, and Pauline.
  */
 export const PALETTE = {
-  black: '#000000',
-  girderRed: '#f80000',
-  girderPink: '#fc7460',
-  ladderYellow: '#fcc838',
-  bgBlue: '#0000a8',
-  bgLightBlue: '#3b3bff',
-  jumpmanRed: '#f83800',
-  jumpmanBlue: '#0058f8',
-  jumpmanSkin: '#fcc4a0',
-  dkBrown: '#c85a28',
-  dkLight: '#e8a058',
-  barrelOrange: '#e45c10',
-  barrelLight: '#fc9838',
-  paulinePink: '#f878b8',
-  paulineRed: '#f83800',
-  hammerWhite: '#fcfcfc',
-  fireBlue: '#3bfcfc',
-  fireWhite: '#fcfcfc',
-  oilGray: '#8c8c8c',
-  uiWhite: '#fcfcfc',
-  uiYellow: '#fcc838',
+  black: '#000000', // design-token-exempt: canvas-art-palette
+  girderRed: '#f80000', // design-token-exempt: canvas-art-palette
+  girderPink: '#fc7460', // design-token-exempt: canvas-art-palette
+  ladderYellow: '#fcc838', // design-token-exempt: canvas-art-palette
+  bgBlue: '#0000a8', // design-token-exempt: canvas-art-palette
+  bgLightBlue: '#3b3bff', // design-token-exempt: canvas-art-palette
+  jumpmanRed: '#f83800', // design-token-exempt: canvas-art-palette
+  jumpmanBlue: '#0058f8', // design-token-exempt: canvas-art-palette
+  jumpmanSkin: '#fcc4a0', // design-token-exempt: canvas-art-palette
+  dkBrown: '#c85a28', // design-token-exempt: canvas-art-palette
+  dkLight: '#e8a058', // design-token-exempt: canvas-art-palette
+  barrelOrange: '#e45c10', // design-token-exempt: canvas-art-palette
+  barrelLight: '#fc9838', // design-token-exempt: canvas-art-palette
+  paulinePink: '#f878b8', // design-token-exempt: canvas-art-palette
+  paulineRed: '#f83800', // design-token-exempt: canvas-art-palette
+  hammerWhite: '#fcfcfc', // design-token-exempt: canvas-art-palette
+  fireBlue: '#3bfcfc', // design-token-exempt: canvas-art-palette
+  fireWhite: '#fcfcfc', // design-token-exempt: canvas-art-palette
+  oilGray: '#8c8c8c', // design-token-exempt: canvas-art-palette
+  uiWhite: '#fcfcfc', // design-token-exempt: canvas-art-palette
+  uiYellow: '#fcc838', // design-token-exempt: canvas-art-palette
 } as const;
 
 export type PaletteKey = keyof typeof PALETTE;

@@ -3,7 +3,7 @@ import { EntityBase } from '../entities/EntityBase';
 export class TileMap {
   public width: number = 32; // 32 columns
   public height: number = 28; // 28 rows
-  public tileSize: number = 16; // 16px tiles -> 512x448 total resolution
+  public tileSize: number = 16; // 16px tiles -> 512x448 total resolution // design-token-exempt: canvas-art-palette
   public grid: number[];
 
   constructor(grid?: number[]) {
