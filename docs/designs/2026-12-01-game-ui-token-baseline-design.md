@@ -2,7 +2,7 @@
 
 - **Spec ID**: 2026-12-01-game-ui-token-baseline-design
 - **Date**: 2026-12-01
-- **Status**: approved (PM triage + Design Gate ruling 2026-12-01; supersedes draft `2026-11-29-game-ui-token-baseline-design`; implementation dispatched via follow-on tickets)
+- **Status**: implemented (T-20261201-016, T-20261201-017, T-20261201-018; supersedes draft `2026-11-29-game-ui-token-baseline-design`)
 - **Source**: manual (fleet dispatch `T-20261129-004`; context `Projects/co-design/memory/2026-11-28.md`)
 - **Supersedes**: `2026-11-29-game-ui-token-baseline-design` (PR #86 draft — corrected on `scanRoots` coverage, glob behavior, test wiring, and Pac-Man a11y implementation gaps)
 - **Related**: ADR-0065/0066/0068/0070/0074/0106, U-20261028-014, U-20261129-001, `docs/design-foundation.md`, `docs/design-tokens.template.css`, `projects/pacman/docs/ui-spec.md` §6, `src/ecs/arcade-puzzle-template.ts`, co-design precedents (`2026-09-27-component-token-layer-design`, `2026-11-29-state-tokens-and-contract-reconciliation-design`)
