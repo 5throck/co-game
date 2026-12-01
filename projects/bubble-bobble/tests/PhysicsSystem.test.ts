@@ -1,6 +1,6 @@
 import { describe, test, expect } from 'vitest';
-import { PhysicsSystem, GRAVITY, TERMINAL_VELOCITY, SCREEN_WIDTH, SCREEN_HEIGHT } from '../systems/PhysicsSystem';
-import { EntityBase } from '../entities/EntityBase';
+import { PhysicsSystem, GRAVITY, TERMINAL_VELOCITY, SCREEN_WIDTH, SCREEN_HEIGHT } from '../src/systems/PhysicsSystem';
+import { EntityBase } from '../src/entities/EntityBase';
 
 class MockEntity extends EntityBase {
   update(_dt: number): void {}

@@ -1,11 +1,11 @@
 import { describe, test, expect } from 'vitest';
-import { GameEngine } from '../engine/GameEngine';
-import { Player } from '../entities/Player';
-import { Enemy } from '../entities/Enemy';
-import { Bubble } from '../entities/Bubble';
-import { EnemyRock } from '../entities/SpecialProjectiles';
-import { SkelMonsta } from '../entities/SkelMonsta';
-import { STAGE_META } from '../maps/StageMeta';
+import { GameEngine } from '../src/engine/GameEngine';
+import { Player } from '../src/entities/Player';
+import { Enemy } from '../src/entities/Enemy';
+import { Bubble } from '../src/entities/Bubble';
+import { EnemyRock } from '../src/entities/SpecialProjectiles';
+import { SkelMonsta } from '../src/entities/SkelMonsta';
+import { STAGE_META } from '../src/maps/StageMeta';
 
 function mockCanvas(): HTMLCanvasElement {
   return {

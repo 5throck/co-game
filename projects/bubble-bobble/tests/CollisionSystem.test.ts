@@ -1,6 +1,6 @@
 import { describe, test, expect } from 'vitest';
-import { CollisionSystem, TileMap } from '../systems/CollisionSystem';
-import { EntityBase } from '../entities/EntityBase';
+import { CollisionSystem, TileMap } from '../src/systems/CollisionSystem';
+import { EntityBase } from '../src/entities/EntityBase';
 
 class MockEntity extends EntityBase {
   update(_dt: number): void {}

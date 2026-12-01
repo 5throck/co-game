@@ -1,8 +1,8 @@
 import { describe, test, expect } from 'vitest';
-import { GameEngine } from '../engine/GameEngine';
-import { Bubble } from '../entities/Bubble';
-import { WaterWave } from '../entities/SpecialProjectiles';
-import { Item } from '../entities/Item';
+import { GameEngine } from '../src/engine/GameEngine';
+import { Bubble } from '../src/entities/Bubble';
+import { WaterWave } from '../src/entities/SpecialProjectiles';
+import { Item } from '../src/entities/Item';
 
 describe('Sprint A Enhancements', () => {
   test('Chain Pop BFS queue schedules cascade delay', () => {
