@@ -281,13 +281,13 @@ GAME_OVER ──[Enter, 3s cooldown]──→ MENU  (full reset)
 
 ## 7. Acceptance Criteria
 
-- [ ] All screens have exact pixel coordinates
-- [ ] HUD layout matches classic arcade
-- [ ] Color palette consistent across all specs
-- [ ] All screen transitions specified with durations
-- [ ] Font fallback chain defined
-- [ ] Blink animation 500ms on/off
-- [ ] Death animation algorithm with timing
-- [ ] Level complete flash 250ms cycle, 1s total
-- [ ] Score formatting: 6-digit zero-padded
-- [ ] Rendering pipeline draw order correct
+- [x] All screens have exact pixel coordinates
+- [x] HUD layout matches classic arcade
+- [x] Color palette consistent across all specs
+- [x] All screen transitions specified with durations
+- [x] Font fallback chain defined
+- [x] Blink animation 500ms on/off
+- [x] Death animation algorithm with timing
+- [x] Level complete flash 250ms cycle, 1s total
+- [x] Score formatting: 6-digit zero-padded
+- [x] Rendering pipeline draw order correct

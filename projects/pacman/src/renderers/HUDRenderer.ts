@@ -5,12 +5,13 @@
  * and lives indicators. See ui-spec.md Section 2 for exact layout.
  */
 import { CANVAS_WIDTH, CANVAS_HEIGHT, HUD_HEIGHT } from '../config/constants';
+import { PACMAN_HUD_TOKENS } from '../tokens';
 
 const FONT_FAMILY = "'Press Start 2P', 'Courier New', monospace";
 
 export class HUDRenderer {
   /**
-   * Draw the full HUD: top bar (scores, stage) + bottom lives bar.
+   * Draw the full HUD: top bar (scores, stage) + bottom lives bar + optional POWER indicator (§6.2).
    * Score formatting: 6-digit zero-padded.
    */
   draw(
@@ -19,9 +20,21 @@ export class HUDRenderer {
     highScore: number,
     stage: number,
     lives: number,
+    powerActive = false,
   ): void {
     this.drawTopBar(ctx, score, highScore, stage);
     this.drawLives(ctx, lives);
+    if (powerActive) {
+      this.drawPowerIndicator(ctx);
+    }
+  }
+
+  /** Draw the §6.2 multi-modal "POWER" text badge in the bottom-right HUD bar. */
+  private drawPowerIndicator(ctx: CanvasRenderingContext2D): void {
+    ctx.font = '8px ' + FONT_FAMILY; // design-token-exempt: canvas-art-palette
+    ctx.fillStyle = PACMAN_HUD_TOKENS.powerActive;
+    ctx.textAlign = 'right';
+    ctx.fillText('POWER', CANVAS_WIDTH - 4, CANVAS_HEIGHT - 4);
   }
 
   /** Draw the top HUD bar with score, high score, and stage. */

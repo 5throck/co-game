@@ -9,8 +9,9 @@
   </head>
   <body>
     <div id="game-container">
-      <canvas id="game-canvas" width="512" height="448"></canvas>
+      <canvas id="game-canvas" width="512" height="448" tabindex="0" role="application" aria-label="Bubble Bobble Arcade Canvas"></canvas>
     </div>
+    <div id="a11y-announcer" role="status" aria-live="polite" aria-atomic="true" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></div>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
