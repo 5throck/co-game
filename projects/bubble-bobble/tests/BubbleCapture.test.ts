@@ -1,7 +1,7 @@
 import { describe, test, expect } from 'vitest';
-import { Bubble } from '../entities/Bubble';
-import { Enemy } from '../entities/Enemy';
-import { CollisionSystem } from '../systems/CollisionSystem';
+import { Bubble } from '../src/entities/Bubble';
+import { Enemy } from '../src/entities/Enemy';
+import { CollisionSystem } from '../src/systems/CollisionSystem';
 
 describe('Bubble capture and escape loops', () => {
   test('Bubble shooting state captures active enemy on collision', () => {

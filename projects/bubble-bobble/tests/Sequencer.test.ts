@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest';
-import { Sequencer } from '../audio/Sequencer';
+import { Sequencer } from '../src/audio/Sequencer';
 
 describe('Sequencer', () => {
   beforeEach(() => {

@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
-import { parseStage } from '../maps/StageParser';
-import { STAGE_1 } from '../maps/StageData';
+import { parseStage } from '../src/maps/StageParser';
+import { STAGE_1 } from '../src/maps/StageData';
 
 function makeRows(rowCount: number, rowLength: number): string[] {
   return new Array(rowCount).fill('.'.repeat(rowLength));

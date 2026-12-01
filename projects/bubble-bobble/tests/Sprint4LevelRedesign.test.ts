@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { parseStage } from '../maps/StageParser';
+import { parseStage } from '../src/maps/StageParser';
 import {
   STAGE_1,
   STAGE_2,
@@ -21,9 +21,9 @@ import {
   STAGE_18,
   STAGE_19,
   STAGE_20,
-} from '../maps/StageData';
-import { STAGE_META } from '../maps/StageMeta';
-import { STAGE_FACTORIES } from '../maps/Stages';
+} from '../src/maps/StageData';
+import { STAGE_META } from '../src/maps/StageMeta';
+import { STAGE_FACTORIES } from '../src/maps/Stages';
 
 const ALL_STAGES: Array<[string, string[]]> = [
   ['STAGE_1', STAGE_1],
