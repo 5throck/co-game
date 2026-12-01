@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "include": [],
+  "suites": [
+    {
+      "name": "root-unit",
+      "type": "bun-test",
+      "dirs": ["tests"]
+    },
+    {
+      "name": "pacman",
+      "type": "bun-test",
+      "dirs": ["projects/pacman/tests", "projects/pacman/tests/e2e"]
+    },
+    {
+      "name": "donkey-kong",
+      "type": "bun-test",
+      "dirs": ["projects/donkey-kong/tests"]
+    },
+    {
+      "name": "bubble-bobble",
+      "type": "bun-test",
+      "dirs": ["projects/bubble-bobble/tests"]
+    },
+    {
+      "name": "portal",
+      "type": "bun-test",
+      "dirs": ["projects/portal/tests"]
+    }
+  ],
+  "quarantine": []
+}
