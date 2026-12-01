@@ -23,7 +23,7 @@ export const GAMES: GameEntry[] = [
     description: 'Eat all the dots while dodging four ghosts. Power pellets turn the tables.',
     path: 'games/pacman/index.html',
     scoreKey: 'pacman-highscore',
-    accentColor: '#ffe600',
+    accentColor: 'var(--cabinet-pacman)',
     year: 1980,
   },
   {
@@ -32,7 +32,7 @@ export const GAMES: GameEntry[] = [
     description: 'Bub the dragon traps enemies in bubbles and pops them into fruit.',
     path: 'games/bubble-bobble/index.html',
     scoreKey: 'bubble-bobble-highscore',
-    accentColor: '#3ec6ff',
+    accentColor: 'var(--cabinet-bubble-bobble)',
     year: 1986,
   },
   {
@@ -41,7 +41,7 @@ export const GAMES: GameEntry[] = [
     description: 'Climb the girders, dodge the barrels, and rescue Pauline from the ape.',
     path: 'games/donkey-kong/index.html',
     scoreKey: 'donkey-kong-highscore',
-    accentColor: '#f33',
+    accentColor: 'var(--cabinet-donkey-kong)',
     year: 1981,
   },
 ];

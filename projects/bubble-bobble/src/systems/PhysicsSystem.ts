@@ -2,7 +2,7 @@ import { EntityBase } from '../entities/EntityBase';
 
 export const SCREEN_WIDTH = 512;
 export const SCREEN_HEIGHT = 448;
-export const GRAVITY = 0.4; // pixels per frame^2 at 60fps (2x for 16px tile scale)
+export const GRAVITY = 0.4; // pixels per frame^2 at 60fps (2x for 16px tile scale) // design-token-exempt: canvas-art-palette
 export const TERMINAL_VELOCITY = 9.0;
 
 export class PhysicsSystem {

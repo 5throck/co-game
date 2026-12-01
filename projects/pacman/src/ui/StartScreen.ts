@@ -27,8 +27,8 @@ export class StartScreen {
     elapsed: number,
   ): void {
     // PAC-MAN title at top center
-    ctx.fillStyle = '#FFFF00';
-    ctx.font = '16px ' + FONT_FAMILY;
+    ctx.fillStyle = '#FFFF00'; // design-token-exempt: canvas-art-palette
+    ctx.font = '16px ' + FONT_FAMILY; // design-token-exempt: canvas-art-palette
     ctx.textAlign = 'center';
     ctx.fillText('PAC-MAN', CANVAS_WIDTH / 2, 96);
 
@@ -36,8 +36,8 @@ export class StartScreen {
     mazeRenderer.drawWallsOnly(ctx, tiles, HUD_HEIGHT);
 
     // Bottom score display
-    ctx.font = '8px ' + FONT_FAMILY;
-    ctx.fillStyle = '#FFFFFF';
+    ctx.font = '8px ' + FONT_FAMILY; // design-token-exempt: canvas-art-palette
+    ctx.fillStyle = '#FFFFFF'; // design-token-exempt: canvas-art-palette
     ctx.textAlign = 'left';
     ctx.fillText('1UP', 8, CANVAS_HEIGHT - 12);
     ctx.textAlign = 'center';
@@ -50,8 +50,8 @@ export class StartScreen {
     // PRESS ENTER TO START blinking text
     // 500ms on / 500ms off
     if (Math.floor(elapsed / 500) % 2 === 0) {
-      ctx.font = '10px ' + FONT_FAMILY;
-      ctx.fillStyle = '#FFFFFF';
+      ctx.font = '10px ' + FONT_FAMILY; // design-token-exempt: canvas-art-palette
+      ctx.fillStyle = '#FFFFFF'; // design-token-exempt: canvas-art-palette
       ctx.textAlign = 'center';
       ctx.fillText('PRESS ENTER TO START', CANVAS_WIDTH / 2, CANVAS_HEIGHT - 36);
     }

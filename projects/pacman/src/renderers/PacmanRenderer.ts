@@ -22,7 +22,7 @@ export class PacmanRenderer {
     // 2-frame mouth animation: 200ms cycle (100ms per frame)
     const frame = Math.floor(elapsed / 100) % 2;
 
-    ctx.fillStyle = '#FFFF00';
+    ctx.fillStyle = '#FFFF00'; // design-token-exempt: canvas-art-palette
     ctx.beginPath();
 
     if (frame === 0) {
@@ -84,7 +84,7 @@ export class PacmanRenderer {
     const startAngle = mouthHalfAngle;
     const endAngle = Math.PI * 2 - mouthHalfAngle;
 
-    ctx.fillStyle = '#FFFF00';
+    ctx.fillStyle = '#FFFF00'; // design-token-exempt: canvas-art-palette
     ctx.beginPath();
     ctx.arc(x, y, radius, startAngle, endAngle, false);
     ctx.lineTo(x, y);

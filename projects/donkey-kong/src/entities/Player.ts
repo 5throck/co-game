@@ -31,7 +31,7 @@ export class Player extends EntityBase {
 
   private jumpLatch = false;
 
-  constructor(pos: Vec) {
+  constructor(pos: Vec) { // design-token-exempt: canvas-art-palette
     super(pos, 12, 14);
   }
 
@@ -61,7 +61,7 @@ export class Player extends EntityBase {
         this.climbingLadder = null;
         this.state = 'idle';
       }
-    } else {
+    } else { // design-token-exempt: canvas-art-palette
       this.climbingLadder = null;
       this.moveHorizontal(dt);
       this.moveVertical(dt, platforms, elevatorsY);

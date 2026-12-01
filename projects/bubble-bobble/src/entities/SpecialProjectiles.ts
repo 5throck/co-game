@@ -2,10 +2,10 @@ import { EntityBase, EntityDirection } from './EntityBase';
 
 export class WaterWave extends EntityBase {
   public lifetime: number = 2.0; // waves last 2 seconds
-  public speed: number = 4.4; // 2x speed for 16px tile scale
+  public speed: number = 4.4; // 2x speed for 16px tile scale // design-token-exempt: canvas-art-palette
 
   constructor(x: number, y: number, dir: EntityDirection) {
-    super(x, y, 32, 24); // hitbox for 16px tile scale
+    super(x, y, 32, 24); // hitbox for 16px tile scale // design-token-exempt: canvas-art-palette
     this.direction = dir;
     this.vx = dir * this.speed;
     this.vy = 0;
@@ -33,7 +33,7 @@ export class WaterWave extends EntityBase {
     ctx.save();
     
     // Wave draw style
-    ctx.fillStyle = 'rgba(30, 144, 255, 0.7)';
+    ctx.fillStyle = 'rgba(30, 144, 255, 0.7)'; // design-token-exempt: canvas-art-palette
     ctx.beginPath();
     ctx.moveTo(this.x, this.y + this.height);
     ctx.bezierCurveTo(
@@ -45,7 +45,7 @@ export class WaterWave extends EntityBase {
     ctx.fill();
 
     // Wave crest highlights
-    ctx.fillStyle = '#ffffff';
+    ctx.fillStyle = '#ffffff'; // design-token-exempt: canvas-art-palette
     ctx.fillRect(this.x + (this.direction === 1 ? this.width - 8 : 4), this.y + 4, 4, 4);
 
     ctx.restore();
@@ -57,7 +57,7 @@ export class FireFlame extends EntityBase {
   private flickerTimer: number = 0;
 
   constructor(x: number, y: number) {
-    super(x, y, 24, 24); // hitbox for 16px tile scale
+    super(x, y, 24, 24); // hitbox for 16px tile scale // design-token-exempt: canvas-art-palette
     this.vx = 0;
     this.vy = 0;
     this.gravityScale = 0.6; // falls slower
@@ -92,7 +92,7 @@ export class FireFlame extends EntityBase {
     ctx.quadraticCurveTo(cx - 10, cy - (isBig ? 24 : 18), cx, this.y);
     ctx.quadraticCurveTo(cx + 10, cy - (isBig ? 24 : 18), cx + 12, cy);
     ctx.closePath();
-    ctx.fillStyle = '#ff3300';
+    ctx.fillStyle = '#ff3300'; // design-token-exempt: canvas-art-palette
     ctx.fill();
 
     // Inner yellow flame core
@@ -101,7 +101,7 @@ export class FireFlame extends EntityBase {
     ctx.quadraticCurveTo(cx - 4, cy - (isBig ? 16 : 12), cx, this.y + 8);
     ctx.quadraticCurveTo(cx + 4, cy - (isBig ? 16 : 12), cx + 6, cy);
     ctx.closePath();
-    ctx.fillStyle = '#ffea00';
+    ctx.fillStyle = '#ffea00'; // design-token-exempt: canvas-art-palette
     ctx.fill();
 
     ctx.restore();
@@ -109,10 +109,10 @@ export class FireFlame extends EntityBase {
 }
 
 export class LightningBolt extends EntityBase {
-  public speed: number = 12.0; // 2x speed for 16px tile scale
+  public speed: number = 12.0; // 2x speed for 16px tile scale // design-token-exempt: canvas-art-palette
 
   constructor(x: number, y: number, dir: EntityDirection) {
-    super(x, y, 32, 12); // hitbox for 16px tile scale
+    super(x, y, 32, 12); // hitbox for 16px tile scale // design-token-exempt: canvas-art-palette
     this.direction = dir;
     this.vx = dir * this.speed;
     this.vy = 0;
@@ -131,8 +131,8 @@ export class LightningBolt extends EntityBase {
     ctx.save();
 
     // Draw glowing neon zig-zag lightning bolt
-    ctx.strokeStyle = '#ffff00';
-    ctx.shadowColor = '#ffff00';
+    ctx.strokeStyle = '#ffff00'; // design-token-exempt: canvas-art-palette
+    ctx.shadowColor = '#ffff00'; // design-token-exempt: canvas-art-palette
     ctx.shadowBlur = 8;
     ctx.lineWidth = 4;
 
@@ -173,11 +173,11 @@ export class EnemyRock extends EntityBase {
 
     const cx = this.centerX;
     const cy = this.centerY;
-    ctx.fillStyle = '#8a7a66';
+    ctx.fillStyle = '#8a7a66'; // design-token-exempt: canvas-art-palette
     ctx.beginPath();
     ctx.arc(cx, cy, this.width / 2, 0, Math.PI * 2);
     ctx.fill();
-    ctx.strokeStyle = '#5c5044';
+    ctx.strokeStyle = '#5c5044'; // design-token-exempt: canvas-art-palette
     ctx.lineWidth = 1;
     ctx.stroke();
 

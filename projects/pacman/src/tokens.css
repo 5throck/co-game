@@ -1,0 +1,93 @@
+/*
+ * Pac-Man Game-UI Token SSOT (Wave 2)
+ * Spec: docs/designs/2026-12-01-game-ui-token-baseline-design.md
+ */
+
+/* ── Layer 1: Primitive Tokens ────────────────────────────────────────────── */
+:root {
+  --game-color-bg: #000000;
+  --game-color-surface: #0a0a12;
+  --game-color-raised: #14141f;
+  --game-color-text: #ffffff;
+  --game-color-text-dim: #b8b8d0;
+  --game-color-black: #000000;
+  --game-color-accent: #ffe600;
+  --game-color-success: #22c55e;
+  --game-color-warning: #ffe600;
+  --game-color-danger: #ff0000;
+
+  --game-space-1: 4px;
+  --game-space-2: 8px;
+  --game-space-3: 16px;
+  --game-space-4: 24px;
+  --game-space-5: 40px;
+  --game-radius-sm: 4px;
+  --game-radius-md: 6px;
+  --game-border-width-1: 1px;
+  --game-border-width-2: 2px;
+
+  --game-font-arcade: 'Courier New', 'Consolas', monospace;
+  --game-text-sm: 0.75rem;
+  --game-text-md: 0.9rem;
+  --game-text-lg: 1.25rem;
+
+  --game-duration-fast: 120ms;
+  --game-duration-base: 240ms;
+  --game-duration-slow: 400ms;
+}
+
+/* ── Layer 2: Semantic Tokens ─────────────────────────────────────────────── */
+:root {
+  --hud-bg: var(--game-color-bg);
+  --hud-surface: var(--game-color-surface);
+  --hud-surface-raised: var(--game-color-raised);
+  --hud-fg: var(--game-color-text);
+  --hud-fg-muted: var(--game-color-text-dim);
+  --hud-border: var(--game-color-accent);
+  --hud-accent: var(--game-color-accent);
+  --hud-accent-hover: color-mix(in srgb, var(--hud-accent) 85%, #ffffff);
+  --hud-accent-active: color-mix(in srgb, var(--hud-accent) 85%, #000000);
+  --hud-canvas-bg: var(--game-color-black);
+
+  --hud-success-bg: color-mix(in srgb, var(--game-color-success) 18%, var(--game-color-bg));
+  --hud-success-fg: var(--game-color-success);
+  --hud-success-border: var(--game-color-success);
+  --hud-warning-bg: color-mix(in srgb, var(--game-color-warning) 18%, var(--game-color-bg));
+  --hud-warning-fg: var(--game-color-warning);
+  --hud-warning-border: var(--game-color-warning);
+  --hud-danger-bg: color-mix(in srgb, var(--game-color-danger) 18%, var(--game-color-bg));
+  --hud-danger-fg: var(--game-color-danger);
+  --hud-danger-border: var(--game-color-danger);
+
+  --focus-ring-color: var(--game-color-accent);
+  --focus-ring-width: var(--game-border-width-2);
+  --focus-ring-offset: var(--game-space-1);
+  --motion-duration-fast: var(--game-duration-fast);
+  --motion-duration-base: var(--game-duration-base);
+  --motion-duration-slow: var(--game-duration-slow);
+}
+
+[data-theme="high-contrast"] {
+  --hud-bg: #000000;
+  --hud-surface: #000000;
+  --hud-surface-raised: #0a0a0a;
+  --hud-fg: #ffffff;
+  --hud-fg-muted: #e5e5e5;
+  --hud-border: #ffffff;
+  --hud-accent: #ffff00;
+  --focus-ring-color: #00ffff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-duration-fast: 0ms;
+    --motion-duration-base: 0ms;
+    --motion-duration-slow: 0ms;
+  }
+}
+
+/* ── Layer 3: Component Tokens ────────────────────────────────────────────── */
+:root {
+  --cabinet-bg: var(--hud-bg);
+  --overlay-scrim: color-mix(in srgb, var(--hud-canvas-bg) 82%, transparent);
+}

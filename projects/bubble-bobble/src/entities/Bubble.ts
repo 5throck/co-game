@@ -105,7 +105,7 @@ export class Bubble extends EntityBase {
         spriteKey = 'bubble_trap_warn1';
       }
     } else if (this.state === 'POPPING') {
-      ctx.strokeStyle = '#ffffff';
+      ctx.strokeStyle = '#ffffff'; // design-token-exempt: canvas-art-palette
       ctx.lineWidth = 2;
       ctx.beginPath();
       ctx.moveTo(this.x, this.y + 12);
@@ -123,20 +123,20 @@ export class Bubble extends EntityBase {
     } else {
       ctx.beginPath();
       ctx.arc(this.x + this.width / 2, this.y + this.height / 2, this.width / 2, 0, Math.PI * 2);
-      ctx.fillStyle = 'rgba(100, 200, 255, 0.4)';
+      ctx.fillStyle = 'rgba(100, 200, 255, 0.4)'; // design-token-exempt: canvas-art-palette
       ctx.fill();
     }
 
     // Draw special bubble visual elements inside standard bubble
     if (this.state === 'FLOATING' || this.state === 'SHOOTING') {
       if (this.type === 'WATER') {
-        ctx.fillStyle = '#1e90ff';
+        ctx.fillStyle = '#1e90ff'; // design-token-exempt: canvas-art-palette
         ctx.fillRect(this.x + 10, this.y + 10, 4, 4); // blue dot representing water
       } else if (this.type === 'FIRE') {
-        ctx.fillStyle = '#ff3300';
+        ctx.fillStyle = '#ff3300'; // design-token-exempt: canvas-art-palette
         ctx.fillRect(this.x + 10, this.y + 10, 4, 4); // red dot representing fire
       } else if (this.type === 'LIGHTNING') {
-        ctx.fillStyle = '#ffff00';
+        ctx.fillStyle = '#ffff00'; // design-token-exempt: canvas-art-palette
         ctx.fillRect(this.x + 10, this.y + 10, 4, 4); // yellow dot representing lightning
       }
     }

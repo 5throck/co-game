@@ -32,11 +32,11 @@ export class HUDRenderer {
     stage: number,
   ): void {
     // HUD background
-    ctx.fillStyle = '#000000';
+    ctx.fillStyle = '#000000'; // design-token-exempt: canvas-art-palette
     ctx.fillRect(0, 0, CANVAS_WIDTH, HUD_HEIGHT);
 
-    ctx.font = '8px ' + FONT_FAMILY;
-    ctx.fillStyle = '#FFFFFF';
+    ctx.font = '8px ' + FONT_FAMILY; // design-token-exempt: canvas-art-palette
+    ctx.fillStyle = '#FFFFFF'; // design-token-exempt: canvas-art-palette
 
     // 1UP label
     ctx.textAlign = 'left';
@@ -74,7 +74,7 @@ export class HUDRenderer {
     const displayCount = Math.max(0, Math.min(lives - 1, 5));
     const y = CANVAS_HEIGHT - 8;
 
-    ctx.fillStyle = '#FFFF00';
+    ctx.fillStyle = '#FFFF00'; // design-token-exempt: canvas-art-palette
     for (let i = 0; i < displayCount; i++) {
       const x = 9 + i * 16;
       // Small Pac-Man icon (circle with mouth)
