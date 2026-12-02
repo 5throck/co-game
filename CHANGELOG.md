@@ -3,6 +3,7 @@
 All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
+- **[2026-12-02]**: chore(ci): enable Dependabot version updates via `.github/dependabot.yml` (weekly; one entry per real ecosystem/directory, mirroring the co-export/co-security fleet convention).
 
 - **[2026-12-02]**: chore(commands): render missing .gemini/commands/*.toml via scripts/render-commands.ts (8 command parity gaps; T-20261202-004)
 - **[2026-11-30]**: chore(repo): lockfile settle + env sample completeness (fleet hygiene) — bun.lock/package.json settle (js-yaml ^5.5.0, @types/node ^26.6.11 + transitives); .env.sample documents the six shared Korea public-data keys (country-scoped:KR block, provenance Projects/co-newbiz/.env.sample).
