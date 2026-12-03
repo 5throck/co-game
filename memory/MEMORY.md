@@ -4,6 +4,7 @@
 
 | Date | Summary |
 |------|---------|
+| [2026-12-03](2026-12-03.md) | chore(deps): consolidated dependency updates (supersedes Dependabot PRs) |
 | [2026-12-02](2026-12-02.md) | chore(commands): render missing gemini command toml files |
 | [2026-12-01](2026-12-01.md) | chore(scripts): workspace sync (5 files) |
 | [2026-11-30](2026-11-30.md) | chore(repo): lockfile settle + env sample completeness (fleet hygiene) |
@@ -11,7 +12,7 @@
 | [2026-11-28](2026-11-28.md) | chore: upgrade template to 0.31.0 - nightly sync wave 2026-11-28 (core scripts + common skills mirrors) |
 | [2026-11-27](2026-11-27.md) | chore(skills): workspace sync — delivery wave 3 (8 adjudicated skill rows + script bumps) |
 | [2026-11-26](2026-11-26.md) | chore(scripts): workspace sync (16 files) |
-| [2026-11-25](2026-11-25.md) | chore(upgrade): template 0.30.0 wave delivery (delivery lane completed per T-20261124-013 family) |
+| 2026-11-25 | chore(upgrade): template 0.30.0 wave delivery (delivery lane completed per T-20261124-013 family) |
 | 2026-11-24 | fix(agents): regenerate .claude/agents/pm.md mirror to registry-resolved projection v1.3.0 (T-20261124-002) |
 | 2026-11-19 | chore(upgrade): template 0.30.0 wave delivery (STEP I, dry-run clean) |
 | 2026-11-17 | chore(sync): land 2026-11-10 graft-to-trail migration residue — platform configs and helpers deletion per provenance audit |
