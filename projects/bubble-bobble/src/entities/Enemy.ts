@@ -33,7 +33,7 @@ export class Enemy extends EntityBase {
   private animController: AnimationController;
 
   constructor(x: number, y: number, type: EnemyType = 'ZEN_CHAN') {
-    super(x, y, 24, 28); // hitbox for 16px tile scale // design-token-exempt: canvas-art-palette
+    super(x, y, 24, 28); // hitbox for 16px tile scale
     this.type = type;
     this.direction = Math.random() > 0.5 ? 1 : -1;
     this.vx = this.direction * this.speed;
@@ -142,8 +142,8 @@ export class Enemy extends EntityBase {
       ctx.filter = 'none';
     } else {
       ctx.fillStyle =
-        this.type === 'ZEN_CHAN' ? '#aaaaaa' : // design-token-exempt: canvas-art-palette
-        this.type === 'INVADER' ? '#22ccaa' : '#4444ff'; // design-token-exempt: canvas-art-palette
+        this.type === 'ZEN_CHAN' ? '#aaaaaa' :
+        this.type === 'INVADER' ? '#22ccaa' : '#4444ff';
       ctx.fillRect(this.x, this.y, this.width, this.height);
     }
 

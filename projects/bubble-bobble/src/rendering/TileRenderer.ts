@@ -20,67 +20,67 @@ export interface TileTheme {
 export const TILE_THEMES: TileTheme[] = [
   // Stage 1-4: Classic green bricks (Stage 1 style)
   {
-    wallBase: '#00aa00', // design-token-exempt: canvas-art-palette
-    wallLight: '#33ff33', // design-token-exempt: canvas-art-palette
-    wallDark: '#005500', // design-token-exempt: canvas-art-palette
+    wallBase: '#00aa00',
+    wallLight: '#33ff33',
+    wallDark: '#005500',
     wallAccent: 'transparent',
-    platformBase: '#00bb00', // design-token-exempt: canvas-art-palette
-    platformHighlight: '#55ff55', // design-token-exempt: canvas-art-palette
-    platformShadow: '#005500', // design-token-exempt: canvas-art-palette
-    bgGradientTop: '#000000', // design-token-exempt: canvas-art-palette
-    bgGradientBottom: '#000000', // design-token-exempt: canvas-art-palette
+    platformBase: '#00bb00',
+    platformHighlight: '#55ff55',
+    platformShadow: '#005500',
+    bgGradientTop: '#000000',
+    bgGradientBottom: '#000000',
     isDiamond: false,
   },
   // Stage 5-8: Blue bricks (Stage 2 style)
   {
-    wallBase: '#0055cc', // design-token-exempt: canvas-art-palette
-    wallLight: '#33aaff', // design-token-exempt: canvas-art-palette
-    wallDark: '#001a66', // design-token-exempt: canvas-art-palette
+    wallBase: '#0055cc',
+    wallLight: '#33aaff',
+    wallDark: '#001a66',
     wallAccent: 'transparent',
-    platformBase: '#0066dd', // design-token-exempt: canvas-art-palette
-    platformHighlight: '#55ccff', // design-token-exempt: canvas-art-palette
-    platformShadow: '#001a66', // design-token-exempt: canvas-art-palette
-    bgGradientTop: '#000000', // design-token-exempt: canvas-art-palette
-    bgGradientBottom: '#000000', // design-token-exempt: canvas-art-palette
+    platformBase: '#0066dd',
+    platformHighlight: '#55ccff',
+    platformShadow: '#001a66',
+    bgGradientTop: '#000000',
+    bgGradientBottom: '#000000',
     isDiamond: false,
   },
   // Stage 9-12: Yellow/orange blocks with pink diamonds (Stage 3 style - matches reference image)
   {
-    wallBase: '#e8a000', // design-token-exempt: canvas-art-palette
-    wallLight: '#ffcc33', // design-token-exempt: canvas-art-palette
-    wallDark: '#994400', // design-token-exempt: canvas-art-palette
-    wallAccent: '#ff44aa', // design-token-exempt: canvas-art-palette
-    platformBase: '#ffaa00', // design-token-exempt: canvas-art-palette
-    platformHighlight: '#ffdd55', // design-token-exempt: canvas-art-palette
-    platformShadow: '#994400', // design-token-exempt: canvas-art-palette
-    bgGradientTop: '#000000', // design-token-exempt: canvas-art-palette
-    bgGradientBottom: '#000000', // design-token-exempt: canvas-art-palette
+    wallBase: '#e8a000',
+    wallLight: '#ffcc33',
+    wallDark: '#994400',
+    wallAccent: '#ff44aa',
+    platformBase: '#ffaa00',
+    platformHighlight: '#ffdd55',
+    platformShadow: '#994400',
+    bgGradientTop: '#000000',
+    bgGradientBottom: '#000000',
     isDiamond: true,
   },
   // Stage 13-16: Red/orange bricks
   {
-    wallBase: '#cc2200', // design-token-exempt: canvas-art-palette
-    wallLight: '#ff6644', // design-token-exempt: canvas-art-palette
-    wallDark: '#660000', // design-token-exempt: canvas-art-palette
+    wallBase: '#cc2200',
+    wallLight: '#ff6644',
+    wallDark: '#660000',
     wallAccent: 'transparent',
-    platformBase: '#dd3300', // design-token-exempt: canvas-art-palette
-    platformHighlight: '#ff8866', // design-token-exempt: canvas-art-palette
-    platformShadow: '#660000', // design-token-exempt: canvas-art-palette
-    bgGradientTop: '#000000', // design-token-exempt: canvas-art-palette
-    bgGradientBottom: '#000000', // design-token-exempt: canvas-art-palette
+    platformBase: '#dd3300',
+    platformHighlight: '#ff8866',
+    platformShadow: '#660000',
+    bgGradientTop: '#000000',
+    bgGradientBottom: '#000000',
     isDiamond: false,
   },
   // Stage 17-20: Purple blocks with yellow diamonds
   {
-    wallBase: '#6600aa', // design-token-exempt: canvas-art-palette
-    wallLight: '#cc44ff', // design-token-exempt: canvas-art-palette
-    wallDark: '#330055', // design-token-exempt: canvas-art-palette
-    wallAccent: '#ffee00', // design-token-exempt: canvas-art-palette
-    platformBase: '#8800cc', // design-token-exempt: canvas-art-palette
-    platformHighlight: '#dd66ff', // design-token-exempt: canvas-art-palette
-    platformShadow: '#330055', // design-token-exempt: canvas-art-palette
-    bgGradientTop: '#000000', // design-token-exempt: canvas-art-palette
-    bgGradientBottom: '#000000', // design-token-exempt: canvas-art-palette
+    wallBase: '#6600aa',
+    wallLight: '#cc44ff',
+    wallDark: '#330055',
+    wallAccent: '#ffee00',
+    platformBase: '#8800cc',
+    platformHighlight: '#dd66ff',
+    platformShadow: '#330055',
+    bgGradientTop: '#000000',
+    bgGradientBottom: '#000000',
     isDiamond: true,
   },
 ];
@@ -277,16 +277,16 @@ export class TileRenderer {
     const ctx = canvas.getContext('2d')!;
 
     // Black background
-    ctx.fillStyle = '#000000'; // design-token-exempt: canvas-art-palette
+    ctx.fillStyle = '#000000';
     ctx.fillRect(0, 0, size, size);
 
     // Vertical yellow/green border strip on the outer edges
-    ctx.fillStyle = '#ffee00'; // design-token-exempt: canvas-art-palette
+    ctx.fillStyle = '#ffee00';
     ctx.fillRect(0, 0, 2, size);
     ctx.fillRect(size - 2, 0, 2, size);
 
     // Central green vine line
-    ctx.strokeStyle = '#00cc00'; // design-token-exempt: canvas-art-palette
+    ctx.strokeStyle = '#00cc00';
     ctx.lineWidth = 2;
     ctx.beginPath();
     ctx.moveTo(size / 2, 0);
@@ -294,19 +294,19 @@ export class TileRenderer {
     ctx.stroke();
 
     // Green leaves (diagonal segments)
-    ctx.fillStyle = '#00aa00'; // design-token-exempt: canvas-art-palette
+    ctx.fillStyle = '#00aa00';
     ctx.beginPath();
     ctx.ellipse(size / 2 - 3, size / 3, 3, 1.5, Math.PI / 4, 0, Math.PI * 2);
     ctx.ellipse(size / 2 + 3, (2 * size) / 3, 3, 1.5, -Math.PI / 4, 0, Math.PI * 2);
     ctx.fill();
 
     // Red fruit circle with white reflection (matching screenshot)
-    ctx.fillStyle = '#ff2244'; // design-token-exempt: canvas-art-palette
+    ctx.fillStyle = '#ff2244';
     ctx.beginPath();
     ctx.arc(size / 2, size / 2, 3.5, 0, Math.PI * 2);
     ctx.fill();
 
-    ctx.fillStyle = '#ffffff'; // design-token-exempt: canvas-art-palette
+    ctx.fillStyle = '#ffffff';
     ctx.fillRect(size / 2 - 1, size / 2 - 1, 1, 1); // shine spot
 
     return canvas;

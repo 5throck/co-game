@@ -46,7 +46,7 @@ export class ParticleSystem {
       vy: options.vy ?? 0,
       life,
       maxLife: life,
-      color: options.color ?? '#ffffff', // design-token-exempt: canvas-art-palette
+      color: options.color ?? '#ffffff',
       size: options.size ?? 2,
       gravity: options.gravity ?? false,
       text: options.text,
@@ -70,7 +70,7 @@ export class ParticleSystem {
   }
 
   /** Spawns a small floating text particle (e.g. "+1000") that drifts upward. */
-  public spawnText(x: number, y: number, text: string, color: string = '#ffee00'): void { // design-token-exempt: canvas-art-palette
+  public spawnText(x: number, y: number, text: string, color: string = '#ffee00'): void {
     this.spawn(x, y, {
       vx: 0,
       vy: -0.5,

@@ -33,7 +33,7 @@ export class Renderer {
     // Pauline's blinking plea, as on the arcade marquee girder.
     if (Math.floor(performance.now() / 500) % 2 === 0) {
       ctx.fillStyle = PALETTE.paulinePink;
-      ctx.font = '8px monospace'; // design-token-exempt: canvas-art-palette
+      ctx.font = '8px monospace';
       ctx.fillText('HELP!', game.pauline.x - 8, game.pauline.y - 6);
     }
     for (const b of game.barrels) this.drawBarrel(b);
@@ -150,7 +150,7 @@ export class Renderer {
   private drawHud(game: Game): void {
     const ctx = this.ctx;
     ctx.fillStyle = PALETTE.uiWhite;
-    ctx.font = '8px monospace'; // design-token-exempt: canvas-art-palette
+    ctx.font = '8px monospace';
     ctx.fillText(`1UP ${String(game.score.score).padStart(6, '0')}`, 8, 12);
     ctx.fillStyle = PALETTE.uiYellow;
     ctx.fillText(`HI ${String(game.score.highScore).padStart(6, '0')}`, 84, 12);

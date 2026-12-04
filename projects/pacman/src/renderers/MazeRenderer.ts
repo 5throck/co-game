@@ -50,7 +50,7 @@ export class MazeRenderer {
     elapsed: number,
   ): void {
     const isWhite = Math.floor(elapsed / 250) % 2 === 0;
-    const color = isWhite ? '#FFFFFF' : '#2121DE'; // design-token-exempt: canvas-art-palette
+    const color = isWhite ? '#FFFFFF' : '#2121DE';
     this.drawWallLines(ctx, tiles, offsetY, color);
   }
 
@@ -129,7 +129,7 @@ export class MazeRenderer {
     tiles: TileType[][],
     offsetY: number,
   ): void {
-    ctx.fillStyle = '#FFFFFF'; // design-token-exempt: canvas-art-palette
+    ctx.fillStyle = '#FFFFFF';
     for (let row = 0; row < tiles.length; row++) {
       for (let col = 0; col < tiles[row].length; col++) {
         if (tiles[row][col] !== TileType.DOT) continue;
@@ -144,7 +144,7 @@ export class MazeRenderer {
 
   /**
    * Draw power pellets as pulsing white circles.
-   * Radius oscillates between 5px and 7px with a 500ms cycle. // design-token-exempt: canvas-art-palette
+   * Radius oscillates between 5px and 7px with a 500ms cycle.
    */
   private drawPowerPellets(
     ctx: CanvasRenderingContext2D,
@@ -152,7 +152,7 @@ export class MazeRenderer {
     offsetY: number,
     elapsed: number,
   ): void {
-    ctx.fillStyle = '#FFFFFF'; // design-token-exempt: canvas-art-palette
+    ctx.fillStyle = '#FFFFFF';
     const pulsePhase = (elapsed % 500) / 500;
     const radius = 5 + 2 * Math.sin(pulsePhase * Math.PI * 2);
 
@@ -174,7 +174,7 @@ export class MazeRenderer {
     tiles: TileType[][],
     offsetY: number,
   ): void {
-    ctx.fillStyle = '#FFB8FF'; // design-token-exempt: canvas-art-palette
+    ctx.fillStyle = '#FFB8FF';
     for (let row = 0; row < tiles.length; row++) {
       for (let col = 0; col < tiles[row].length; col++) {
         if (tiles[row][col] !== TileType.GHOST_HOUSE_DOOR) continue;
@@ -216,7 +216,7 @@ export class MazeRenderer {
     const offCtx = offscreen.getContext('2d');
     if (!offCtx) return;
 
-    offCtx.strokeStyle = '#2121DE'; // design-token-exempt: canvas-art-palette
+    offCtx.strokeStyle = '#2121DE';
     offCtx.lineWidth = 2;
 
     for (let row = 0; row < tiles.length; row++) {

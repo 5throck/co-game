@@ -37,7 +37,7 @@ export class SkelMonsta extends EntityBase {
     const cy = this.centerY;
 
     // White ghost/skeleton-face blob body
-    ctx.fillStyle = '#f5f5f5'; // design-token-exempt: canvas-art-palette
+    ctx.fillStyle = '#f5f5f5';
     ctx.beginPath();
     ctx.arc(cx, cy, this.width / 2, Math.PI, 0); // top half circle
     ctx.lineTo(this.x + this.width, this.y + this.height - 4);
@@ -48,7 +48,7 @@ export class SkelMonsta extends EntityBase {
     ctx.fill();
 
     // Skeleton face: dark eye sockets and jagged mouth
-    ctx.fillStyle = '#111111'; // design-token-exempt: canvas-art-palette
+    ctx.fillStyle = '#111111';
     const eyeOffset = this.direction === 1 ? 4 : -4;
     ctx.beginPath();
     ctx.arc(cx - 5 + eyeOffset, cy - 3, 3, 0, Math.PI * 2);

@@ -11,15 +11,15 @@
  *
  * @version 1.16.0
  *
- * v1.16.0 (2026-12-01, T-20261201-011 — spec
- *         docs/designs/2026-12-01-skill-lifecycle-audit-hub-scopes-design.md):
- *         accept hub-consumed scopes in skill frontmatter `scope:` validation
- *         (resolves declared consumed hubs from `variant.json` `hub.consumes`
- *         and `docs/workspace-schema.json` `hub_topology.entries` consumers/
+ * v1.16.0 (2026-12-02, U-20261201-001 — spec
+ *         docs/designs/2026-12-02-skill-lifecycle-audit-hub-scopes-design.md,
+ *         promoted from co-game PR #90 / T-20261201-011): accept hub-consumed
+ *         scopes in skill frontmatter `scope:` validation (resolves declared
+ *         consumed hubs from `variant.json` `hub.consumes` and
+ *         `docs/workspace-schema.json` `hub_topology.entries` consumers/
  *         verticals for the current variant), and format the allowed-scope
  *         list without a trailing empty pipe when `KNOWN_VARIANT_NAMES` is
- *         empty. Clears the 2 false-positive WARNs on hub-consumed `co-develop`
- *         skills (`test-driven-development`, `refactoring`).
+ *         empty. Guards top-level CLI execution under `import.meta.main`.
  *
  * v1.15.0 (2026-11-13, T-20261113-003, D4 of T-20261113-002; spec
  *         docs/designs/2026-11-13-skill-audit-self-managed-registry-design.md section 5):
@@ -207,7 +207,7 @@ const VARIANT_JSON_NAME = (() => {
     return "";
   }
 })();
-// Resolve hub-consumed scopes declared for this variant (T-20261201-011):
+// Resolve hub-consumed scopes declared for this variant (U-20261201-001):
 // (1) variant.json `hub.consumes` rows (`domain` / `hub_variant` or string entries),
 // (2) docs/workspace-schema.json `hub_topology.entries` whose `consumers` or
 //     `verticals` list includes this variant (`hub_variant` / `domain`).
@@ -226,7 +226,9 @@ export function resolveHubConsumedScopes(rootDir: string, variantCandidates: rea
           if (typeof entry === "string" && entry.trim()) scopes.add(entry.trim());
           else if (entry && typeof entry === "object") {
             if (typeof entry.domain === "string" && entry.domain.trim()) scopes.add(entry.domain.trim());
-            if (typeof entry.hub_variant === "string" && entry.hub_variant.trim()) scopes.add(entry.hub_variant.trim());
+            if (typeof entry.hub_variant === "string" && entry.hub_variant.trim()) {
+              scopes.add(entry.hub_variant.trim());
+            }
           }
         }
       }
@@ -256,7 +258,9 @@ export function resolveHubConsumedScopes(rootDir: string, variantCandidates: rea
             Array.isArray(entry.consumers) &&
             entry.consumers.some((c) => c && typeof c.variant === "string" && names.has(c.variant));
           if (matchedVertical || matchedConsumer) {
-            if (typeof entry.hub_variant === "string" && entry.hub_variant.trim()) scopes.add(entry.hub_variant.trim());
+            if (typeof entry.hub_variant === "string" && entry.hub_variant.trim()) {
+              scopes.add(entry.hub_variant.trim());
+            }
             if (typeof entry.domain === "string" && entry.domain.trim()) scopes.add(entry.domain.trim());
           }
         }

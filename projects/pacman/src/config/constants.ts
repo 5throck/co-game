@@ -22,7 +22,7 @@ export const MAP_COLS = 28;
 export const MAP_ROWS = 31;
 
 // === HUD Layout ===
-// The HUD occupies a 16px strip above the maze // design-token-exempt: canvas-art-palette
+// The HUD occupies a 16px strip above the maze
 
 export const HUD_HEIGHT = 16;
 export const HUD_SCORE_X = 8;

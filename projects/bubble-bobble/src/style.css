@@ -8,32 +8,27 @@ html, body {
   width: 100%;
   height: 100%;
   overflow: hidden;
-  background-color: var(--hud-bg);
+  background-color: #111111;
   display: flex;
   justify-content: center;
   align-items: center;
-  font-family: var(--game-font-arcade);
+  font-family: monospace;
 }
 
 #game-container {
   width: 100%;
-  max-width: var(--cabinet-max-width); /* Restricts the layout bounds on wide screens */
-  border: var(--cabinet-border-width) solid var(--cabinet-border-color);
-  border-radius: var(--cabinet-radius);
-  box-shadow: var(--cabinet-shadow);
+  max-width: 768px; /* Restricts the layout bounds on wide screens */
+  border: 6px solid #ffcc00;
+  border-radius: 4px;
+  box-shadow: 0 0 32px rgba(255, 200, 0, 0.4), 0 0 80px rgba(0,0,0,0.9);
 }
 
 #game-canvas {
   display: block;
-  background-color: var(--hud-canvas-bg);
+  background-color: #000;
   width: 100%;
   height: auto;
   aspect-ratio: 4 / 3; /* Stretch horizontally to match classic 4:3 CRT monitor aspect ratio */
   image-rendering: pixelated;
   image-rendering: crisp-edges;
-}
-
-#game-canvas:focus-visible {
-  outline: var(--focus-ring-width) solid var(--focus-ring-color);
-  outline-offset: var(--focus-ring-offset);
 }
