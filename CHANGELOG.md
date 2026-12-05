@@ -3,6 +3,7 @@
 All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
+- **[2026-12-05]**: fix(deps): update game Vitest and Vite toolchains and refresh vulnerable nested source-map-js resolutions.
 - **[2026-12-02]**: chore(ci): enable Dependabot version updates via `.github/dependabot.yml` (weekly; one entry per real ecosystem/directory, mirroring the co-export/co-security fleet convention).
 
 - **[2026-12-02]**: chore(commands): render missing .gemini/commands/*.toml via scripts/render-commands.ts (8 command parity gaps; T-20261202-004)
