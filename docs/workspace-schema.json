@@ -25,11 +25,11 @@
       ],
       "definitions": {
         "0": "Project Initiation",
-        "1-2": "Planning & Architecture",
         "3": "Design Handoff",
         "4": "Execution",
         "5": "Lifecycle Finalization",
-        "6": "Quality Assurance & Finalization"
+        "6": "Quality Assurance & Finalization",
+        "1-2": "Planning & Architecture"
       }
     }
   },
