@@ -4,7 +4,6 @@ import { InputManager } from './engine/InputManager';
 import { Renderer } from './engine/Renderer';
 import { SoundManager } from './systems/SoundManager';
 import { VIEW_H, VIEW_W } from './maps/types';
-import './tokens.css';
 import './style.css';
 
 const SCALE = 3;

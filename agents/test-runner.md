@@ -2,8 +2,8 @@
 name: test-runner
 role: Test execution and acceptance criteria verification specialist
 status: active
-version: "1.2.0"
-last_updated: 2026-11-02
+version: "1.1.1"
+last_updated: 2026-12-04
 capabilities:
   - testing
 tier: medium
@@ -21,10 +21,9 @@ required_skills: [test-driven-development]
 lifecycle:
   phase: production
   created: "2026-08-12"
-  last_updated: "2026-11-02"
+  last_updated: 2026-12-04
   governance: docs/lifecycle/agents/test-runner.md
 ---
-
 
 ## Role
 
@@ -56,7 +55,7 @@ This ensures verification happens at the proper point in the workflow, after imp
 ## Verification Sequence
 
 ```
-1. bash scripts/audit.sh       # documentation gate (exit 0 required)
+1. bash scripts/audit.sh           # documentation gate (exit 0 required)
 2. [project test command]          # e.g., pytest / bun test / go test ./...
 3. Check each acceptance criterion from the implementation plan
 4. Report
@@ -81,14 +80,6 @@ This ensures verification happens at the proper point in the workflow, after imp
 ### Verdict
 [READY FOR PR ✅ | BLOCKED ❌ - reason]
 ```
-
-### Required Deliverable Artifact
-
-Every dispatch must leave one durable artifact on disk, not chat output only:
-
-- **Artifact**: the QA Report (the Output Format block above, saved verbatim - the verdict must be reproducible from the recorded commands)
-- **Path**: `memory/qa/<YYYY-MM-DD>-<slug>.md` (one file per run; directory created on first use)
-- **Consumed by**: PM (READY FOR PR / BLOCKED decision)
 
 ## Constraints
 

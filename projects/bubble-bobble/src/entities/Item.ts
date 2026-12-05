@@ -9,7 +9,7 @@ export class Item extends EntityBase {
   public bounces: number = 0;
   
   constructor(x: number, y: number, type: ItemType = 'APPLE') {
-    super(x, y, 20, 20); // hitbox for 16px tile scale // design-token-exempt: canvas-art-palette
+    super(x, y, 20, 20); // hitbox for 16px tile scale
     this.type = type;
     this.vx = 0;
     this.vy = 0;
@@ -78,7 +78,7 @@ export class Item extends EntityBase {
     } else {
       ctx.beginPath();
       ctx.arc(this.x + 10, this.y + 10, 10, 0, Math.PI * 2);
-      ctx.fillStyle = '#ff3300'; // design-token-exempt: canvas-art-palette
+      ctx.fillStyle = '#ff3300';
       ctx.fill();
     }
 

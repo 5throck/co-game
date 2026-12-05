@@ -27,14 +27,14 @@ export class GameOverScreen {
   ): void {
     // GAME OVER text at classic arcade position
     // y = 16 (HUD) + 17 * 16 (tile) = 288
-    ctx.font = '16px ' + FONT_FAMILY; // design-token-exempt: canvas-art-palette
-    ctx.fillStyle = '#FF0000'; // design-token-exempt: canvas-art-palette
+    ctx.font = '16px ' + FONT_FAMILY;
+    ctx.fillStyle = '#FF0000';
     ctx.textAlign = 'center';
     ctx.fillText('GAME OVER', CANVAS_WIDTH / 2, HUD_HEIGHT + 17 * 16);
 
     // Final score
-    ctx.font = '8px ' + FONT_FAMILY; // design-token-exempt: canvas-art-palette
-    ctx.fillStyle = '#FFFFFF'; // design-token-exempt: canvas-art-palette
+    ctx.font = '8px ' + FONT_FAMILY;
+    ctx.fillStyle = '#FFFFFF';
     const scoreStr = 'SCORE: ' + String(score).padStart(6, '0');
     ctx.fillText(scoreStr, CANVAS_WIDTH / 2, HUD_HEIGHT + 17 * 16 + 20);
 
@@ -45,7 +45,7 @@ export class GameOverScreen {
     if (elapsed >= GAME_OVER_DELAY) {
       // Blinking text (500ms on/off)
       if (Math.floor(elapsed / 500) % 2 === 0) {
-        ctx.font = '10px ' + FONT_FAMILY; // design-token-exempt: canvas-art-palette
+        ctx.font = '10px ' + FONT_FAMILY;
         ctx.fillText('PRESS ENTER TO RESTART', CANVAS_WIDTH / 2, HUD_HEIGHT + 17 * 16 + 52);
       }
     }

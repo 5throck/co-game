@@ -12,34 +12,34 @@ export class ProceduralSprites {
   private static palettes: { [key: string]: ColorPalette } = {
     player: {
       '.': 'transparent',
-      'G': '#33ff55', // Bub Classic Green // design-token-exempt: canvas-art-palette
-      'W': '#ffffff', // Eye White // design-token-exempt: canvas-art-palette
-      'B': '#000000', // Eye Black // design-token-exempt: canvas-art-palette
-      'Y': '#ffee00', // Spikes / Belly Yellow // design-token-exempt: canvas-art-palette
-      'P': '#ff88cc', // Cheek Pink // design-token-exempt: canvas-art-palette
-      'D': '#00b33c', // Dark Green Shadow // design-token-exempt: canvas-art-palette
-      'T': '#ff99dd', // Tail tip pink // design-token-exempt: canvas-art-palette
-      'O': '#ff6600', // Orange shoes // design-token-exempt: canvas-art-palette
+      'G': '#33ff55', // Bub Classic Green
+      'W': '#ffffff', // Eye White
+      'B': '#000000', // Eye Black
+      'Y': '#ffee00', // Spikes / Belly Yellow
+      'P': '#ff88cc', // Cheek Pink
+      'D': '#00b33c', // Dark Green Shadow
+      'T': '#ff99dd', // Tail tip pink
+      'O': '#ff6600', // Orange shoes
     },
     zenChan: {
       '.': 'transparent',
-      'P': '#aaaaaa', // Zen-Chan classic GRAY body (robot) // design-token-exempt: canvas-art-palette
-      'W': '#ffffff', // Face White // design-token-exempt: canvas-art-palette
-      'B': '#000000', // Eye Black // design-token-exempt: canvas-art-palette
-      'Y': '#ffcc00', // Yellow windup key / rivets // design-token-exempt: canvas-art-palette
-      'R': '#ff3333', // Red cheeks/details // design-token-exempt: canvas-art-palette
-      'D': '#666666', // Dark Gray Shadow // design-token-exempt: canvas-art-palette
-      'K': '#884400', // Brown key handle // design-token-exempt: canvas-art-palette
+      'P': '#aaaaaa', // Zen-Chan classic GRAY body (robot)
+      'W': '#ffffff', // Face White
+      'B': '#000000', // Eye Black
+      'Y': '#ffcc00', // Yellow windup key / rivets
+      'R': '#ff3333', // Red cheeks/details
+      'D': '#666666', // Dark Gray Shadow
+      'K': '#884400', // Brown key handle
     },
     mighta: {
       '.': 'transparent',
-      'C': '#44bb44', // Mighta Green body (classic color) // design-token-exempt: canvas-art-palette
-      'W': '#ffffff', // White face/belly // design-token-exempt: canvas-art-palette
-      'B': '#000000', // Eye Black // design-token-exempt: canvas-art-palette
-      'Y': '#ffcc00', // Yellow crown/details // design-token-exempt: canvas-art-palette
-      'R': '#ff0000', // Red horns // design-token-exempt: canvas-art-palette
-      'D': '#226622', // Dark Green Shadow // design-token-exempt: canvas-art-palette
-      'O': '#ff6600', // Orange fireball hands // design-token-exempt: canvas-art-palette
+      'C': '#44bb44', // Mighta Green body (classic color)
+      'W': '#ffffff', // White face/belly
+      'B': '#000000', // Eye Black
+      'Y': '#ffcc00', // Yellow crown/details
+      'R': '#ff0000', // Red horns
+      'D': '#226622', // Dark Green Shadow
+      'O': '#ff6600', // Orange fireball hands
     }
   };
 
@@ -403,16 +403,16 @@ export class ProceduralSprites {
     this.createAngryPaletteVariants();
 
     // --- Bubble Sprites ---
-    this.createBubbleCache('bubble_shoot', 'rgba(100, 200, 255, 0.4)', '#66ccff'); // design-token-exempt: canvas-art-palette
-    this.createBubbleCache('bubble_float', 'rgba(150, 255, 150, 0.3)', '#99ff99'); // design-token-exempt: canvas-art-palette
-    this.createBubbleCache('bubble_trap_warn1', 'rgba(255, 200, 0, 0.5)', '#ffcc00'); // design-token-exempt: canvas-art-palette
-    this.createBubbleCache('bubble_trap_warn2', 'rgba(255, 50, 50, 0.5)', '#ff3333'); // design-token-exempt: canvas-art-palette
+    this.createBubbleCache('bubble_shoot', 'rgba(100, 200, 255, 0.4)', '#66ccff');
+    this.createBubbleCache('bubble_float', 'rgba(150, 255, 150, 0.3)', '#99ff99');
+    this.createBubbleCache('bubble_trap_warn1', 'rgba(255, 200, 0, 0.5)', '#ffcc00');
+    this.createBubbleCache('bubble_trap_warn2', 'rgba(255, 50, 50, 0.5)', '#ff3333');
 
     // --- Fruit Items ---
-    this.createFruitCache('fruit_apple', '#ff3300'); // design-token-exempt: canvas-art-palette
-    this.createFruitCache('fruit_banana', '#ffe600'); // design-token-exempt: canvas-art-palette
-    this.createFruitCache('fruit_cherry', '#ff0033'); // design-token-exempt: canvas-art-palette
-    this.createFruitCache('fruit_melon', '#33cc33'); // design-token-exempt: canvas-art-palette
+    this.createFruitCache('fruit_apple', '#ff3300');
+    this.createFruitCache('fruit_banana', '#ffe600');
+    this.createFruitCache('fruit_cherry', '#ff0033');
+    this.createFruitCache('fruit_melon', '#33cc33');
 
     // --- Power-Up Items ---
     this.createSneakersCache('powerup_sneakers');
@@ -503,7 +503,7 @@ export class ProceduralSprites {
       ctx.scale(-1, 1);
     }
 
-    ctx.fillStyle = '#0d0d0d'; // design-token-exempt: canvas-art-palette
+    ctx.fillStyle = '#0d0d0d';
     for (let y = 0; y < size; y++) {
       for (let x = 0; x < size; x++) {
         if (outline[y][x]) ctx.fillRect(x, y, 1, 1);
@@ -527,15 +527,15 @@ export class ProceduralSprites {
   private static createAngryPaletteVariants(): void {
     const angryZenPalette: ColorPalette = {
       ...this.palettes.zenChan,
-      'P': '#ef4444', // Hot Red Body // design-token-exempt: canvas-art-palette
-      'D': '#b91c1c', // Dark Crimson Shadow // design-token-exempt: canvas-art-palette
-      'R': '#fbbf24', // Yellow highlight spikes // design-token-exempt: canvas-art-palette
+      'P': '#ef4444', // Hot Red Body
+      'D': '#b91c1c', // Dark Crimson Shadow
+      'R': '#fbbf24', // Yellow highlight spikes
     };
     const angryMightaPalette: ColorPalette = {
       ...this.palettes.mighta,
-      'C': '#f97316', // Hot Orange Robe // design-token-exempt: canvas-art-palette
-      'D': '#c2410c', // Dark Terracotta Shadow // design-token-exempt: canvas-art-palette
-      'R': '#ffeb3b', // Yellow glowing eyes // design-token-exempt: canvas-art-palette
+      'C': '#f97316', // Hot Orange Robe
+      'D': '#c2410c', // Dark Terracotta Shadow
+      'R': '#ffeb3b', // Yellow glowing eyes
     };
 
     // Render angry variants
@@ -560,7 +560,7 @@ export class ProceduralSprites {
 
     // Shiny radial gradient bubble — classic BB translucent sphere
     const grad = ctx.createRadialGradient(9, 9, 3, 12, 12, 12);
-    grad.addColorStop(0, 'rgba(255, 255, 255, 0.85)'); // design-token-exempt: canvas-art-palette
+    grad.addColorStop(0, 'rgba(255, 255, 255, 0.85)');
     grad.addColorStop(0.15, fill);
     grad.addColorStop(1, fill);
 
@@ -575,13 +575,13 @@ export class ProceduralSprites {
     // Shine reflection spot (upper-left)
     ctx.beginPath();
     ctx.arc(7, 7, 2.5, 0, Math.PI * 2);
-    ctx.fillStyle = 'rgba(255, 255, 255, 0.65)'; // design-token-exempt: canvas-art-palette
+    ctx.fillStyle = 'rgba(255, 255, 255, 0.65)';
     ctx.fill();
 
     // Secondary highlight arc along the upper rim
     ctx.beginPath();
     ctx.arc(12, 12, 8, Math.PI * 1.05, Math.PI * 1.65);
-    ctx.strokeStyle = 'rgba(255, 255, 255, 0.35)'; // design-token-exempt: canvas-art-palette
+    ctx.strokeStyle = 'rgba(255, 255, 255, 0.35)';
     ctx.lineWidth = 1.5;
     ctx.stroke();
 
@@ -603,21 +603,21 @@ export class ProceduralSprites {
     // Shine highlight
     ctx.beginPath();
     ctx.arc(9, 11, 2, 0, Math.PI * 2);
-    ctx.fillStyle = 'rgba(255,255,255,0.4)'; // design-token-exempt: canvas-art-palette
+    ctx.fillStyle = 'rgba(255,255,255,0.4)';
     ctx.fill();
 
     // Stem
     ctx.beginPath();
     ctx.moveTo(12, 8);
     ctx.quadraticCurveTo(15, 3, 18, 2);
-    ctx.strokeStyle = '#663300'; // design-token-exempt: canvas-art-palette
+    ctx.strokeStyle = '#663300';
     ctx.lineWidth = 2;
     ctx.stroke();
 
     // Green leaf
     ctx.beginPath();
     ctx.ellipse(13, 6, 3, 1.5, Math.PI / 4, 0, Math.PI * 2);
-    ctx.fillStyle = '#33cc33'; // design-token-exempt: canvas-art-palette
+    ctx.fillStyle = '#33cc33';
     ctx.fill();
 
     this.cache[key] = canvas;
@@ -629,7 +629,7 @@ export class ProceduralSprites {
     canvas.height = 24;
     const ctx = canvas.getContext('2d')!;
     // Sole
-    ctx.fillStyle = '#996633'; // design-token-exempt: canvas-art-palette
+    ctx.fillStyle = '#996633';
     ctx.fillRect(4, 16, 16, 3);
     // Body
     ctx.beginPath();
@@ -640,16 +640,16 @@ export class ProceduralSprites {
     ctx.lineTo(8, 6);
     ctx.lineTo(4, 10);
     ctx.closePath();
-    ctx.fillStyle = '#ffffff'; // design-token-exempt: canvas-art-palette
+    ctx.fillStyle = '#ffffff';
     ctx.fill();
-    ctx.strokeStyle = '#000000'; // design-token-exempt: canvas-art-palette
+    ctx.strokeStyle = '#000000';
     ctx.lineWidth = 1;
     ctx.stroke();
     // Stripes
     ctx.beginPath();
     ctx.moveTo(12, 10);
     ctx.lineTo(15, 16);
-    ctx.strokeStyle = '#ff33aa'; // design-token-exempt: canvas-art-palette
+    ctx.strokeStyle = '#ff33aa';
     ctx.lineWidth = 2;
     ctx.stroke();
     this.cache[key] = canvas;
@@ -664,21 +664,21 @@ export class ProceduralSprites {
     ctx.beginPath();
     ctx.moveTo(12, 12);
     ctx.lineTo(5, 19);
-    ctx.strokeStyle = '#ffeedd'; // design-token-exempt: canvas-art-palette
+    ctx.strokeStyle = '#ffeedd';
     ctx.lineWidth = 2;
     ctx.stroke();
     // Candy body
     ctx.beginPath();
     ctx.arc(14, 10, 6, 0, Math.PI * 2);
-    ctx.fillStyle = '#ff3366'; // design-token-exempt: canvas-art-palette
+    ctx.fillStyle = '#ff3366';
     ctx.fill();
-    ctx.strokeStyle = '#000000'; // design-token-exempt: canvas-art-palette
+    ctx.strokeStyle = '#000000';
     ctx.lineWidth = 1;
     ctx.stroke();
     // Swirl
     ctx.beginPath();
     ctx.arc(14, 10, 3, 0, Math.PI * 1.5);
-    ctx.strokeStyle = '#ffffff'; // design-token-exempt: canvas-art-palette
+    ctx.strokeStyle = '#ffffff';
     ctx.lineWidth = 1.5;
     ctx.stroke();
     this.cache[key] = canvas;

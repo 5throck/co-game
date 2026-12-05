@@ -14,17 +14,17 @@ export class PauseScreen {
    */
   render(ctx: CanvasRenderingContext2D): void {
     // Semi-transparent overlay
-    ctx.fillStyle = 'rgba(0, 0, 0, 0.7)'; // design-token-exempt: canvas-art-palette
+    ctx.fillStyle = 'rgba(0, 0, 0, 0.7)';
     ctx.fillRect(0, 0, CANVAS_WIDTH, CANVAS_HEIGHT);
 
     // PAUSED text
-    ctx.font = '12px ' + FONT_FAMILY; // design-token-exempt: canvas-art-palette
-    ctx.fillStyle = '#FFFFFF'; // design-token-exempt: canvas-art-palette
+    ctx.font = '12px ' + FONT_FAMILY;
+    ctx.fillStyle = '#FFFFFF';
     ctx.textAlign = 'center';
     ctx.fillText('PAUSED', CANVAS_WIDTH / 2, CANVAS_HEIGHT / 2 - 12);
 
     // PRESS P TO RESUME
-    ctx.font = '8px ' + FONT_FAMILY; // design-token-exempt: canvas-art-palette
+    ctx.font = '8px ' + FONT_FAMILY;
     ctx.fillText('PRESS P TO RESUME', CANVAS_WIDTH / 2, CANVAS_HEIGHT / 2 + 12);
   }
 }

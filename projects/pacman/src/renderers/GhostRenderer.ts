@@ -23,7 +23,7 @@ export class GhostRenderer {
     size: number = 16,
   ): void {
     this.drawBody(ctx, x, y, color, elapsed, size);
-    this.drawEyes(ctx, x, y, direction, '#2121DE'); // design-token-exempt: canvas-art-palette
+    this.drawEyes(ctx, x, y, direction, '#2121DE');
   }
 
   /**
@@ -39,13 +39,13 @@ export class GhostRenderer {
     size: number = 16,
   ): void {
     const bodyColor = warning && Math.floor(elapsed / 200) % 2 === 1
-      ? '#FFFFFF' // design-token-exempt: canvas-art-palette
-      : '#2121DE'; // design-token-exempt: canvas-art-palette
+      ? '#FFFFFF'
+      : '#2121DE';
 
     this.drawBody(ctx, x, y, bodyColor, elapsed, size);
 
     // White dot eyes (small circles, no pupils)
-    ctx.fillStyle = '#FFFFFF'; // design-token-exempt: canvas-art-palette
+    ctx.fillStyle = '#FFFFFF';
     ctx.beginPath();
     ctx.arc(x - 3, y - 3, 2, 0, Math.PI * 2);
     ctx.fill();
@@ -54,7 +54,7 @@ export class GhostRenderer {
     ctx.fill();
 
     // Wavy zigzag mouth
-    ctx.strokeStyle = '#FFFFFF'; // design-token-exempt: canvas-art-palette
+    ctx.strokeStyle = '#FFFFFF';
     ctx.lineWidth = 1;
     ctx.beginPath();
     const mouthY = y + 1;
@@ -79,7 +79,7 @@ export class GhostRenderer {
     y: number,
     direction: Direction,
   ): void {
-    this.drawEyes(ctx, x, y, direction, '#2121DE'); // design-token-exempt: canvas-art-palette
+    this.drawEyes(ctx, x, y, direction, '#2121DE');
   }
 
   // -- Private Helpers --------------------------------------------------------
@@ -96,7 +96,7 @@ export class GhostRenderer {
     elapsed: number,
     size: number,
   ): void {
-    const radius = size / 2 - 1; // 7px // design-token-exempt: canvas-art-palette
+    const radius = size / 2 - 1; // 7px
     const domeY = y - 2;
     const bodyBottom = y + radius;
     const waveDepth = 3;
@@ -141,7 +141,7 @@ export class GhostRenderer {
     const off = offsets[direction] || offsets[Direction.NONE];
 
     // Left eye
-    ctx.fillStyle = '#FFFFFF'; // design-token-exempt: canvas-art-palette
+    ctx.fillStyle = '#FFFFFF';
     ctx.beginPath();
     ctx.ellipse(x - 3, y - 4, 3, 4, 0, 0, Math.PI * 2);
     ctx.fill();
@@ -151,7 +151,7 @@ export class GhostRenderer {
     ctx.fill();
 
     // Right eye
-    ctx.fillStyle = '#FFFFFF'; // design-token-exempt: canvas-art-palette
+    ctx.fillStyle = '#FFFFFF';
     ctx.beginPath();
     ctx.ellipse(x + 3, y - 4, 3, 4, 0, 0, Math.PI * 2);
     ctx.fill();

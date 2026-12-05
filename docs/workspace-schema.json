@@ -25,11 +25,11 @@
       ],
       "definitions": {
         "0": "Project Initiation",
+        "1-2": "Planning & Architecture",
         "3": "Design Handoff",
         "4": "Execution",
         "5": "Lifecycle Finalization",
-        "6": "Quality Assurance & Finalization",
-        "1-2": "Planning & Architecture"
+        "6": "Quality Assurance & Finalization"
       }
     }
   },
@@ -90,7 +90,7 @@
   "_notes": {
     "variant_specific": "Variant-specific phase numbering and names are declared in each variant's docs/phase-definitions.md and docs/<variant>.context.md workflow table (ADR-0096); this canonical list is the workspace-root schema and is not a per-variant naming rule",
     "variant_agents": "Variant-specific agent tiers are declared in each variant agent's frontmatter tier block (templates/<variant>/agents/*.md); variant.json carries only the agent roster (name/file pairs), not tiers",
-    "root_allowlist_divergence": "This L1 copy intentionally diverges from the workspace-root docs/workspace-schema.json: CONSTITUTION.md is absent from rootAllowlist.files here because no scaffolded project carries that file (CONSTITUTION.md §7.5 non-propagation), while the L0 copy must keep the entry for its own stray-root check — intentional per spec 2026-10-28-l0-only-governance-doc-cleanup (DEC-20261028-05); the pair is hand-maintained (ADR-0069), each copy is validated against its own repo."
+    "root_allowlist_divergence": "This L1 copy intentionally diverges from the workspace-root docs/workspace-schema.json in two sanctioned deltas: (1) CONSTITUTION.md is absent from rootAllowlist.files here because no scaffolded project carries that file (CONSTITUTION.md §7.5 non-propagation), while the L0 copy must keep the entry for its own stray-root check — intentional per spec 2026-10-28-l0-only-governance-doc-cleanup (DEC-20261028-05); (2) designLint.scanRoots is [] here (the honest fleet-wide default: scan-root resolution is per-checkout, U-20261129-001) while the L0 copy keeps [\"templates/co-design/playground/src\"], a path that exists in the workspace root and arms the root gate's template-tree scan — the parity gate normalizes this checkout-scoped value on both sides (each copy is validated against its own repo); the pair is hand-maintained (ADR-0069)."
   },
   "i18n": {
     "description": "Internationalization policy. locale_codes defines all language codes recognized as valid translation zones. Files inside <lang-code>/ or locales/<lang-code>/ directories, and *_<lang-code> suffix files (e.g. README_ko.md, tracked by hash-sync), are exempt from the English-only documentation rule. en is the source language, not a translation-zone target.",
@@ -121,6 +121,9 @@
     "note": "audit.ts and validate-md-language.ts must read locale_codes from this file — do NOT hardcode language codes in scripts."
   },
   "country_scoped_assets": {
+    "agents": {
+      "public-data-analyst": "KR"
+    },
     "description": "Skills, scripts, env keys, and variant asset directories whose function is specific to one country/region because they access that country's data systems (NOT language-based). Pruned from generated projects/L3 drafts at scaffold time unless the project's target country matches. Registry-only SSOT — do not mark skills in SKILL.md frontmatter. Never register language skills (translate etc.) here.",
     "skills": {
       "k-law": "KR",
@@ -141,9 +144,6 @@
     },
     "dirs": {
       "regulations/KR": "KR"
-    },
-    "agents": {
-      "public-data-analyst": "KR"
     }
   },
   "variant_scoped_skills": {
@@ -179,11 +179,14 @@
       "bun.lockb",
       "bun.lock",
       "tsconfig.json",
+      "biome.json",
       ".gitignore",
       ".gitattributes",
       ".gitmodules",
       ".editorconfig",
       ".gitleaks.toml",
+      ".tool-versions",
+      "toolchain.json",
       "README.md",
       "README_ko.md",
       "README_es.md",
@@ -200,6 +203,7 @@
       ".mcp.json",
       ".sync_context.tmp",
       "propagation-map.json",
+      "prompts.manifest.json",
       "services.yaml",
       "fix.mjs",
       ".DS_Store",
@@ -207,7 +211,8 @@
       ".cursorrules",
       ".clauderules",
       ".ignore",
-      "opencode.json"
+      "opencode.json",
+      ".env.sample"
     ],
     "dirs": [
       ".git",
@@ -229,6 +234,7 @@
       ".codex",
       ".hermes",
       ".github",
+      ".trail",
       "Projects",
       "services",
       ".pipeline-state",
@@ -631,9 +637,10 @@
           "local"
         ],
         "optional_fields": [
-          "hooks"
+          "hooks",
+          "provision"
         ],
-        "notes": "local maps script names to script_manifest entries; every declared path must exist and carry an @version header"
+        "notes": "local maps script names to script_manifest entries; every declared path must exist and carry an @version header. provision (optional, additive 2026-11-28 — spec docs/designs/2026-11-28-sync-worktree-robustness-design.md §5): declares environment-provision hooks dev-sync step 3.94 executes in project context; provision.python is the variant-owned provisioner path (e.g. scripts/<variant>/setup-python-env.ts), run as `bun <path> --soft` when .venv/bin/python3 is absent — stamp-idempotent, failure degrades to a warning"
       },
       "skill_manifest": {
         "description": "Optional variant skill manifest: named skill groups with descriptions and keepInVariant/prune hints consumed by the variant-ization and upgrade pipelines",
@@ -654,11 +661,161 @@
   },
   "designLint": {
     "enabled": true,
-    "scanRoots": [
-      "templates/co-design/playground/src"
+    "scanRoots": [],
+    "allowlist": [
+      "#000",
+      "#000000",
+      "#0000a8",
+      "#001a66",
+      "#005500",
+      "#0055cc",
+      "#0058f8",
+      "#0066dd",
+      "#00FF00",
+      "#00FFFF",
+      "#00aa00",
+      "#00b33c",
+      "#00bb00",
+      "#00cc00",
+      "#00ccff",
+      "#00ff00",
+      "#00ffcc",
+      "#0a0a12",
+      "#0d0d0d",
+      "#111111",
+      "#14141f",
+      "#1d1d2e",
+      "#1e90ff",
+      "#2121DE",
+      "#226622",
+      "#22ccaa",
+      "#330055",
+      "#33aaff",
+      "#33cc33",
+      "#33dd55",
+      "#33ff33",
+      "#33ff55",
+      "#3b3bff",
+      "#3bfcfc",
+      "#3ec6ff",
+      "#4444ff",
+      "#44bb44",
+      "#55ccff",
+      "#55ff55",
+      "#5c5044",
+      "#660000",
+      "#6600aa",
+      "#663300",
+      "#666666",
+      "#66ccff",
+      "#8800cc",
+      "#884400",
+      "#8a7a66",
+      "#8a8a9e",
+      "#8c8c8c",
+      "#994400",
+      "#996633",
+      "#99ff99",
+      "#FF0000",
+      "#FFB852",
+      "#FFB8FF",
+      "#FFFF00",
+      "#FFFFFF",
+      "#aaaaaa",
+      "#b32a8d",
+      "#b91c1c",
+      "#c2410c",
+      "#c85a28",
+      "#c9b78a",
+      "#cc2200",
+      "#cc44ff",
+      "#dd3300",
+      "#dd66ff",
+      "#e45c10",
+      "#e8a000",
+      "#e8a058",
+      "#e8e8f0",
+      "#ef4444",
+      "#f33",
+      "#f5f5f5",
+      "#f80000",
+      "#f83800",
+      "#f878b8",
+      "#f97316",
+      "#fbbf24",
+      "#fc7460",
+      "#fc9838",
+      "#fcc4a0",
+      "#fcc838",
+      "#fcfcfc",
+      "#ff0000",
+      "#ff0033",
+      "#ff2244",
+      "#ff3300",
+      "#ff3333",
+      "#ff3366",
+      "#ff33aa",
+      "#ff3ec8",
+      "#ff44aa",
+      "#ff6600",
+      "#ff6633",
+      "#ff6644",
+      "#ff8866",
+      "#ff88cc",
+      "#ff99dd",
+      "#ffaa00",
+      "#ffcc00",
+      "#ffcc33",
+      "#ffdd55",
+      "#ffe600",
+      "#ffea00",
+      "#ffeb3b",
+      "#ffee00",
+      "#ffeedd",
+      "#fff2a8",
+      "#ffff00",
+      "#ffffff",
+      "10px",
+      "11px",
+      "12px",
+      "138px",
+      "14px",
+      "16px",
+      "18px",
+      "1px",
+      "20px",
+      "24px",
+      "260px",
+      "28px",
+      "2px",
+      "32px",
+      "3px",
+      "40px",
+      "4px",
+      "5px",
+      "6px",
+      "768px",
+      "7px",
+      "80px",
+      "8px",
+      "960px",
+      "96px",
+      "rgba(0, 0, 0, 0.7)",
+      "rgba(0,0,0,0.9)",
+      "rgba(100, 200, 255, 0.4)",
+      "rgba(150, 255, 150, 0.3)",
+      "rgba(255, 200, 0, 0.4)",
+      "rgba(255, 200, 0, 0.5)",
+      "rgba(255, 255, 255, 0.08)",
+      "rgba(255, 255, 255, 0.35)",
+      "rgba(255, 255, 255, 0.65)",
+      "rgba(255, 255, 255, 0.85)",
+      "rgba(255, 50, 50, 0.5)",
+      "rgba(255, 62, 200, 0.35)",
+      "rgba(255,255,255,0.4)",
+      "rgba(30, 144, 255, 0.7)"
     ],
-    "allowlist": [],
-    "description": "Design-lint gate config (audit.ts checkDesignLint): token SSOT compliance scan roots for UI source; allowlist entries exempt documented literals. A scaffolded project may declare the same block in variant.json to override this one per project (order: variant.json > workspace-schema; enabled boolean required, scanRoots/allowlist optional string arrays - U-20261028-014)."
+    "description": "Design-lint gate config (audit.ts checkDesignLint): token SSOT compliance scan roots for UI source; allowlist entries exempt documented literals. The fleet-wide default scanRoots is empty (U-20261129-001): scan-root resolution is per-checkout — the gate resolves configured roots that exist, falls back to the conventional UI-source roots (./playground/src, ./src) where they exist, and otherwise skips loudly naming both sets (helpers/design-lint-roots.ts). Variants that ship UI source trees (co-design: playground/src, co-game: src) declare configured roots in their variant.json designLint block. A scaffolded project may declare the same block in variant.json to override this one per project (order: variant.json > workspace-schema; enabled boolean required, scanRoots/allowlist optional string arrays - U-20261028-014)."
   },
   "routeAudit": {
     "auditTokenPatterns": [
@@ -815,7 +972,7 @@
   },
   "hub_topology": {
     "description": "Hub-and-spoke topology registry (design docs/designs/2026-11-01-hub-consolidation-design.md §2). Static-only: identity, classification, canonical paths, versions, consumers, and pointers. Per-hub operational state NEVER lives here — it lives in each hub's local .pipeline-state/hub-<name>.state.json (write-owned by the hub PM) and the root observes it via the read-only weekly probe (design §3.5). The static-only constraint is structural, not stylistic: the L0<->L1 hash-parity gate (validate-templates.ts schema-hash-parity) fails on ANY divergence between the two hand-maintained copies of this file, so per-session state churn here would permanently break parity.",
-    "version": "1.2.0",
+    "version": "1.3.0",
     "domains": [
       "co-develop",
       "co-design",
@@ -889,7 +1046,72 @@
         "source": "docs/designs/2026-11-01-coworkspace-attach-mode-design.md §4 rationale (DEGRADED may continue)"
       }
     },
-    "hubs": [],
+    "hubs": [
+      {
+        "name": "co-security",
+        "domain": "co-security",
+        "hub_remote": "https://github.com/5throck/co-security.git",
+        "capabilities": [
+          "pentest-execution",
+          "verify-authorization",
+          "auth-threat-modeling",
+          "hub-bootstrap-validation",
+          "routine-triage",
+          "non-auth-threat-modeling",
+          "documentation",
+          "probe-response"
+        ],
+        "minimum_version_policy": "consumers[].minimum_version must not exceed the consumed entry's version (semver; enforced by the validate-templates.ts hub legs and the audit.ts hub-resolve checker)"
+      },
+      {
+        "name": "co-develop",
+        "domain": "co-develop",
+        "hub_remote": "https://github.com/5throck/co-develop.git",
+        "capabilities": [
+          "pentest-execution",
+          "verify-authorization",
+          "auth-threat-modeling",
+          "hub-bootstrap-validation",
+          "routine-triage",
+          "non-auth-threat-modeling",
+          "documentation",
+          "probe-response"
+        ],
+        "minimum_version_policy": "consumers[].minimum_version must not exceed the consumed entry's version (semver; enforced by the validate-templates.ts hub legs and the audit.ts hub-resolve checker)"
+      },
+      {
+        "name": "co-design",
+        "domain": "co-design",
+        "hub_remote": "https://github.com/5throck/co-design.git",
+        "capabilities": [
+          "pentest-execution",
+          "verify-authorization",
+          "auth-threat-modeling",
+          "hub-bootstrap-validation",
+          "routine-triage",
+          "non-auth-threat-modeling",
+          "documentation",
+          "probe-response"
+        ],
+        "minimum_version_policy": "consumers[].minimum_version must not exceed the consumed entry's version (semver; enforced by the validate-templates.ts hub legs and the audit.ts hub-resolve checker)"
+      },
+      {
+        "name": "co-work",
+        "domain": "co-work",
+        "hub_remote": "https://github.com/5throck/co-work.git",
+        "capabilities": [
+          "pentest-execution",
+          "verify-authorization",
+          "auth-threat-modeling",
+          "hub-bootstrap-validation",
+          "routine-triage",
+          "non-auth-threat-modeling",
+          "documentation",
+          "probe-response"
+        ],
+        "minimum_version_policy": "consumers[].minimum_version must not exceed the consumed entry's version (semver; enforced by the validate-templates.ts hub legs and the audit.ts hub-resolve checker)"
+      }
+    ],
     "entries": [
       {
         "asset": "accessibility-audit",
@@ -1072,6 +1294,24 @@
         ]
       },
       {
+        "asset": "security-audit",
+        "domain": "co-security",
+        "hub_variant": "co-security",
+        "category": "hub-doctrine",
+        "verticals": [
+          "co-develop"
+        ],
+        "origin": "Projects/co-security (hub project); vendored from cloudflare/security-audit-skill (MIT) pinned c1c8a8c1471069fb0e188eeaff69b8e8db6564a8 (design 2026-11-07-security-audit-skill-adoption-design, DEC-20261107-01)",
+        "canonical_path": "templates/co-security/skills/security-audit/SKILL.md",
+        "version": "1.1.0",
+        "consumers": [
+          {
+            "variant": "co-develop",
+            "minimum_version": "1.1.0"
+          }
+        ]
+      },
+      {
         "asset": "architect",
         "domain": "co-develop",
         "hub_variant": "co-develop",
@@ -1145,11 +1385,11 @@
         ],
         "origin": "Projects/co-develop (hub project); canonical semantic-merged at L2 (batch D)",
         "canonical_path": "templates/co-develop/skills/code-review/SKILL.md",
-        "version": "1.0.1",
+        "version": "1.1.0",
         "consumers": [
           {
             "variant": "co-game",
-            "minimum_version": "1.0.1"
+            "minimum_version": "1.1.0"
           }
         ]
       },
@@ -1163,11 +1403,11 @@
         ],
         "origin": "Projects/co-develop (hub project); canonical semantic-merged at L2 (batch D)",
         "canonical_path": "templates/co-develop/skills/refactoring/SKILL.md",
-        "version": "1.0.1",
+        "version": "1.1.0",
         "consumers": [
           {
             "variant": "co-game",
-            "minimum_version": "1.0.1"
+            "minimum_version": "1.1.0"
           }
         ]
       },
@@ -1181,11 +1421,11 @@
         ],
         "origin": "Projects/co-develop (hub project); canonical semantic-merged at L2 (batch D)",
         "canonical_path": "templates/co-develop/skills/test-driven-development/SKILL.md",
-        "version": "1.0.0",
+        "version": "1.1.0",
         "consumers": [
           {
             "variant": "co-game",
-            "minimum_version": "1.0.0"
+            "minimum_version": "1.1.0"
           }
         ]
       },
@@ -1197,13 +1437,13 @@
         "verticals": [
           "co-architect"
         ],
-        "origin": "Projects/co-design (hub project); registry-only hub-doctrine declaration (batch E⑤) — co-design copy is the superset canonical (v1.1.1; adds the Responsibilities/Output Format/Constraints doctrine sections and versioned frontmatter); the co-architect copy is a stale unversioned adaptation (variant-name substitution, renumbered variant phases) to be absorbed at the next promotion wave",
+        "origin": "Projects/co-design (hub project); registry-only hub-doctrine declaration (batch E⑤) — co-design copy is the superset canonical (v1.1.1, 2026-10-28 doctrine refresh with formal_name); the co-architect copy is a v1.1.1 re-derivation of this canonical (project-name substitution, renumbered variant phases; absorbed 2026-11-03)",
         "canonical_path": "templates/co-design/agents/design-lead.md",
         "version": "1.1.1",
         "consumers": [
           {
             "variant": "co-architect",
-            "minimum_version": "1.0.0"
+            "minimum_version": "1.1.1"
           }
         ]
       },
@@ -1215,13 +1455,13 @@
         "verticals": [
           "co-architect"
         ],
-        "origin": "Projects/co-design (hub project); registry-only hub-doctrine declaration (batch E⑤) — co-design copy is the superset canonical (v1.1.1; adds the Responsibilities/Output Format/Constraints doctrine sections and versioned frontmatter); the co-architect copy is a stale unversioned adaptation (variant-name substitution, renumbered variant phases, dropped required-skills pin (token-usage-lint)) to be absorbed at the next promotion wave",
+        "origin": "Projects/co-design (hub project); registry-only hub-doctrine declaration (batch E⑤) — co-design copy is the superset canonical (v1.1.1, 2026-10-28 doctrine refresh with formal_name); the co-architect copy is a v1.1.1 re-derivation of this canonical (project-name substitution, renumbered variant phases, dropped required-skills pin (token-usage-lint); absorbed 2026-11-03)",
         "canonical_path": "templates/co-design/agents/prototype-engineer.md",
         "version": "1.1.1",
         "consumers": [
           {
             "variant": "co-architect",
-            "minimum_version": "1.0.0"
+            "minimum_version": "1.1.1"
           }
         ]
       },
@@ -1233,13 +1473,13 @@
         "verticals": [
           "co-architect"
         ],
-        "origin": "Projects/co-design (hub project); registry-only hub-doctrine declaration (batch E⑤) — co-design copy is the superset canonical (v1.1.1; adds the Responsibilities/Output Format/Constraints doctrine sections and versioned frontmatter); the co-architect copy is a stale unversioned adaptation (variant-name substitution, renumbered variant phases) to be absorbed at the next promotion wave",
+        "origin": "Projects/co-design (hub project); registry-only hub-doctrine declaration (batch E⑤) — co-design copy is the superset canonical (v1.1.1, 2026-10-28 doctrine refresh with formal_name); the co-architect copy is a v1.1.1 re-derivation of this canonical (project-name substitution, renumbered variant phases; absorbed 2026-11-03)",
         "canonical_path": "templates/co-design/agents/service-designer.md",
         "version": "1.1.1",
         "consumers": [
           {
             "variant": "co-architect",
-            "minimum_version": "1.0.0"
+            "minimum_version": "1.1.1"
           }
         ]
       },
@@ -1251,13 +1491,13 @@
         "verticals": [
           "co-architect"
         ],
-        "origin": "Projects/co-design (hub project); registry-only hub-doctrine declaration (batch E⑤) — co-design copy is the superset canonical (v1.1.1; adds the Responsibilities/Output Format/Constraints doctrine sections and versioned frontmatter); the co-architect copy is a stale unversioned adaptation (variant-name substitution, renumbered variant phases) to be absorbed at the next promotion wave",
+        "origin": "Projects/co-design (hub project); registry-only hub-doctrine declaration (batch E⑤) — co-design copy is the superset canonical (v1.1.1, 2026-10-28 doctrine refresh with formal_name); the co-architect copy is a v1.1.1 re-derivation of this canonical (project-name substitution, renumbered variant phases; absorbed 2026-11-03)",
         "canonical_path": "templates/co-design/agents/typography-expert.md",
         "version": "1.1.1",
         "consumers": [
           {
             "variant": "co-architect",
-            "minimum_version": "1.0.0"
+            "minimum_version": "1.1.1"
           }
         ]
       },
@@ -1269,13 +1509,13 @@
         "verticals": [
           "co-architect"
         ],
-        "origin": "Projects/co-design (hub project); registry-only hub-doctrine declaration (batch E⑤) — co-design copy is the superset canonical (v1.1.1; adds the Responsibilities/Output Format/Constraints doctrine sections and versioned frontmatter); the co-architect copy is a stale unversioned adaptation (variant-name substitution, renumbered variant phases) to be absorbed at the next promotion wave",
+        "origin": "Projects/co-design (hub project); registry-only hub-doctrine declaration (batch E⑤) — co-design copy is the superset canonical (v1.1.1, 2026-10-28 doctrine refresh with formal_name); the co-architect copy is a v1.1.1 re-derivation of this canonical (project-name substitution, renumbered variant phases; absorbed 2026-11-03)",
         "canonical_path": "templates/co-design/agents/ux-researcher.md",
         "version": "1.1.1",
         "consumers": [
           {
             "variant": "co-architect",
-            "minimum_version": "1.0.0"
+            "minimum_version": "1.1.1"
           }
         ]
       },
@@ -1287,13 +1527,13 @@
         "verticals": [
           "co-architect"
         ],
-        "origin": "Projects/co-design (hub project); registry-only hub-doctrine declaration (batch E⑤) — co-design copy is the superset canonical (v1.1.1; adds the Responsibilities/Output Format/Constraints doctrine sections and versioned frontmatter); the co-architect copy is a stale unversioned adaptation (variant-name substitution, renumbered variant phases) to be absorbed at the next promotion wave",
+        "origin": "Projects/co-design (hub project); registry-only hub-doctrine declaration (batch E⑤) — co-design copy is the superset canonical (v1.1.1, 2026-10-28 doctrine refresh with formal_name); the co-architect copy is a v1.1.1 re-derivation of this canonical (project-name substitution, renumbered variant phases; absorbed 2026-11-03)",
         "canonical_path": "templates/co-design/agents/visual-designer.md",
         "version": "1.1.1",
         "consumers": [
           {
             "variant": "co-architect",
-            "minimum_version": "1.0.0"
+            "minimum_version": "1.1.1"
           }
         ]
       },
@@ -1305,13 +1545,13 @@
         "verticals": [
           "co-architect"
         ],
-        "origin": "Projects/co-work (identity domain; canonical owner of this doctrine — richer side of the pair); registry-only hub-doctrine declaration (batch E⑤) — co-work copy is the superset canonical (v1.1.1, 2026-10-28 doctrine refresh with formal_name); the co-architect copy is a stale v1.0.0 derivation (project-name substitution only) to be absorbed at the next promotion wave; co-architect copy carries a local capabilities frontmatter tag (knowledge-sharing) absent from the canonical",
+        "origin": "Projects/co-work (identity domain; canonical owner of this doctrine — richer side of the pair); registry-only hub-doctrine declaration (batch E⑤) — co-work copy is the superset canonical (v1.1.1, 2026-10-28 doctrine refresh with formal_name); the co-architect copy is a v1.1.1 re-derivation of this canonical (project-name substitution; absorbed 2026-11-02); co-architect copy carries a local capabilities frontmatter tag (knowledge-sharing) absent from the canonical",
         "canonical_path": "templates/co-work/agents/analyst.md",
         "version": "1.1.1",
         "consumers": [
           {
             "variant": "co-architect",
-            "minimum_version": "1.0.0"
+            "minimum_version": "1.1.1"
           }
         ]
       },
@@ -1323,13 +1563,13 @@
         "verticals": [
           "co-architect"
         ],
-        "origin": "Projects/co-work (identity domain; canonical owner of this doctrine — richer side of the pair); registry-only hub-doctrine declaration (batch E⑤) — co-work copy is the superset canonical (v1.1.1, 2026-10-28 doctrine refresh with formal_name); the co-architect copy is a stale v1.0.0 derivation (project-name substitution only) to be absorbed at the next promotion wave",
+        "origin": "Projects/co-work (identity domain; canonical owner of this doctrine — richer side of the pair); registry-only hub-doctrine declaration (batch E⑤) — co-work copy is the superset canonical (v1.1.1, 2026-10-28 doctrine refresh with formal_name); the co-architect copy is a v1.1.1 re-derivation of this canonical (project-name substitution; absorbed 2026-11-02)",
         "canonical_path": "templates/co-work/agents/content-writer.md",
         "version": "1.1.1",
         "consumers": [
           {
             "variant": "co-architect",
-            "minimum_version": "1.0.0"
+            "minimum_version": "1.1.1"
           }
         ]
       },
@@ -1341,13 +1581,13 @@
         "verticals": [
           "co-architect"
         ],
-        "origin": "Projects/co-work (identity domain; canonical owner of this doctrine — richer side of the pair); registry-only hub-doctrine declaration (batch E⑤) — co-work copy is the superset canonical (v1.1.1, 2026-10-28 doctrine refresh with formal_name); the co-architect copy is a stale v1.0.0 derivation (project-name substitution only) to be absorbed at the next promotion wave",
+        "origin": "Projects/co-work (identity domain; canonical owner of this doctrine — richer side of the pair); registry-only hub-doctrine declaration (batch E⑤) — co-work copy is the superset canonical (v1.1.1, 2026-10-28 doctrine refresh with formal_name); the co-architect copy is a v1.1.1 re-derivation of this canonical (project-name substitution; absorbed 2026-11-02)",
         "canonical_path": "templates/co-work/agents/ms365-expert.md",
         "version": "1.1.1",
         "consumers": [
           {
             "variant": "co-architect",
-            "minimum_version": "1.0.0"
+            "minimum_version": "1.1.1"
           }
         ]
       },
@@ -1359,13 +1599,13 @@
         "verticals": [
           "co-architect"
         ],
-        "origin": "Projects/co-work (identity domain; canonical owner of this doctrine — richer side of the pair); registry-only hub-doctrine declaration (batch E⑤) — co-work copy is the superset canonical (v1.1.1, 2026-10-28 doctrine refresh with formal_name; adds the connector-schemas Automation-Contracts citation duty); the co-architect copy is a stale v1.0.0 derivation (project-name substitution only) to be absorbed at the next promotion wave",
+        "origin": "Projects/co-work (identity domain; canonical owner of this doctrine — richer side of the pair); registry-only hub-doctrine declaration (batch E⑤) — co-work copy is the superset canonical (v1.1.1, 2026-10-28 doctrine refresh with formal_name; adds the connector-schemas Automation-Contracts citation duty); the co-architect copy is a v1.1.1 re-derivation of this canonical (project-name substitution; absorbed 2026-11-02)",
         "canonical_path": "templates/co-work/agents/project-coordinator.md",
         "version": "1.1.1",
         "consumers": [
           {
             "variant": "co-architect",
-            "minimum_version": "1.0.0"
+            "minimum_version": "1.1.1"
           }
         ]
       },
@@ -1377,13 +1617,13 @@
         "verticals": [
           "co-architect"
         ],
-        "origin": "Projects/co-work (identity domain; canonical owner of this doctrine — richer side of the pair); registry-only hub-doctrine declaration (batch E⑤) — co-work copy is the superset canonical (v1.1.1, 2026-10-28 doctrine refresh with formal_name); the co-architect copy is a stale v1.0.0 derivation (project-name substitution only) to be absorbed at the next promotion wave; co-architect copy carries a local capabilities frontmatter tag (documentation) absent from the canonical",
+        "origin": "Projects/co-work (identity domain; canonical owner of this doctrine — richer side of the pair); registry-only hub-doctrine declaration (batch E⑤) — co-work copy is the superset canonical (v1.1.1, 2026-10-28 doctrine refresh with formal_name); the co-architect copy is a v1.1.1 re-derivation of this canonical (project-name substitution; absorbed 2026-11-02); co-architect copy carries a local capabilities frontmatter tag (documentation) absent from the canonical",
         "canonical_path": "templates/co-work/agents/technical-writer.md",
         "version": "1.1.1",
         "consumers": [
           {
             "variant": "co-architect",
-            "minimum_version": "1.0.0"
+            "minimum_version": "1.1.1"
           }
         ]
       },
@@ -1493,6 +1733,36 @@
         "verticals": [],
         "origin": "identity; SAP ABAP harness security monitor (dependency audit + secret scan over the SAP toolchain) — distinct asset sharing the security-monitor name (batch E④ variant-identity declaration (registry-only; no content change))",
         "canonical_path": "templates/co-abap/agents/security-monitor.md",
+        "version": "1.1.1"
+      },
+      {
+        "asset": "architect",
+        "domain": "co-abap",
+        "hub_variant": "co-abap",
+        "category": "variant-identity",
+        "verticals": [],
+        "origin": "identity; SAP Technical Architect (translates PRD and Governance findings into implementation plans with pattern selection and risk classification for the SAP toolchain) — distinct role sharing the architect name (T-20261104-002 disposition, DEC-20261104-01; registry-only, no content change)",
+        "canonical_path": "templates/co-abap/agents/architect.md",
+        "version": "1.1.1"
+      },
+      {
+        "asset": "code-writer",
+        "domain": "co-abap",
+        "hub_variant": "co-abap",
+        "category": "variant-identity",
+        "verticals": [],
+        "origin": "identity; SAP ABAP Code Implementation Specialist (high-precision ABAP implementation and optimization from an approved plan) — distinct role sharing the code-writer name (T-20261104-002 disposition, DEC-20261104-01; registry-only, no content change)",
+        "canonical_path": "templates/co-abap/agents/code-writer.md",
+        "version": "1.1.1"
+      },
+      {
+        "asset": "test-runner",
+        "domain": "co-abap",
+        "hub_variant": "co-abap",
+        "category": "variant-identity",
+        "verticals": [],
+        "origin": "identity; SAP test-runner role for the co-abap toolchain — distinct role sharing the test-runner name (T-20261104-002 disposition, DEC-20261104-01; registry-only, no content change)",
+        "canonical_path": "templates/co-abap/agents/test-runner.md",
         "version": "1.1.1"
       },
       {
@@ -1786,6 +2056,17 @@
         "version": "0.1.0"
       },
       {
+        "asset": "architect",
+        "domain": "co-architect",
+        "hub_variant": "co-architect",
+        "category": "variant-identity",
+        "verticals": [],
+        "origin": "Projects/co-architect (identity; distinct architecture-firm technical-architecture role for co-architect's software/platform layer — MCP servers, ZWCAD COM automation; not a copy of, or consumer of, co-develop's software-architect doctrine; T-20261103-002b / DEC-20261103-02)",
+        "canonical_path": "templates/co-architect/agents/architect.md",
+        "version": "1.0.0",
+        "consumers": []
+      },
+      {
         "asset": "cad-server-manager",
         "domain": "co-architect",
         "hub_variant": "co-architect",
@@ -1834,6 +2115,42 @@
         "origin": "identity; CAD specialist skill — ZWCAD 2026 geometry drawing via MCP tools (primary) or the Python CAD Agent (fallback) (batch E⑥ variant-identity declaration (registry-only; no content change))",
         "canonical_path": "templates/co-architect/skills/zwcad-ai-drawing/SKILL.md",
         "version": "1.3.0"
+      },
+      {
+        "asset": "design-foundation",
+        "domain": "co-design",
+        "hub_variant": "co-design",
+        "category": "hub-doctrine",
+        "verticals": [
+          "co-architect"
+        ],
+        "origin": "Projects/co-design (hub project); canonical restructured to the workspace skill battery at L2 (2026-11-02 follow-up wave, registry-only authored canonical)",
+        "canonical_path": "templates/co-design/skills/design-foundation/SKILL.md",
+        "version": "1.2.0",
+        "consumers": [
+          {
+            "variant": "co-architect",
+            "minimum_version": "1.2.0"
+          }
+        ]
+      },
+      {
+        "asset": "design-review",
+        "domain": "co-design",
+        "hub_variant": "co-design",
+        "category": "hub-doctrine",
+        "verticals": [
+          "co-develop"
+        ],
+        "origin": "Projects/co-design (hub project); canonical conformed at L2 (## Context added from the L3 Purpose; 2026-11-02 follow-up wave, registry-only authored canonical)",
+        "canonical_path": "templates/co-design/skills/design-review/SKILL.md",
+        "version": "1.1.0",
+        "consumers": [
+          {
+            "variant": "co-develop",
+            "minimum_version": "1.1.0"
+          }
+        ]
       }
     ],
     "known_unregistered_duplicates": [],
@@ -1842,12 +2159,12 @@
       "state_ref": "state_ref (on entries) is hub-local and unresolvable from the root BY DESIGN (design §2.3): the root repo cannot read another project's local .pipeline-state/ directory. The field exists so root-side tooling can NAME the expected state location and so the probe can report which file it read; a dangling state_ref at the root is normal operation, not an error.",
       "entry_shape": "entries[] rows: {asset, domain (enum domains), hub_variant, category (enum categories), verticals[], origin, canonical_path, version (semver), consumers[] of {variant, minimum_version}, hub_remote, state_ref}. hub-doctrine consumers declare consumption and hold no copies; variant-identity assets are kept locally in their owning variant AND registered (promotion must never overwrite them with a thinner copy).",
       "hub_shape": "hubs[] rows: {name, hub_remote, capabilities[] (subset of capability_enum keys — a hub cannot declare or degrade into a capability the enum does not know), minimum_version_policy}.",
+      "hubs": "hubs[] populated at registry v1.3.0 (batch E⑥, 2026-11-02): per-hub static facts {name, domain, hub_remote (verified against each hub clone's Projects/<hub> origin), capabilities[] = the full capability_enum at registration, minimum_version_policy} for co-security, co-develop, co-design, and co-work — populated so hub-bootstrap.ts and the weekly probe can resolve clone sources and capability declarations from the registry (bootstrap reads hubs[] rows by name first, then falls back to the unique hub_remote across the hub's entries[] rows). Capability declaration here is static (what the hub MAY operate); actual reduction is operational state in the hub's local state file (see static_only).",
       "consumer_enforcement": "Consuming variants declare {domain, minimum_version} in their variant.json hub.consumes block; the validate-templates.ts hub legs and the audit.ts hub-resolve checker FAIL when a declared minimum_version exceeds the corresponding registry entry's version (semver compare). The checks are vacuously green while entries[] is empty and activate as promotion batches B-D land registry rows.",
       "known_unregistered_duplicates": "Declared soak inventory of cross-variant asset copies that predate the registry (baseline scan at registry landing, 2026-11-01; same finding class as the co-develop/co-security security-suite fork of the 2026-10-31 audit). validate-templates.ts hub-dup-unregistered WARNs on duplicates present in this inventory and FAILs on any duplicate absent from BOTH entries[] and this inventory — new undeclared forks fail closed immediately. Rows must be retired (registered into entries[] or commonized per the >=3-convergence rule) by promotion batches B-D; a row whose duplication no longer exists on disk WARNs as stale so the inventory shrinks to empty. Retired to empty at batch E④ (2026-11-01): all 14 baseline rows were adjudicated into entries[] (1 hub-doctrine + 28 variant-identity rows); the key is retained as an empty array because the hub-topology-shape leg requires it.",
       "l1_common_exclusion": "Skills/agents delivered by the L1 common contract (docs/templates/common-contract.json common_skills/common_agents) are intentionally present in every variant and are NOT cross-variant duplication; the duplicate legs exclude them by name.",
       "fan_in_rule": "Hub selection is provisional on measured fan-in (design §9): an asset consumed by >=2 OTHER variants qualifies. The registry is data-driven — the roster re-pins if fleet reports contradict it.",
-      "identity_domains": "Identity domains (batch E④): domains[] lists the three hub domains first, then the identity domains of non-hub variants that hold registered variant-identity assets. A domain here names an asset-ownership scope, NOT hub status — only a variant listed in hubs[] (with a variant.json hub block, role: hub) is a hub; identity-domain entries carry no consumers and no delegation surface. Added because retiring the soak required registering cross-variant copies that live outside the three hub domains.",
-      "hubs": "hubs[] populated at registry v1.3.0 (batch E⑥, 2026-11-02): per-hub static facts {name, domain, hub_remote (verified against each hub clone's Projects/<hub> origin), capabilities[] = the full capability_enum at registration, minimum_version_policy} for co-security, co-develop, co-design, and co-work — populated so hub-bootstrap.ts and the weekly probe can resolve clone sources and capability declarations from the registry (bootstrap reads hubs[] rows by name first, then falls back to the unique hub_remote across the hub's entries[] rows). Capability declaration here is static (what the hub MAY operate); actual reduction is operational state in the hub's local state file (see static_only)."
+      "identity_domains": "Identity domains (batch E④): domains[] lists the three hub domains first, then the identity domains of non-hub variants that hold registered variant-identity assets. A domain here names an asset-ownership scope, NOT hub status — only a variant listed in hubs[] (with a variant.json hub block, role: hub) is a hub; identity-domain entries carry no consumers and no delegation surface. Added because retiring the soak required registering cross-variant copies that live outside the three hub domains."
     }
   }
 }
