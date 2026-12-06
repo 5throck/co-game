@@ -3,6 +3,7 @@
 All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
+- **[2026-12-06]**: chore(repo): remove the `# >>> country-scoped:KR` block from `.env.sample` (six Korea public-data env keys: DART_API_KEY, LAW_API_OC, KOSIS_API_KEY, DATA_GO_KR_API_KEY, ECOS_API_KEY, KRX_API_KEY, with their description comments) — this project carries no `docs/countries/ACTIVE.md` and is therefore region-neutral, so per `docs/country-profiles.md` and the `country_scoped_assets` registry in `docs/workspace-schema.json` it must not ship another country's credentials; the block was introduced by the 2026-11-30 fleet-hygiene env-sample commit. No functional code change. Design Gate EXEMPT E3.
 - **[2026-12-06]**: chore(upgrade): template sync v0.33.0 (21 file(s) delivered; engine-scaffolded — edit or merge before commit; see templates/CHANGELOG.md v0.33.0)
 
 - **[2026-12-06]**: chore(deps): align the four demo `projects/*/package.json` with the 0.33.0 template TypeScript 7.0.2 pin (project HEAD still carried 5.9.3; the regenerated locks already target 7.0.2).
