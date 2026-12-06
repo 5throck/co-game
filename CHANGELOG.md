@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
+- **[2026-12-06]**: chore(upgrade): template sync v0.33.0 (21 file(s) delivered; engine-scaffolded — edit or merge before commit; see templates/CHANGELOG.md v0.33.0)
+
+- **[2026-12-06]**: chore(deps): align the four demo `projects/*/package.json` with the 0.33.0 template TypeScript 7.0.2 pin (project HEAD still carried 5.9.3; the regenerated locks already target 7.0.2).
+- **[2026-12-06]**: chore(deps): regenerate the four demo `projects/*/bun.lock` on TypeScript 7.0.2 (pacman, portal, bubble-bobble, donkey-kong), matching the Dependabot TS 7.0.2 updates; the 0.33.0 template lock regresses source-map-js/vite versus these project regenerations, so the project locks are kept (template port follows).
 - **[2026-12-05]**: fix(deps): update game Vitest and Vite toolchains and refresh vulnerable nested source-map-js resolutions.
 - **[2026-12-02]**: chore(ci): enable Dependabot version updates via `.github/dependabot.yml` (weekly; one entry per real ecosystem/directory, mirroring the co-export/co-security fleet convention).
 
