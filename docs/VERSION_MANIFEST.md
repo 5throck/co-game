@@ -1,6 +1,6 @@
 # VERSION_MANIFEST.md
 
-**Generated**: 2026-12-07T03:04:42.277Z
+**Generated**: 2026-12-07T03:26:56.111Z
 **Manifest Version**: 1.0
 **Location**: docs/VERSION_MANIFEST.md
 
@@ -153,7 +153,7 @@
 | lifecycle-sync-audit.ts | 1.24.2 | scripts/lifecycle-sync-audit.ts | child_process, crypto, fs, path, process |
 | lint-instructions.ts | 1.0.0 | scripts/lint-instructions.ts | fs, path |
 | md-to-ooxml.ts | 1.2.0 | scripts/md-to-ooxml.ts | fs, path |
-| merge-gate.ts | 1.1.0 | scripts/merge-gate.ts | fs, path |
+| merge-gate.ts | 1.1.1 | scripts/merge-gate.ts | fs, path |
 | migrate-quality-gates.ts | 1.1.3 | scripts/migrate-quality-gates.ts | fs, js-yaml, path |
 | nav-utils.ts | 1.0.1 | scripts/handbook/nav-utils.ts | fs, path |
 | normalize-registry-provenance.ts | 1.2.2 | scripts/normalize-registry-provenance.ts | fs, path |
