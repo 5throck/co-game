@@ -14,7 +14,7 @@ This directory contains variant-specific skills for the `co-game` template.
 | `accessibility-audit` | 1.1.2 | active | pm | 2026-11-27 | — | Promoted from co-design (L2-as-basis per ADR-0068 plan): automated WCAG 2.1 AA audits via axe-core |
 | `agent-lifecycle-manager` | 1.4.0 | active | pm | 2026-11-06 | — | — |
 | `api-documentation` | 1.0.2 | active | pm | 2026-07-19 | — | Promoted from co-work/co-safety duplicate copies — generic REST/GraphQL/SDK documentation generation, not domain-specific |
-| `ci-triage` | 0.2.1 | active | pm | 2026-11-26 | — | CI failure triage and owner routing for scheduled health-check issues |
+| `ci-triage` | 0.2.2 | active | pm | 2026-12-06 | — | CI failure triage and owner routing for scheduled health-check issues |
 | `decision-record` | 1.2.0 | active | pm | 2026-11-27 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
 | `documentation-writing` | 1.0.3 | active | pm | 2026-07-19 | — | Promoted from co-work/co-safety duplicate copies — generic guide/manual/tutorial writing, not domain-specific |
 | `evidence-ledger` | 1.2.0 | active | pm | 2026-11-27 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
@@ -30,14 +30,14 @@ This directory contains variant-specific skills for the `co-game` template.
 | `meeting-facilitation` | 1.6.0 | active | pm | 2026-11-21 | — | Canonical meeting skill; `meeting` is a trigger alias, not a separate skill directory |
 | `platform-command-lifecycle-manager` | 1.1.1 | active | pm | 2026-11-27 | — | Mirrored 2026-09-04 from .claude/skills |
 | `platform-skill-lifecycle-manager` | 1.1.1 | active | pm | 2026-11-27 | — | Mirrored 2026-09-04 from .claude/skills |
-| `project-review` | 1.3.4 | active | pm | 2026-10-08 | — | — |
+| `project-review` | 1.3.5 | active | pm | 2026-12-05 | — | — |
 | `research-analysis` | 1.0.2 | active | pm | 2026-07-19 | — | Promoted from co-work/co-safety duplicate copies — generic research synthesis and evidence gathering, not domain-specific |
 | `script-lifecycle-manager` | 1.2.3 | active | pm | 2026-11-26 | — | — |
 | `security-scan` | 1.3.0 | active | pm | 2026-11-04 | — | Reassigned from security-expert — not defined in templates/common/agents/ or any variant, caused orphan on every propagated variant |
 | `skill-lifecycle-manager` | 1.5.2 | active | pm | 2026-11-27 | — | — |
 | `source-command-commit-push-pr` | 1.0.3 | active | pm | — | — | Redirects commit+push+PR requests to /sync (mirrored 2026-09-04 from .claude/skills) |
 | `standup-synthesizer` | 1.1.0 | active | pm | 2026-11-06 | — | Daily standup digest synthesizer aggregating commits, issues, PRs, and blockers |
-| `sync` | 1.11.1 | active | automation-engineer | 2026-12-03 | — | Full project sync pipeline — lifecycle, audit, publish, commit, push, PR. Reassigned from lifecycle-manager — same orphan cause as security-scan |
+| `sync` | 1.12.0 | active | automation-engineer | 2026-12-06 | — | Full project sync pipeline — lifecycle, audit, publish, commit, push, PR. Reassigned from lifecycle-manager — same orphan cause as security-scan |
 | `team-builder` | 1.2.0 | active | pm | 2026-10-26 | — | — |
 | `token-usage-lint` | 1.1.0 | active | pm | 2026-09-06 | — | Promoted from co-design: token SSOT compliance lint; delegates to scripts/design-lint.ts (L0+L1) |
 | `translate` | 1.0.3 | active | pm | 2026-08-24 | — | — |
@@ -46,7 +46,7 @@ This directory contains variant-specific skills for the `co-game` template.
 | `zod-contract-gate` | 1.0.3 | active | contract-gate-engineer | 2026-11-12 | — | Defines Zod runtime schema validation patterns and contract safety rules |
 | `design-foundation` | 1.1.1 | active | design-system-lead | 2026-11-12 | — | — |
 | `service-design` | 1.1.0 | active | pm | 2026-09-27 | — | — |
-| `delegate-to-hub` | 1.1.0 | active | pm | 2026-11-02 | — | — |
+| `delegate-to-hub` | 1.2.0 | active | pm | 2026-12-06 | — | — |
 
 
 All other skills are inherited from `templates/common/skills/`. See the shared skills index for available platform-neutral skills.

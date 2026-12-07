@@ -3,6 +3,8 @@
 All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
+- **[2026-12-08]**: chore(upgrade): template sync v0.33.1 + R4 readiness dispositions — **keep-project** re-accepted for the four demo dependency pairs (`projects/{pacman,portal,bubble-bobble,donkey-kong}/{package.json,bun.lock}`): lockfiles are generated project state, the project deliberately regenerated them on 2026-12-06 (see that entry — template locks regressed source-map-js/vite then, and the project locks carry the `libc` platform selectors the template's lack), and `package.json` must move with its lock, so both stay pinned at vite 8.4.0 until the project's next dependency refresh. `bun.lock` is not template content and no template-level build depends on it. **adopt-template** `.env.sample` (region-neutral project, no project-only env keys). Design Gate: EXEMPT E5 (engine-scaffolded template sync).
+
 - **[2026-12-06]**: chore(repo): remove the `# >>> country-scoped:KR` block from `.env.sample` (six Korea public-data env keys: DART_API_KEY, LAW_API_OC, KOSIS_API_KEY, DATA_GO_KR_API_KEY, ECOS_API_KEY, KRX_API_KEY, with their description comments) — this project carries no `docs/countries/ACTIVE.md` and is therefore region-neutral, so per `docs/country-profiles.md` and the `country_scoped_assets` registry in `docs/workspace-schema.json` it must not ship another country's credentials; the block was introduced by the 2026-11-30 fleet-hygiene env-sample commit. No functional code change. Design Gate EXEMPT E3.
 - **[2026-12-06]**: chore(upgrade): template sync v0.33.0 (21 file(s) delivered; engine-scaffolded — edit or merge before commit; see templates/CHANGELOG.md v0.33.0)
 
