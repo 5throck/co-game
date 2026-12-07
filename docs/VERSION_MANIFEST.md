@@ -1,6 +1,6 @@
 # VERSION_MANIFEST.md
 
-**Generated**: 2026-12-06T11:06:48.484Z
+**Generated**: 2026-12-07T00:54:25.215Z
 **Manifest Version**: 1.0
 **Location**: docs/VERSION_MANIFEST.md
 
@@ -10,7 +10,7 @@
 
 - **Agents**: 17
 - **Skills**: 42
-- **Scripts**: 107 *(top-level CLI scripts; library/helper modules under `scripts/lib/`, `scripts/helpers/`, `scripts/hooks/`, and `scripts/validators/` plus experiment files under `scripts/experiments/` are excluded here — `scripts/SCRIPTS.md` is the full registry)*
+- **Scripts**: 108 *(top-level CLI scripts; library/helper modules under `scripts/lib/`, `scripts/helpers/`, `scripts/hooks/`, and `scripts/validators/` plus experiment files under `scripts/experiments/` are excluded here — `scripts/SCRIPTS.md` is the full registry)*
 - **Commands**: 8
 
 ---
@@ -106,6 +106,7 @@
 | archive-memory.ts | 1.2.0 | scripts/archive-memory.ts | fs, path |
 | audit-variant.ts | 1.0.0 | scripts/audit-variant.ts | child_process, fs |
 | audit.ts | 2.76.0 | scripts/audit.ts | bun, child_process, crypto, fs, os, path, url |
+| battery.ts | 1.2.0 | scripts/battery.ts | crypto, fs, path |
 | bootstrap-stages.ts | 1.1.1 | scripts/bootstrap-stages.ts | fs, js-yaml, path |
 | build-search-index.ts | 1.0.0 | scripts/handbook/build-search-index.ts | fs, path |
 | bundle-html.ts | 1.0.1 | scripts/co-game/bundle-html.ts | fs, path |
