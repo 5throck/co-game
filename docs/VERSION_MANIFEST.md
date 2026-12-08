@@ -1,6 +1,6 @@
 # VERSION_MANIFEST.md
 
-**Generated**: 2026-12-07T18:36:30.257Z
+**Generated**: 2026-12-07T23:52:11.163Z
 **Manifest Version**: 1.0
 **Location**: docs/VERSION_MANIFEST.md
 
@@ -29,7 +29,7 @@
 | game-designer | agents/game-designer.md | high | claude-opus-5-5 | 2026-11-10 |
 | game-developer | agents/game-developer.md | low | claude-haiku-5-5 | 2026-11-10 |
 | i18n-specialist | agents/i18n-specialist.md | medium | claude-sonnet-5-5 | 2026-11-10 |
-| pm | agents/pm.md | medium | inherit | 2026-12-04 |
+| pm | agents/pm.md | medium | inherit | 2026-12-07 |
 | puzzle-designer | agents/puzzle-designer.md | high | claude-opus-5-5 | 2026-11-10 |
 | security-monitor | agents/security-monitor.md | medium | claude-sonnet-5-5 | 2026-11-10 |
 | sound-designer | agents/sound-designer.md | medium | claude-sonnet-5-5 | 2026-11-10 |
