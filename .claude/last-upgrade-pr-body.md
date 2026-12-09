@@ -3,26 +3,23 @@
 Auto-composed from `.claude/last-upgrade-delivery.json` at delivery time — this body describes exactly the merged content.
 
 - Variant: co-game
-- Template: 0.33.0 → 0.33.1
-- Delivered: 61 file(s) at 2026-12-07T18:35:56.567Z
+- Template: 0.33.1 → 0.34.0
+- Delivered: 51 file(s) at 2026-12-09T07:39:54.440Z
 
 ### Delivery footprint
 
-- scripts/ — 21 file(s)
-- (root) — 6 file(s)
-- docs/ — 6 file(s)
-- .agents/ — 5 file(s)
-- skills/ — 5 file(s)
-- .claude/ — 4 file(s)
-- .codex/ — 4 file(s)
-- .gemini/ — 4 file(s)
-- .hermes/ — 4 file(s)
+- projects/ — 18 file(s)
+- scripts/ — 15 file(s)
+- docs/ — 8 file(s)
+- schemas/ — 6 file(s)
+- .gemini/ — 1 file(s)
 - .github/ — 1 file(s)
-- agents/ — 1 file(s)
+- (root) — 1 file(s)
+- tests/ — 1 file(s)
 
 ### Decisions
 
-- INFO: 179 / WARN: 112 / ERROR: 0
+- INFO: 191 / WARN: 110 / ERROR: 0
 
 **Accepted project divergence (WARN; not delivered, baseline unchanged):**
 - `projects/pacman/bun.lock` — not delivered; baseline unchanged
