@@ -247,7 +247,7 @@ Key rules:
 
 ---
 
-*co-game.context.md version: 2.0 — updated for game development project*
+*co-game.context.md version: 2.1*
 
 ## Template Provenance
 
