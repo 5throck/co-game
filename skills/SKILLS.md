@@ -21,7 +21,7 @@ This directory contains variant-specific skills for the `co-game` template.
 | `explain-me` | 1.0.1 | experimental | pm | 2026-08-03 | — | Single-file interactive HTML report generation. Inspired by beret21/reportme (MIT). Korean loanword data in references/loanword-refinements.json |
 | `finishing-a-development-branch` | 1.1.1 | active | pm | 2026-11-27 | — | Workspace override — redirects branch completion to /sync (mirrored 2026-09-04 from .claude/skills) |
 | `gateguard` | 1.0.2 | active | pm | 2026-08-01 | — | Pre-edit fact-forcing quality gate — investigate importers, schemas, scope constraints before editing (Hook-Prompt-Skill 3-layer enforcement) |
-| `handbook` | 0.6.2 | active | pm | 2026-09-20 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
+| `handbook` | 0.8.0 | active | pm | 2026-12-14 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
 | `handbook-sync-audit` | 1.0.5 | active | pm | 2026-08-29 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
 | `i18n-audit` | 1.0.2 | active | i18n-specialist | 2026-11-19 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
 | `i18n-formatting` | 1.0.1 | active | i18n-specialist | 2026-08-24 | — | Delivered by template upgrade v0.6.0 (no SSOT index row) |
@@ -37,7 +37,7 @@ This directory contains variant-specific skills for the `co-game` template.
 | `skill-lifecycle-manager` | 1.5.2 | active | pm | 2026-11-27 | — | — |
 | `source-command-commit-push-pr` | 1.0.3 | active | pm | — | — | Redirects commit+push+PR requests to /sync (mirrored 2026-09-04 from .claude/skills) |
 | `standup-synthesizer` | 1.1.0 | active | pm | 2026-11-06 | — | Daily standup digest synthesizer aggregating commits, issues, PRs, and blockers |
-| `sync` | 1.12.0 | active | automation-engineer | 2026-12-06 | — | Full project sync pipeline — lifecycle, audit, publish, commit, push, PR. Reassigned from lifecycle-manager — same orphan cause as security-scan |
+| `sync` | 1.13.2 | active | automation-engineer | 2026-12-14 | — | Full project sync pipeline — lifecycle, audit, publish, commit, push, PR. Reassigned from lifecycle-manager — same orphan cause as security-scan |
 | `team-builder` | 1.2.0 | active | pm | 2026-10-26 | — | — |
 | `token-usage-lint` | 1.1.0 | active | pm | 2026-09-06 | — | Promoted from co-design: token SSOT compliance lint; delegates to scripts/design-lint.ts (L0+L1) |
 | `translate` | 1.0.3 | active | pm | 2026-08-24 | — | — |
