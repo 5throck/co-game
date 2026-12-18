@@ -44,7 +44,7 @@ This directory contains variant-specific skills for the `co-game` template.
 | `ui-ux-design-intelligence` | 1.0.1 | active | pm | 2026-09-06 | — | Promoted from co-design: component design, visual hierarchy, WCAG checklist; enabled by design-foundation |
 | `update-bun-packages` | 1.3.1 | active | pm | 2026-09-09 | — | Owns Bun dependency updates and root/common/variant alignment via sync-template-deps.ts --apply |
 | `zod-contract-gate` | 1.0.3 | active | contract-gate-engineer | 2026-11-12 | — | Defines Zod runtime schema validation patterns and contract safety rules |
-| `design-foundation` | 1.1.1 | active | design-system-lead | 2026-11-12 | — | — |
+| `design-foundation` | 1.2.0 | active | design-system-lead | 2026-12-16 | — | — |
 | `service-design` | 1.1.0 | active | pm | 2026-09-27 | — | — |
 | `delegate-to-hub` | 1.2.0 | active | pm | 2026-12-06 | — | — |
 

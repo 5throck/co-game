@@ -4,6 +4,7 @@
 
 | Date | Summary |
 |------|---------|
+| [2026-12-18](2026-12-18.md) | docs(skills): workspace sync (19 files) |
 | [2026-12-17](2026-12-17.md) | fix(hooks): dedupe settings hooks and resolve commands through project dir |
 | [2026-12-16](2026-12-16.md) | docs(skills): workspace sync (187 files) |
 | [2026-12-15](2026-12-15.md) | chore(scripts): deterministic VERSION_MANIFEST generator (1.15.0) |
