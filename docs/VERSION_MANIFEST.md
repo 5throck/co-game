@@ -52,7 +52,7 @@
 | code-review | 1.1.0 | active | skills/code-review/SKILL.md | workspace | code review, review pr, evaluate code, check code quality, pull request review, code inspection | pm |
 | decision-record | 1.2.0 | active | skills/decision-record/SKILL.md | workspace | decision record, record a gate ruling, go/no-go decision, escalation decision, record a decision | pm |
 | delegate-to-hub | 1.2.0 | active | skills/delegate-to-hub/SKILL.md | workspace | delegate to hub, delegation ticket, hub delegation, escalate to hub, file delegation, change request, change-request approval, approve scope change | pm |
-| design-foundation | 1.1.1 | active | skills/design-foundation/SKILL.md | workspace | design foundation, design principles, design guide, design tokens setup, design decision record | design-system-lead |
+| design-foundation | 1.2.0 | active | skills/design-foundation/SKILL.md | workspace | design foundation, design principles, design guide, design tokens setup, design decision record | design-system-lead |
 | documentation-writing | 1.0.3 | active | skills/documentation-writing/SKILL.md | workspace | write documentation, create guide, draft communication, write manual, create tutorial, documentation, technical writing | pm |
 | evidence-ledger | 1.2.0 | active | skills/evidence-ledger/SKILL.md | workspace | evidence ledger, citation ledger, ledger row, claim-to-source trace, supersede a ledger row | pm |
 | explain-me | 1.0.1 | experimental | skills/explain-me/SKILL.md | workspace | /explain-me, /reportme, make a report, create report, explain this topic | pm |
@@ -134,8 +134,8 @@
 | deploy-handbook.ts | 1.1.2 | scripts/handbook/deploy-handbook.ts | child_process, fs, path |
 | deploy-readme-patch.test.ts | 1.0.2 | scripts/tests/deploy-readme-patch.test.ts | bun:test, fs, os, path |
 | design-lint.ts | 2.6.1 | scripts/design-lint.ts | fs, path |
-| detect-backport.ts | 1.0.0 | scripts/detect-backport.ts | child_process, crypto, fs, path |
-| dev-sync.ts | 1.67.1 | scripts/dev-sync.ts | bun, crypto, fs, path |
+| detect-backport.ts | 1.0.1 | scripts/detect-backport.ts | child_process, crypto, fs, path |
+| dev-sync.ts | 1.67.2 | scripts/dev-sync.ts | bun, crypto, fs, path |
 | dispatch-parallel.ts | 1.1.2 | scripts/dispatch-parallel.ts | N/A |
 | dispatch-serial.ts | 1.2.0 | scripts/dispatch-serial.ts | fs, path, url |
 | dispatch.ts | 1.2.0 | scripts/dispatch.ts | fs, path |
@@ -147,12 +147,12 @@
 | generate-raci.ts | 1.2.1 | scripts/generate-raci.ts | fs, js-yaml, path |
 | generate-skill-graph.ts | 2.3.2 | scripts/generate-skill-graph.ts | child_process, fs, path, url |
 | generate-skill-lifecycle-records.ts | 1.5.0 | scripts/generate-skill-lifecycle-records.ts | fs, js-yaml, path, url |
-| generate-version-manifest.ts | 1.15.0 | scripts/generate-version-manifest.ts | bun, child_process, fs, module, path |
+| generate-version-manifest.ts | 1.16.0 | scripts/generate-version-manifest.ts | bun, child_process, fs, module, path |
 | graph-delta-log.ts | 1.1.1 | scripts/graph-delta-log.ts | child_process, fs, path, url |
 | handbook-doctor.ts | 1.1.0 | scripts/handbook/handbook-doctor.ts | fs, path |
 | handbook-mobile-drawer.test.ts | 1.2.1 | scripts/tests/handbook-mobile-drawer.test.ts | bun:test, fs, os, path |
 | handbook-sync-audit.ts | 1.0.1 | scripts/handbook/handbook-sync-audit.ts | fs, path |
-| lifecycle-sync-audit.ts | 1.27.1 | scripts/lifecycle-sync-audit.ts | child_process, crypto, fs, path, process |
+| lifecycle-sync-audit.ts | 1.27.2 | scripts/lifecycle-sync-audit.ts | child_process, crypto, fs, path, process |
 | lint-instructions.ts | 1.0.0 | scripts/lint-instructions.ts | fs, path |
 | md-to-ooxml.ts | 1.2.0 | scripts/md-to-ooxml.ts | fs, path |
 | merge-gate.ts | 1.8.1 | scripts/merge-gate.ts | child_process, fs, path |
@@ -232,7 +232,7 @@
 
 - **Commands with parity (gemini mirror)**: 8 / 8
 - **Commands with codex prompts mapping**: 8 / 8
-- **Skills in all four mirrors**: 0 / 42
+- **Skills in all four mirrors**: 42 / 42
 - **Skills in claude+gemini only (both)**: 0 / 42 (common-template skills are parity-exempt)
 
 ---
