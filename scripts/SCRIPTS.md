@@ -69,11 +69,11 @@ bun run <alias>                     # via package.json alias (preferred for CI)
 | `analyze-git-history.ts` | L0 | 1.0.2 | active | —| —| L0+L1 | —|
 | `archive-memory.ts` | L0 | 1.3.0 | active | —| —| L0+L1 | —|
 | `audit-variant.ts` | L3 | 1.0.0 | active | Variant audit hook (co-game, ADR-0044 / audit.ts §27): FAILs when tracked files carry machine-local absolute paths (graft issue #1048 re-bake guard); WARNs when the untracked `.claude/helpers/graft.local.json` override is absent. | —| L3 | — |
-| `audit.ts` | L0 | 2.82.0 | active | —| —| L0+L1 | —|
+| `audit.ts` | L0 | 2.83.0 | active | —| —| L0+L1 | —|
 | `cleanup-completed-md.ts` | L0 | 1.1.0 | active | —| —| L0+L1 | —|
 | `clear-pm-approval.ts` | L0 | 1.0.0 | active | —| —| L0+L1 | —|
 | `compile-tokens.ts` | L0 | 1.3.0 | active | —| —| L0+L1 | —|
-| `dev-sync.ts` | L0 | 1.67.4 | active | —| —| L0+L1 | —|
+| `dev-sync.ts` | L0 | 1.67.5 | active | —| —| L0+L1 | —|
 | `dispatch-parallel.ts` | L0 | 1.1.2 | active | —| —| L0+L1 | —|
 | `dispatch-serial.ts` | L0 | 1.2.0 | active | —| —| L0+L1 | —|
 | `dispatch.ts` | L0 | 1.2.0 | active | —| —| L0+L1 | —|
@@ -160,7 +160,7 @@ bun run <alias>                     # via package.json alias (preferred for CI)
 | `validate-pm-extends.ts` | L0 | 0.3.2 | active | —| —| L0+L1 | —|
 | `resolve-variants.ts` | L0 | 1.0.3 | active | —| —| L0+L1 | —|
 | `validate-variant-readiness.ts` | L0 | 3.0.1 | active | —| —| L0+L1 | —|
-| `validate-templates.ts` | L0 | 1.96.0 | active | —| —| L0+L1 | —|
+| `validate-templates.ts` | L0 | 1.97.0 | active | —| —| L0+L1 | —|
 | `helpers/upgrade-versions.ts` | L0+L1 | 1.3.0 | active | —| —| L0+L1 | —|
 | `typecheck.ts` | L0 | 1.2.0 | active | —| —| L0+L1 | —|
 | `lib/local-date.ts` | L0 | 1.0.0 | active | —| —| L0+L1 | —|
@@ -174,7 +174,7 @@ bun run <alias>                     # via package.json alias (preferred for CI)
 | `lib/variant-overlay-guard.ts` | L0 | 1.0.1 | active | —| —| L0+L1 | —|
 | `lib/platform-mirror-freshness.ts` | L0 | 1.1.0 | active | Pure platform-skill-mirror vs skills/ SSOT version comparison for the platform-mirror-freshness check (T-20260916-008) | —| L0+L1 | —|
 | `helpers/rollback-partial-project.ts` | L0 | 1.1.0 | active | —| —| L0+L1 | —|
-| `helpers/scaffold-markers.ts` | L0 | 1.11.1 | active | Shared scaffold marker constants + (marker→source) mapping + delivery-tree derivations + transient test-fixture predicate (T-20260916-001) | —| L0+L1 | —|
+| `helpers/scaffold-markers.ts` | L0 | 1.12.0 | active | Shared scaffold marker constants + (marker→source) mapping + delivery-tree derivations + transient test-fixture predicate (T-20260916-001) | —| L0+L1 | —|
 | `migrate-quality-gates.ts` | L0 | 1.1.3 | active | Convert quality_gates prose entries to decision gates; automate classification (GATE vs INVARIANT vs MANUAL), YAML output, procedure schema updates, and _output-types.yaml enrichment (ADR-0083 P5); decider_agent derived from stage owner_agent, not procedure owner_agent | —| L0+L1 | —|
 | `generate-raci.ts` | L0 | 1.2.1 | active | RACI matrix generator per ADR-0083 P4, ADR-0084 §3.4; derives A/R from procedures, accepts explicit C/I; loads governance/_human-roles.yaml when present; emits actor_types map when registry exists; sets schema_version: "1.1" for registries | —| L0+L1 | —|
 | `validate-raci.ts` | L0 | 1.2.1 | active | RACI validation per ADR-0083 DEG-R-01..05 + ADR-0084 DEG-R-06/07; DEG-R-06: human-accountable must match gate; DEG-R-07: actor_types key set must equal R/A/C/I union | —| L0+L1 | —|
@@ -273,7 +273,7 @@ bun run <alias>                     # via package.json alias (preferred for CI)
 | `handbook/migrate-sidebar-drawer.ts` | L0 | 1.0.0 | active | — | — | common | — |
 | `helpers/context-current-state.ts` | L0+L1 | 1.0.0 | active | v1.0.0 (2026-12-14, context-document current-state rule): pure detection of dated history masquerading as current-state prose in context documents — dated implementation logs, numbered Wave N markers, post-Wave notes, dated wave markers, and legacy multi-version footers (`previous:` chains or a `— description`); `wave systems` and number-free prose never match. Plus parseContextVersionFooter/bumpContextFooterVersion (accepts the legacy footer form, writes the single-line `*context.md version: X.Y*` form). Consumed by validate-templates.ts CN-01 (template tree), audit.ts (fleet projects, WARN), and promote-context-section.ts (footer bump). Unit-pinned by tests/unit/context-current-state.test.ts. | — | L0+L1 | — |
 | `tests/handbook-mobile-drawer.test.ts` | L0 | 1.2.1 | active | — | — | common | — |
-| `lib/ai-governance.ts` | L0 | 1.0.1 | active | v1.0.1 (2026-12-19): biome formatting only — no behavior change. Prior: v1.0.0 (2026-12-19, design docs/designs/2026-12-19-ai-governance-and-audit-design.md): schema-driven AI governance assessment parser/validator (schema SSOT enums/IDs/risk triggers; scope/subject/domain/control validation, evidence path/ref, template-only delegated_to_project, risk-tier derivation, freshness, high-risk human legal review; renderAssessmentSeed). | — | L0+L1 | — |
+| `lib/ai-governance.ts` | L0 | 1.0.2 | active | v1.0.1 (2026-12-19): biome formatting only — no behavior change. Prior: v1.0.0 (2026-12-19, design docs/designs/2026-12-19-ai-governance-and-audit-design.md): schema-driven AI governance assessment parser/validator (schema SSOT enums/IDs/risk triggers; scope/subject/domain/control validation, evidence path/ref, template-only delegated_to_project, risk-tier derivation, freshness, high-risk human legal review; renderAssessmentSeed). | — | L0+L1 | — |
 
 ---
 
