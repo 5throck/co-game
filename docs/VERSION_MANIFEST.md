@@ -19,23 +19,23 @@
 
 | Name | File | Tier | Model | Last Modified |
 |------|------|------|-------|---------------|
-| arcade-designer | agents/arcade-designer.md | high | claude-opus-5-5 | 2026-11-10 |
-| architect | agents/architect.md | high | claude-opus-5-5 | 2026-12-04 |
-| automation-engineer | agents/automation-engineer.md | medium | claude-sonnet-5-5 | 2026-11-18 |
-| contract-gate-engineer | agents/contract-gate-engineer.md | medium | claude-sonnet-5-5 | 2026-11-18 |
-| design-system-lead | agents/design-system-lead.md | medium | claude-sonnet-5-5 | 2026-11-18 |
-| designer | agents/designer.md | medium | claude-sonnet-5-5 | 2026-11-10 |
-| game-debugger | agents/game-debugger.md | medium | claude-sonnet-5-5 | 2026-11-10 |
-| game-designer | agents/game-designer.md | high | claude-opus-5-5 | 2026-11-10 |
+| arcade-designer | agents/arcade-designer.md | high | claude-opus-5-6 | 2026-11-10 |
+| architect | agents/architect.md | high | claude-opus-5-6 | 2026-12-04 |
+| automation-engineer | agents/automation-engineer.md | medium | claude-sonnet-5-6 | 2026-11-18 |
+| contract-gate-engineer | agents/contract-gate-engineer.md | medium | claude-sonnet-5-6 | 2026-11-18 |
+| design-system-lead | agents/design-system-lead.md | medium | claude-sonnet-5-6 | 2026-11-18 |
+| designer | agents/designer.md | medium | claude-sonnet-5-6 | 2026-11-10 |
+| game-debugger | agents/game-debugger.md | medium | claude-sonnet-5-6 | 2026-11-10 |
+| game-designer | agents/game-designer.md | high | claude-opus-5-6 | 2026-11-10 |
 | game-developer | agents/game-developer.md | low | claude-haiku-5-5 | 2026-11-10 |
-| i18n-specialist | agents/i18n-specialist.md | medium | claude-sonnet-5-5 | 2026-11-10 |
+| i18n-specialist | agents/i18n-specialist.md | medium | claude-sonnet-5-6 | 2026-11-10 |
 | pm | agents/pm.md | medium | inherit | 2026-12-21 |
-| puzzle-designer | agents/puzzle-designer.md | high | claude-opus-5-5 | 2026-11-10 |
-| security-monitor | agents/security-monitor.md | medium | claude-sonnet-5-5 | 2026-11-10 |
-| sound-designer | agents/sound-designer.md | medium | claude-sonnet-5-5 | 2026-11-10 |
+| puzzle-designer | agents/puzzle-designer.md | high | claude-opus-5-6 | 2026-11-10 |
+| security-monitor | agents/security-monitor.md | medium | claude-sonnet-5-6 | 2026-11-10 |
+| sound-designer | agents/sound-designer.md | medium | claude-sonnet-5-6 | 2026-11-10 |
 | stack-setup | agents/stack-setup.md | low | claude-haiku-5-5 | 2026-11-10 |
-| test-runner | agents/test-runner.md | medium | claude-sonnet-5-5 | 2026-12-04 |
-| visual-artist | agents/visual-artist.md | medium | claude-sonnet-5-5 | 2026-11-10 |
+| test-runner | agents/test-runner.md | medium | claude-sonnet-5-6 | 2026-12-04 |
+| visual-artist | agents/visual-artist.md | medium | claude-sonnet-5-6 | 2026-11-10 |
 
 ---
 
