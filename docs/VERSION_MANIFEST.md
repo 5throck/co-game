@@ -9,8 +9,8 @@
 ## Summary
 
 - **Agents**: 17
-- **Skills**: 42
-- **Scripts**: 113 *(top-level CLI scripts; library/helper modules under `scripts/lib/`, `scripts/helpers/`, `scripts/hooks/`, and `scripts/validators/` plus experiment files under `scripts/experiments/` are excluded here — `scripts/SCRIPTS.md` is the full registry)*
+- **Skills**: 43
+- **Scripts**: 114 *(top-level CLI scripts; library/helper modules under `scripts/lib/`, `scripts/helpers/`, `scripts/hooks/`, and `scripts/validators/` plus experiment files under `scripts/experiments/` are excluded here — `scripts/SCRIPTS.md` is the full registry)*
 - **Commands**: 8
 
 ---
@@ -29,7 +29,7 @@
 | game-designer | agents/game-designer.md | high | claude-opus-5-6 | 2026-11-10 |
 | game-developer | agents/game-developer.md | low | claude-haiku-5-5 | 2026-11-10 |
 | i18n-specialist | agents/i18n-specialist.md | medium | claude-sonnet-5-6 | 2026-11-10 |
-| pm | agents/pm.md | medium | inherit | 2026-12-21 |
+| pm | agents/pm.md | medium | inherit | 2026-12-25 |
 | puzzle-designer | agents/puzzle-designer.md | high | claude-opus-5-6 | 2026-11-10 |
 | security-monitor | agents/security-monitor.md | medium | claude-sonnet-5-6 | 2026-11-10 |
 | sound-designer | agents/sound-designer.md | medium | claude-sonnet-5-6 | 2026-11-10 |
@@ -66,6 +66,7 @@
 | i18n-layout | 1.1.1 | active | skills/i18n-layout/SKILL.md | workspace | character encoding, RTL, bidi, font selection, CRLF, BOM | i18n-specialist |
 | i18n-locale-config | 1.0.1 | active | skills/i18n-locale-config/SKILL.md | workspace | locale config, locale code, BCP 47, collation, collation order, timezone | i18n-specialist |
 | meeting-facilitation | 1.6.0 | active | skills/meeting-facilitation/SKILL.md | workspace | meeting, agent discussion, collaborative decision, multi-agent coordination, facilitate meeting | pm |
+| org-readiness-assessment | 2.0.0 | active | skills/org-readiness-assessment/SKILL.md | workspace | organizational readiness, change readiness, change capacity, readiness assessment, transformation readiness | pm |
 | platform-command-lifecycle-manager | 1.1.1 | active | skills/platform-command-lifecycle-manager/SKILL.md | workspace | create platform command, new .claude command, new .gemini command, platform command lifecycle, command parity, propagate command | pm |
 | platform-skill-lifecycle-manager | 1.1.1 | active | skills/platform-skill-lifecycle-manager/SKILL.md | workspace | create platform skill, new .claude skill, new .gemini skill, platform skill version, platform skill lifecycle, update platform skill | pm |
 | project-review | 1.3.5 | active | skills/project-review/SKILL.md | workspace | project review, review project, audit project, quality review | pm |
@@ -140,7 +141,7 @@
 | dispatch-serial.ts | 1.2.0 | scripts/dispatch-serial.ts | fs, path, url |
 | dispatch.ts | 1.2.0 | scripts/dispatch.ts | fs, path |
 | evidence-backport-scan.ts | 1.4.0 | scripts/evidence-backport-scan.ts | child_process, fs, path |
-| external-deps.ts | 1.3.0 | scripts/external-deps.ts | child_process, fs, path |
+| external-deps.ts | 1.3.1 | scripts/external-deps.ts | child_process, fs, path |
 | extract-copycode.ts | 1.0.0 | scripts/handbook/extract-copycode.ts | fs, path |
 | gen-pr-body.ts | 1.2.1 | scripts/gen-pr-body.ts | bun, fs |
 | generate-ide-rules.ts | 1.0.1 | scripts/generate-ide-rules.ts | fs, path |
@@ -175,6 +176,7 @@
 | skill-session-review.ts | 1.5.2 | scripts/skill-session-review.ts | bun, fs, path |
 | spec-register.ts | 1.7.0 | scripts/spec-register.ts | fs, path |
 | sync-agent-mirrors.ts | 1.4.1 | scripts/sync-agent-mirrors.ts | fs, path, url |
+| sync-disclaimer.ts | 1.0.0 | scripts/sync-disclaimer.ts | crypto, fs, path |
 | sync-md.ts | 1.4.1 | scripts/sync-md.ts | N/A |
 | sync-skill-status.ts | 1.1.0 | scripts/sync-skill-status.ts | child_process, fs, path, process |
 | sync-skills.ts | 1.12.0 | scripts/sync-skills.ts | fs, path |
@@ -199,8 +201,8 @@
 | validate-raci.ts | 1.2.1 | scripts/validate-raci.ts | fs, js-yaml, path |
 | validate-skills.ts | 1.5.2 | scripts/validate-skills.ts | fs, path, process |
 | validate-surface-registry.ts | 1.1.3 | scripts/validate-surface-registry.ts | fs, path |
-| validate-templates.ts | 1.102.1 | scripts/validate-templates.ts | child_process, crypto, fs, js-yaml, path, url |
-| validate-variant-readiness.ts | 3.1.0 | scripts/validate-variant-readiness.ts | child_process, fs, path |
+| validate-templates.ts | 1.103.0 | scripts/validate-templates.ts | child_process, crypto, fs, js-yaml, path, url |
+| validate-variant-readiness.ts | 3.2.0 | scripts/validate-variant-readiness.ts | child_process, fs, path |
 | verify-agent-deliverables.ts | 1.0.1 | scripts/verify-agent-deliverables.ts | fs |
 | verify-memory.ts | 1.5.0 | scripts/verify-memory.ts | fs, path |
 | verify-platform-lifecycle.ts | 1.6.2 | scripts/verify-platform-lifecycle.ts | fs, path |
@@ -232,8 +234,8 @@
 
 - **Commands with parity (gemini mirror)**: 8 / 8
 - **Commands with codex prompts mapping**: 8 / 8
-- **Skills in all four mirrors**: 42 / 42
-- **Skills in claude+gemini only (both)**: 0 / 42 (common-template skills are parity-exempt)
+- **Skills in all four mirrors**: 43 / 43
+- **Skills in claude+gemini only (both)**: 0 / 43 (common-template skills are parity-exempt)
 
 ---
 

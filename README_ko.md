@@ -1,6 +1,6 @@
 ---
 sync_version: 1
-translated_from_hash: c4604ca632fd39edb950452d6c471e1eaf4a43ba5100b458234abfcb661d7492
+translated_from_hash: 705eb52e812431f1e7c0215784f6962295edf934a3e90082d696795ed60bc8d5
 lang: ko
 lang_reason: source-material
 ---
@@ -217,3 +217,19 @@ Vanilla TypeScript 기반 HTML5 Canvas 게임 개발을 위한 variant입니다.
 ---
 
 *최근 업데이트: 2026-11-29*
+
+<!-- COMMON-DISCLAIMER:START sha256=f8cbf02cb27e -->
+### 책임과 면책 안내
+
+여기에서 사용하는 워크스페이스 템플릿은 도구입니다. 결과물은 의사 결정을 돕는 자료이며, 전문 자문이 아닙니다.
+
+다음 사항의 책임은 템플릿을 도입한 개인이나 회사에 있습니다.
+
+- 템플릿과 결과물을 사용하는 방식
+- 데이터의 수집, 보관, 처리, 공유
+- 적용되는 법령과 규정의 준수
+- 활동에 필요한 인허가
+- 결과물을 참고했는지와 관계없이 내리는 모든 결정
+
+보증과 책임 조건은 LICENSE 파일에 있습니다.
+<!-- COMMON-DISCLAIMER:END -->

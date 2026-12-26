@@ -47,6 +47,7 @@ This directory contains variant-specific skills for the `co-game` template.
 | `design-foundation` | 1.2.0 | active | design-system-lead | 2026-12-16 | — | — |
 | `service-design` | 1.1.0 | active | pm | 2026-09-27 | — | — |
 | `delegate-to-hub` | 1.2.0 | active | pm | 2026-12-06 | — | — |
+| `org-readiness-assessment` | 2.0.0 | active | pm | 2026-12-26 | — | — |
 
 
 All other skills are inherited from `templates/common/skills/`. See the shared skills index for available platform-neutral skills.
