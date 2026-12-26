@@ -32,6 +32,7 @@
 | `root/i18n-layout` | L3 | 1.1.1 | root/i18n-specialist | — | — | — | — |
 | `root/i18n-locale-config` | L3 | 1.0.1 | root/i18n-specialist | — | — | — | — |
 | `root/meeting-facilitation` | L3 | 1.6.0 | — | — | — | — | — |
+| `root/org-readiness-assessment` | L3 | 2.0.0 | — | — | — | — | readiness-scores, capability-gap-analysis, change-mgmt-cost-estimates |
 | `root/platform-command-lifecycle-manager` | L3 | 1.1.1 | — | — | — | — | — |
 | `root/platform-skill-lifecycle-manager` | L3 | 1.1.1 | — | — | — | — | — |
 | `root/project-review` | L3 | 1.3.5 | — | — | — | — | — |
@@ -106,7 +107,7 @@ None — every capability has a single content hash.
 
 ## Skills Without `used_by` (G6)
 
-27 skill nodes have no `used_by` edge (no agent `required_skills` / manifest `used_by_agents` entry).
+28 skill nodes have no `used_by` edge (no agent `required_skills` / manifest `used_by_agents` entry).
 
 ### Suggested `required_by` agents (E4, report-only)
 
@@ -122,4 +123,4 @@ Inferred from procedure steps that cite the skill and are owned via `step_by_age
 Joined from memory `## Skills Used` sections (names resolve via capability); reference date = newest memory log (2026-12-26), window 90 days. Skill nodes with usage: 0.
 
 - **used-but-unlinked** (usage > 0, no `used_by`) (0): —
-- **unused** (0 sessions in 90 days) (42): root/accessibility-audit, root/agent-lifecycle-manager, root/api-documentation, root/arcade-physics, root/ci-triage, root/code-review, root/decision-record, root/delegate-to-hub, root/design-foundation, root/documentation-writing, root/evidence-ledger, root/explain-me, root/finishing-a-development-branch, root/gateguard, root/graft, root/handbook, root/handbook-sync-audit, root/i18n-audit, root/i18n-formatting, root/i18n-layout, root/i18n-locale-config, root/meeting-facilitation, root/platform-command-lifecycle-manager, root/platform-skill-lifecycle-manager, root/project-review, root/refactoring, root/research-analysis, root/script-lifecycle-manager, root/security-scan, root/service-design, root/skill-lifecycle-manager, root/sound-synth, root/source-command-commit-push-pr, root/standup-synthesizer, root/sync, root/team-builder, root/test-driven-development, root/token-usage-lint, root/translate, root/ui-ux-design-intelligence … and 2 more
+- **unused** (0 sessions in 90 days) (43): root/accessibility-audit, root/agent-lifecycle-manager, root/api-documentation, root/arcade-physics, root/ci-triage, root/code-review, root/decision-record, root/delegate-to-hub, root/design-foundation, root/documentation-writing, root/evidence-ledger, root/explain-me, root/finishing-a-development-branch, root/gateguard, root/graft, root/handbook, root/handbook-sync-audit, root/i18n-audit, root/i18n-formatting, root/i18n-layout, root/i18n-locale-config, root/meeting-facilitation, root/org-readiness-assessment, root/platform-command-lifecycle-manager, root/platform-skill-lifecycle-manager, root/project-review, root/refactoring, root/research-analysis, root/script-lifecycle-manager, root/security-scan, root/service-design, root/skill-lifecycle-manager, root/sound-synth, root/source-command-commit-push-pr, root/standup-synthesizer, root/sync, root/team-builder, root/test-driven-development, root/token-usage-lint, root/translate … and 3 more

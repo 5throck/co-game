@@ -1,6 +1,6 @@
 ---
 sync_version: 1
-content_hash: c4604ca632fd39edb950452d6c471e1eaf4a43ba5100b458234abfcb661d7492
+content_hash: 705eb52e812431f1e7c0215784f6962295edf934a3e90082d696795ed60bc8d5
 ---
 
 # co-game
@@ -214,4 +214,20 @@ Promoted from beta on 2026-08-12. See `variant.json` for lifecycle history.
 
 ---
 
-*Last Updated: 2026-11-29*
+*Last Updated: 2026-12-27*
+
+<!-- COMMON-DISCLAIMER:START sha256=e6f3ca246d9f -->
+### Responsibility and Disclaimer
+
+The workspace template used here is a tool. Its outputs support decisions. They are not professional advice.
+
+The individual or company that adopts the template is responsible for:
+
+- how the template and its outputs are used
+- how data is collected, stored, processed and shared
+- compliance with applicable laws and regulations
+- the permits and licenses that its activities need
+- every decision made with or without its outputs
+
+Warranty and liability terms are in the LICENSE file.
+<!-- COMMON-DISCLAIMER:END -->
